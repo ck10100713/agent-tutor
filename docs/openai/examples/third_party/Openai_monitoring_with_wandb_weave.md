@@ -42,7 +42,7 @@ source: examples/third_party/Openai_monitoring_with_wandb_weave.ipynb
 * 動態查詢所有 OpenAI API 呼叫的 log，並從中得出洞察
 * 用視覺化方式反覆操作：切分、彙總、探索資料，客製化 panel 來聚焦有趣的模式，並透過互動式 dashboard 更輕鬆地跟團隊分享進度
 
-<img src="https://raw.githubusercontent.com/wandb/weave/master/docs/assets/full_board_view.png">
+<img src="https://raw.githubusercontent.com/wandb/weave/aae1d01d0347c8c9dc342cd71b5f28c88b571cfe/docs/assets/full_board_view.png">
 
 [試玩這個 Weave Board 的線上版本 →](http://wandb.me/llm-monitoring-board)
 
@@ -111,13 +111,13 @@ r = openai.ChatCompletion.create(model=OPENAI_MODEL, messages=[{"role": "user", 
 
 點上面的連結預覽資料串流，然後點右側欄的「OpenAI Monitor Board」，為這個資料串流建立 Weave Board。
 
-<img src="https://raw.githubusercontent.com/wandb/weave/master/docs/assets/short_board_attempt.gif" width=75%>
+<img src="https://raw.githubusercontent.com/wandb/weave/aae1d01d0347c8c9dc342cd71b5f28c88b571cfe/docs/assets/short_board_attempt.gif" width=75%>
 
 # 步驟 4：探索並了解你的 LLM 用量
 
 要儲存你的成果，點頁面上方自動產生的名稱來重新命名 Board。要分享 Board，點右上角的 \"Publish\"。
 
-<img src="https://raw.githubusercontent.com/wandb/weave/master/docs/assets/publish_board_short.gif" width=75%>
+<img src="https://raw.githubusercontent.com/wandb/weave/aae1d01d0347c8c9dc342cd71b5f28c88b571cfe/docs/assets/publish_board_short.gif" width=75%>
 
 想在迭代時即時看到成果，可以：
 * 把 Board 開在另一個分頁，重新整理就能看到最新資料
