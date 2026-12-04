@@ -34,7 +34,7 @@ ChatGPT Enterprise 和 Edu 的使用上限是以月為單位，重度使用者�
 
 圖中的例子是**每人每月 2,000 credits**。這份指南裡所有金額都只是範例，請依你要服務的人和團隊決定預算。
 
-![A person uses a 2,000-credit monthly budget in the first week and has no credits left for the remaining weeks.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/chatgpt/daily_usage_limits/assets/monthly-budget-problem.svg)
+![A person uses a 2,000-credit monthly budget in the first week and has no credits left for the remaining weeks.](../../../../img/openai/examples/chatgpt/daily_usage_limits/assets/monthly-budget-problem.svg)
 
 每週釋出 500 credits，就能把一部分額度留給後面幾週。每次釋出都會提高這個人的月上限，到第四次釋出時達到完整的 2,000 credits。
 
@@ -56,7 +56,7 @@ ChatGPT Enterprise 和 Edu 的使用上限是以月為單位，重度使用者�
 | 第 15 天 | 500 | 1,500 |
 | 第 22 天 | 500 | 2,000 |
 
-![Four releases of 500 credits increase the monthly limit to 2,000.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/chatgpt/daily_usage_limits/assets/release-timeline.svg)
+![Four releases of 500 credits increase the monthly limit to 2,000.](../../../../img/openai/examples/chatgpt/daily_usage_limits/assets/release-timeline.svg)
 
 已釋出但沒用完的 credits 在當月內仍然可用。每月總預算和每一份什麼時候釋出，都由你決定。
 
@@ -164,7 +164,7 @@ Content-Type: application/json
 
 要長期管理 workspace 預算，請把程式跑在**組織管理的基礎設施**上，例如受管理的虛擬機或雲端服務。指派一個團隊監控，並讓它不依賴任何個人的電腦持續運作。
 
-![Test locally or with Codex, then run ongoing releases on organization-managed infrastructure.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/chatgpt/daily_usage_limits/assets/control-flow.svg)
+![Test locally or with Codex, then run ongoing releases on organization-managed infrastructure.](../../../../img/openai/examples/chatgpt/daily_usage_limits/assets/control-flow.svg)
 
 | 下一步 | 指南 |
 | --- | --- |

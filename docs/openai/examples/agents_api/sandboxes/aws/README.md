@@ -33,7 +33,7 @@ source: examples/agents_api/sandboxes/aws/README.md
 
 MicroVM 的 `/run` hook 從 [Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html) 取得 environment key 並啟動 executor。executor 主動向外連到 OpenAI，等待中的 input 就會繼續處理。你的應用程式跟著 session stream、下載輸出檔案，並在最後一個 turn 之後終止 MicroVM。
 
-![The application sends input to Agents API. A connection-required webhook flows through API Gateway and a launcher Lambda to an AWS Lambda MicroVM. The launcher uses a reusable image; the VM reads its environment key from Secrets Manager and connects outbound to OpenAI. The application retrieves output files.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/sandboxes/aws/images/aws-microvm-sandboxes.webp)
+![The application sends input to Agents API. A connection-required webhook flows through API Gateway and a launcher Lambda to an AWS Lambda MicroVM. The launcher uses a reusable image; the VM reads its environment key from Secrets Manager and connects outbound to OpenAI. The application retrieves output files.](../../../../../img/openai/examples/agents_api/sandboxes/aws/images/aws-microvm-sandboxes.webp)
 
 ## 開始之前
 

@@ -58,7 +58,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_trayai_apim.md
 ### 應用程式 workflow 步驟
 
 下面是建立並擴充一組基本 API Management operations 的範例：\
-![Tray.ai APIM Create Operation Gif](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_trayai_createoperation.gif)
+![Tray.ai APIM Create Operation Gif](../../../../img/openai/images/gptactions_trayai_createoperation.gif)
 
 ## ChatGPT 的步驟
 
@@ -80,7 +80,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_trayai_apim.md
 - 建立一個新 client，role 設為 `full`
 - 儲存你的 API Token，後面的步驟會用到
 
-![Tray.ai APIM Create Operation Gif](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_trayai_createclientcredential.gif)
+![Tray.ai APIM Create Operation Gif](../../../../img/openai/images/gptactions_trayai_createclientcredential.gif)
 
 
 ### 在 ChatGPT 裡

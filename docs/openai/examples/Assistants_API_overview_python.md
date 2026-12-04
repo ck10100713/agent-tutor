@@ -30,7 +30,7 @@ source: examples/Assistants_API_overview_python.ipynb
 
 新的 [Assistants API](https://platform.openai.com/docs/assistants/overview) 是 [Chat Completions API](https://platform.openai.com/docs/guides/text-generation/chat-completions-api) 的有狀態（stateful）進化版，目的是簡化類似助理的體驗的建置，也讓開發者能用 Code Interpreter 和 File Search 這些強大的 tool。
 
-![Assistants API Diagram](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_diagram.png)
+![Assistants API Diagram](../../img/openai/images/assistants_overview_diagram.png)
 
 ## Chat Completions API 與 Assistants API 的差別
 
@@ -109,13 +109,13 @@ def show_json(obj):
 開始使用 Assistants API 最簡單的方式是 [Assistants Playground](https://platform.openai.com/playground)。
 
 
-![Assistants Playground](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_assistants_playground.png)
+![Assistants Playground](../../img/openai/images/assistants_overview_assistants_playground.png)
 
 
 先來建立一個 assistant！我們照 [文件](https://platform.openai.com/docs/assistants/overview) 的做法建一個 Math Tutor。
 
 
-![Creating New Assistant](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_new_assistant.png)
+![Creating New Assistant](../../img/openai/images/assistants_overview_new_assistant.png)
 
 
 你也可以直接透過 Assistants API 建立 Assistant，像這樣：
@@ -590,7 +590,7 @@ Assistants API 的一個關鍵功能是能替 Assistant 配備 Tools，像是 Co
 幫我們的 Math Tutor 加上 [Code Interpreter](https://platform.openai.com/docs/assistants/tools/code-interpreter) tool，可以從 Dashboard 操作⋯⋯
 
 
-![Enabling code interpreter](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_enable_code_interpreter.png)
+![Enabling code interpreter](../../img/openai/images/assistants_overview_enable_code_interpreter.png)
 
 
 ⋯⋯或是用 API，透過 Assistant ID 更新。
@@ -711,7 +711,7 @@ for step in run_steps.data:
 Assistants API 另一個強大的 tool 是 [File search](https://platform.openai.com/docs/assistants/tools/file-search)。它讓你把檔案上傳給 Assistant，當成回答問題時的知識庫。
 
 
-![Enabling retrieval](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_enable_retrieval.png)
+![Enabling retrieval](../../img/openai/images/assistants_overview_enable_retrieval.png)
 
 
 ```python
@@ -938,7 +938,7 @@ function_json = {
 同樣地，透過 Dashboard 或 API 更新我們的 Assistant。
 
 
-![Enabling custom function](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/assistants_overview_enable_function.png)
+![Enabling custom function](../../img/openai/images/assistants_overview_enable_function.png)
 
 > **Note**
 > 把 function JSON 貼到 Dashboard 時，縮排之類的細節有點麻煩。我就請 ChatGPT 把我的 function 格式化成跟 Dashboard 上某個範例一樣 :)。

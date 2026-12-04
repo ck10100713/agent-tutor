@@ -72,11 +72,11 @@ Canvas 有兩種認證方式：1) OAuth 和 2) 使用者產生的 access token�
 有些情況適合用[使用者產生的 access token](https://canvas.instructure.com/doc/api/file.oauth.html#manual-token-generation) 做 Custom Action 的 Canvas 認證。步驟如下：
 
   1. 進到 Canvas 的帳號設定，如下圖：
-  ![canvas_lms_settings_link.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/canvas_lms_settings_link.png)
+  ![canvas_lms_settings_link.png](../../../../img/openai/images/canvas_lms_settings_link.png)
   2. 往下捲到 token 清單，如下圖：          
-  ![canvas_lms_list_of_tokens.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/canvas_lms_list_of_tokens.png)
+  ![canvas_lms_list_of_tokens.png](../../../../img/openai/images/canvas_lms_list_of_tokens.png)
   3. 產生新的 token，並且**把 token 存好**，之後就看不到了。
-  ![canvas_lms_new_token.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/canvas_lms_new_token.png)
+  ![canvas_lms_new_token.png](../../../../img/openai/images/canvas_lms_new_token.png)
 
 ## 範例情境：學生課程助理
 
@@ -618,7 +618,7 @@ paths:
 
 你已經成功建立一個 Custom GPT，並接上能用的 Canvas LMS Custom Action。你應該能進行類似下面截圖的對話。做得好，繼續加油！
 
-![canvas_lms_sample_conversation.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/canvas_lms_sample_conversation.png)
+![canvas_lms_sample_conversation.png](../../../../img/openai/images/canvas_lms_sample_conversation.png)
 
 ## 重點整理
 

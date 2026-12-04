@@ -174,7 +174,7 @@ sam deploy --template-file template.yaml --stack-name aws-middleware --capabilit
 
 部署好之後，可以到 AWS Lambda 看你的應用：
 
-![../../../images/aws_lambda_1.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_1.png)
+![../../../images/aws_lambda_1.png](../../../../img/openai/images/aws_lambda_1.png)
 
 不帶任何驗證執行 curl 指令，可以確認 function 在未驗證時連不到：
 
@@ -200,35 +200,35 @@ aws cognito-idp admin-create-user \
 
 接著要建立一個可以登入的網頁或 domain。到 AWS Cognito，選擇新建的 user pool，進到 App Integration 分頁：
 
-![../../../images/aws_lambda_3.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_3.png)
+![../../../images/aws_lambda_3.png](../../../../img/openai/images/aws_lambda_3.png)
 
 點 "Domains"，再點 "Create Cognito Domain" 建立 Cognito Domain
 
-![../../../images/aws_lambda_8.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_8.png)
+![../../../images/aws_lambda_8.png](../../../../img/openai/images/aws_lambda_8.png)
 
 在 User Pool 的 App Integration 頁面往下捲到 `App client list`：
 
-![../../../images/aws_lambda_9.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_9.png)
+![../../../images/aws_lambda_9.png](../../../../img/openai/images/aws_lambda_9.png)
 
 選你的 app client，編輯 Hosted UI：
 
-![../../../images/aws_lambda_10.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_10.png)
+![../../../images/aws_lambda_10.png](../../../../img/openai/images/aws_lambda_10.png)
 
 然後加上 callback URL、Authorization Scheme 和 OAuth scope：
 
-![../../../images/aws_lambda_11.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_11.png)
+![../../../images/aws_lambda_11.png](../../../../img/openai/images/aws_lambda_11.png)
 
 _注意，等 ChatGPT 替你的 action 產生驗證用的 callback URL 後，你還要回到這一步。postman 的 URL 只應該在開發時使用。_
 
 你可以在 Postman 試這個連線：在 `<api_url>` 的 Authorization 底下，複製貼上 AWS 上的 client_id、client_secret，以及你為驗證 domain 設定的 URL，scope 要記得加 `openid`，才能拿到有效的 access_token：
 
-![../../../images/aws_lambda_12.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_12.png)
+![../../../images/aws_lambda_12.png](../../../../img/openai/images/aws_lambda_12.png)
 
-![../../../images/aws_lambda_13.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_13.png)
+![../../../images/aws_lambda_13.png](../../../../img/openai/images/aws_lambda_13.png)
 
 現在如果在 Postman 用剛拿到的 access_token 發 request，會收到成功的 JSON：
 
-![../../../images/aws_lambda_14.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_14.png)
+![../../../images/aws_lambda_14.png](../../../../img/openai/images/aws_lambda_14.png)
 
 ## 在 ChatGPT 建立 Action
 
@@ -271,13 +271,13 @@ paths:
 點 Authentication > OAuth。
 接下來要取得 AWS Cognito 的變數。到你的 User Pool > User Pool App Client，可以在那裡拿到 client ID 和 client Secret。
 
-![../../../images/aws_lambda_15.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_15.png)
+![../../../images/aws_lambda_15.png](../../../../img/openai/images/aws_lambda_15.png)
 
 把這些值複製貼到 ChatGPT。接著加上 Token URL。
 
 在你的 User Pool 裡，可以找到之前為 hosted domain 建立的 URL。
 
-![../../../images/aws_lambda_16.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_16.png)
+![../../../images/aws_lambda_16.png](../../../../img/openai/images/aws_lambda_16.png)
 
 拿這個 URL，加上 [AWS 的 OAuth route](https://docs.aws.amazon.com/cognito/latest/developerguide/federation-endpoints.html)。
 
@@ -292,23 +292,23 @@ paths:
 
 現在回到你的 GPT（離開 action 子畫面），你會看到 ChatGPT 提供的驗證用 callback URL：
 
-![../../../images/aws_lambda_17.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_17.png)
+![../../../images/aws_lambda_17.png](../../../../img/openai/images/aws_lambda_17.png)
 
 拿這個 URL，去編輯 User Pool App client 的 hosted UI，並儲存變更：
 
-![../../../images/aws_lambda_18.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_18.png)
+![../../../images/aws_lambda_18.png](../../../../img/openai/images/aws_lambda_18.png)
 
 ## 測試 function
 
 現在可以再測試一次這個 action：
 
-![../../../images/aws_lambda_19.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_19.png)
+![../../../images/aws_lambda_19.png](../../../../img/openai/images/aws_lambda_19.png)
 
 你會被導到 AWS Cognito 頁面，用先前設定好的帳密登入。
 
 如果現在請 GPT 執行同一個 action，它就會正確回答，因為你已經通過驗證，可以執行這個 function 了！
 
-![../../../images/aws_lambda_20.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/aws_lambda_20.png)
+![../../../images/aws_lambda_20.png](../../../../img/openai/images/aws_lambda_20.png)
 
 # 結論
 

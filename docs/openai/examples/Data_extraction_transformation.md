@@ -44,12 +44,12 @@ GPT-4o 的多模態能力帶來了擷取和轉換資料的新方式，因為 GPT
 
 我們模擬一個簡單的 ELT workflow：先用 GPT-4o 把 PDF 的資料擷取成 JSON，以非結構化的格式存在 data lake 之類的地方，再用 GPT-4o 轉換成符合 schema 的格式，最後寫入關聯式資料庫供查詢。如果想降低這個流程的成本，這些全部都可以用 BatchAPI 做。 
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/elt_workflow.png)
+![](../../img/openai/images/elt_workflow.png)
 
 我們用的資料是 2019 年德國的一組公開飯店發票，來自 [Jens Walter 的 GitHub](https://github.com/JensWalter/my-receipts/tree/master/2019/de/hotel)（謝謝 Jens！）。飯店發票通常包含類似的資訊（訂房細節、費用、稅金等），但你會發現這些發票呈現明細的方式各不相同，而且是多語言，同時有德文和英文。幸好 GPT-4o 不需要我們指定格式，就能適應各種不同的文件樣式，也能無縫處理多種語言，連同一份文件裡混用也行。 
 其中一張發票長這樣： 
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/sample_hotel_invoice.png)
+![](../../img/openai/images/sample_hotel_invoice.png)
 
 ## 第 1 部分：用 GPT-4o 的視覺能力從 PDF 擷取資料
 GPT-4o 不能直接處理 PDF，所以擷取資料前，要先把每一頁轉成圖片，再把圖片編碼成 base64。 

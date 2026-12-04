@@ -210,7 +210,7 @@ print(f"Session {session.id} running")
 
 到 [Console](https://platform.claude.com/) 的 **Sessions** 打開這個 session，可以即時看到每個 event、tool 呼叫和 token 數：
 
-<img src="https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/data_analyst_agent/console_session.png" alt="Session trace in the Console" width="700" />
+<img src="../../img/claude/managed_agents/example_data/data_analyst_agent/console_session.png" alt="Session trace in the Console" width="700" />
 
 下面的 helper 會追同一條 event 串流，`agent.message` 的文字和 `agent.tool_use` 的呼叫一出現就印出來，遇到 `session.status_idle` 就結束。
 

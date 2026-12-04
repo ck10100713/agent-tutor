@@ -39,7 +39,7 @@ Orchestrator 模式把兩種工作拆開。Frontier 模型負責規劃研究和�
 同樣的經濟邏輯適用於任何「便宜模型可以負責耗 token 那一段」的工作：文件審閱、log 分析、程式碼全面掃描。
 
 
-![Architecture of the orchestrator pattern: the user's question goes to a frontier-model orchestrator with no tools of its own; it sends one brief per park to parallel small-model search workers and gets distilled findings back; only the workers touch the open web, via web search and page fetch; the orchestrator synthesizes the final answer.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/plan_big_execute_small/architecture_diagram.png)
+![Architecture of the orchestrator pattern: the user's question goes to a frontier-model orchestrator with no tools of its own; it sends one brief per park to parallel small-model search workers and gets distilled findings back; only the workers touch the open web, via web search and page fetch; the orchestrator synthesizes the final answer.](../../img/claude/managed_agents/example_data/plan_big_execute_small/architecture_diagram.png)
 
 
 ## 事前準備

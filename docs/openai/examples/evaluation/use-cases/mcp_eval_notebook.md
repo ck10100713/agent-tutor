@@ -358,11 +358,11 @@ poll_runs(logs_eval.id, [gpt_4one_responses_run.id, gpt_o4_mini_responses_run.id
 
 下面是 OpenAI Evals Dashboard 的截圖，顯示兩個模型的評估輸出：
 
-![Evaluation Output](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mcp_eval_output.png)
+![Evaluation Output](../../../../img/openai/images/mcp_eval_output.png)
 
 想看評估指標和結果的完整拆解，可以到 dashboard 的 "Data" 分頁：
 
-![Evaluation Data Tab](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mcp_eval_data.png)
+![Evaluation Data Tab](../../../../img/openai/images/mcp_eval_data.png)
 
 注意 4.1 模型被設定成回答時絕不使用 tool，所以它從沒呼叫過 MCP server。o4-mini 模型也沒被明確指示要用 tool，但也沒被禁止，所以它呼叫了 MCP server 3 次。可以看到 4.1 模型的表現比 o4 模型差。另外值得注意的是，o4-mini 唯一答錯的那題，就是沒有使用 MCP tool 的那題。
 
@@ -443,8 +443,8 @@ for item in o4_mini_output:
 
 如果你猜模型現在每次都會呼叫 MCP tool 而且每題都答對，你猜對了！
 
-![Evaluation Data Tab](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mcp_eval_improved_output.png)
-![Evaluation Data Tab](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mcp_eval_improved_data.png)
+![Evaluation Data Tab](../../../../img/openai/images/mcp_eval_improved_output.png)
+![Evaluation Data Tab](../../../../img/openai/images/mcp_eval_improved_data.png)
 
 這份 notebook 示範了一個範例流程：用 OpenAI Evals 框架，搭配 MCP tool，評估 LLM 回答 `tiktoken` repo 技術問題的能力。
 

@@ -42,7 +42,7 @@ source: examples/building_w_rt_mini/building_w_rt_mini.ipynb
 
 依照分類結果，主 agent 會**把對話 handoff** 給專門處理該任務的 specialist agent。
 
-![alt text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/byo_realtime_diagram.png)
+![alt text](../../../img/openai/images/byo_realtime_diagram.png)
 
 ## 設定
 
@@ -58,7 +58,7 @@ pnpm examples:realtime-next
 ```
 
 如果一切正常，你會看到一個簡單的聊天介面
-![alt text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/byo_realtime_starting.png)
+![alt text](../../../img/openai/images/byo_realtime_starting.png)
 
 ## 主 Agent
 

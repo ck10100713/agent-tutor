@@ -322,7 +322,7 @@ Characters API 讓你用簡短的參考影片建立可重複使用的角色。�
 
 | 輸入的角色影片 | 生成 1 | 生成 2 | 生成 3 |
 | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/sora/gifs/alfie_input.gif" width="220"> | <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/sora/gifs/alfie_museum.gif" width="220"> | <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/sora/gifs/alfie_f1.gif" width="220"> | <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/sora/gifs/alfie_tokyo.gif" width="220"> |
+| <img src="../../../img/openai/examples/sora/gifs/alfie_input.gif" width="220"> | <img src="../../../img/openai/examples/sora/gifs/alfie_museum.gif" width="220"> | <img src="../../../img/openai/examples/sora/gifs/alfie_f1.gif" width="220"> | <img src="../../../img/openai/examples/sora/gifs/alfie_tokyo.gif" width="220"> |
 
 ## 延伸影片
 

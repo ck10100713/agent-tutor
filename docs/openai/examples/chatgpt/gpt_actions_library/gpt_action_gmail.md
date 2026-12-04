@@ -482,17 +482,17 @@ components:
 - 前往 Google Cloud Console
 - 進入 API & Services > Credentials
 
-![gptactions_BigQuery_auth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_Gmail_enableAPIs.png)
+![gptactions_BigQuery_auth.png](../../../../img/openai/images/gptactions_Gmail_enableAPIs.png)
 
-![gptactions_BigQuery_auth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_Gmail_gmailApiTile.png)
+![gptactions_BigQuery_auth.png](../../../../img/openai/images/gptactions_Gmail_gmailApiTile.png)
 
 - 建立新的 OAuth 憑證（或使用既有的）
 
-![gptactions_BigQuery_auth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_Gmail_apikey.png)
+![gptactions_BigQuery_auth.png](../../../../img/openai/images/gptactions_Gmail_apikey.png)
 
 - 找到你的 OAuth Client ID 與 Client Secret，並安全保存這兩個值（見下方截圖）
 
-![gptactions_BigQuery_auth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_Gmail_clientidsecret.png)
+![gptactions_BigQuery_auth.png](../../../../img/openai/images/gptactions_Gmail_clientidsecret.png)
 
 ### 在 ChatGPT 裡設定
 

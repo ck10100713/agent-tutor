@@ -36,7 +36,7 @@ AI agent 常在**長時間、多回合的互動**裡運作，這時 **context** 
 * **多議題和 handoff 的韌性**：對話牽涉多個問題時，每個議題的小摘要讓 agent 能暫停/恢復、轉給真人，或 handoff 給另一個 agent，同時保持一致。
 
 
-![Memory Comparison in AI Agents](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/memory_comparison.jpg)
+![Memory Comparison in AI Agents](../../../img/openai/images/memory_comparison.jpg)
 
 [OpenAI Responses API](https://platform.openai.com/docs/api-reference/responses/create#responses-create-previous_response_id) 透過內建的狀態和 `previous_response_id` 的訊息串接，提供了**基本的記憶支援**。
 
@@ -413,7 +413,7 @@ history
 
 下圖顯示 max_turns=3 時 trimming session 的運作。
 
-![Context Trimming in Session](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/trimingSession.jpg)
+![Context Trimming in Session](../../../img/openai/images/trimingSession.jpg)
 
 **什麼算一個「turn」**
 
@@ -829,7 +829,7 @@ class SummarizingSession:
         return await self.summarizer.summarize(clean_prefix)
 ```
 
-![Context Trimming in Session](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/summarizingSession.jpg)
+![Context Trimming in Session](../../../img/openai/images/summarizingSession.jpg)
 
 **整體概念**
 

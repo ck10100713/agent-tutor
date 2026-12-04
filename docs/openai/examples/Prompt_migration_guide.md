@@ -547,7 +547,7 @@ show_critique_and_diff(original_prompt, revised_prompt)
 
 在我們的評估子集上，一個有用的參考基準是人與人之間的一致度，因為每段對話都由多位標註者評分。人類對於哪個助理的答案比較好，也不一定意見一致，所以我們也不會期待 judge 能達到完美一致。第 1 輪（不含平手）人類彼此一致的比例是 81%，第 2 輪是 76%。
 
-![Graph 3 for Model Agreement](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt_migrator_fig.png)
+![Graph 3 for Model Agreement](../../img/openai/images/prompt_migrator_fig.png)
 
 對照遷移前的模型：GPT-4（論文用的）跟人類判斷的一致度，第 1 輪是 74%，第 2 輪是 71%，不算差，但還是低於人類之間的上限。換成 GPT-4.1（用同一個 prompt）後，一致度提高：第 1 輪 77%，第 2 輪 72%。最後，針對 GPT-4.1 遷移並調整 prompt 之後，一致度再往上，第 1 輪到 80%，第 2 輪 72%，非常接近人類標註者之間的一致程度。
 

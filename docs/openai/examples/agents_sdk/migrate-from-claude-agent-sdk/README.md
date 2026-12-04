@@ -43,7 +43,7 @@ source: examples/agents_sdk/migrate-from-claude-agent-sdk/README.md
 Claude Agent SDK 的應用遵循 Claude Code 的模式：sandbox 就是 agent 的主要工作區。agent loop、tools、檔案系統和執行環境通常放在一起。sandbox 和內部系統之間可能有一層 gateway，讓 sandbox 能發出受控的請求，而不用直接持有敏感憑證。
 
 <figure>
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/migrate-from-claude-agent-sdk/assets/claude-agent-sdk-pattern.png" alt="Diagram of a Claude Agent SDK pattern where the server starts a coding agent inside a sandbox that contains the harness, agent loop, tools, and filesystem, with gateway-mediated access to data, APIs, and the web." />
+  <img src="../../../../img/openai/examples/agents_sdk/migrate-from-claude-agent-sdk/assets/claude-agent-sdk-pattern.png" alt="Diagram of a Claude Agent SDK pattern where the server starts a coding agent inside a sandbox that contains the harness, agent loop, tools, and filesystem, with gateway-mediated access to data, APIs, and the web." />
   <figcaption>
     Claude Agent SDK apps often put the harness and execution environment in the
     same sandbox boundary.
@@ -53,7 +53,7 @@ Claude Agent SDK 的應用遵循 Claude Code 的模式：sandbox 就是 agent �
 在 OpenAI Agents SDK 的模式裡，harness 跟 compute（sandbox）是分開的。sandbox 是 harness 可以呼叫的一個 tool，agent 需要限定範圍的運算、檔案存取、程式執行、artifacts 或可執行的 skills 時才用。
 
 <figure>
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/migrate-from-claude-agent-sdk/assets/openai-agents-sdk-pattern.png" alt="Diagram of an OpenAI Agents SDK pattern where the trusted application runtime owns secrets, the harness, the agent loop, and tools, while sandbox compute handles shell commands and filesystem work." />
+  <img src="../../../../img/openai/examples/agents_sdk/migrate-from-claude-agent-sdk/assets/openai-agents-sdk-pattern.png" alt="Diagram of an OpenAI Agents SDK pattern where the trusted application runtime owns secrets, the harness, the agent loop, and tools, while sandbox compute handles shell commands and filesystem work." />
   <figcaption>
     OpenAI Agents SDK apps keep orchestration in the trusted runtime and use the
     sandbox as an execution surface.

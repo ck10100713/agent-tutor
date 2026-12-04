@@ -199,7 +199,7 @@ RESEARCH_INSTRUCTION_AGENT_PROMPT = """
    - Stream 中間事件，讓過程透明
    - 輸出最終的研究成果（我們之後會解析它）
 
-![../../images/agents_dr.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent_dr.png)
+![../../images/agents_dr.png](../../../img/openai/images/agent_dr.png)
 
 想知道 MCP server 是怎麼建的，[看這份資料](https://cookbook.openai.com/examples/deep_research_api/how_to_build_a_deep_research_mcp_server/readme )。
 

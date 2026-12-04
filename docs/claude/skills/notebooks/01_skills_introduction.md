@@ -224,13 +224,13 @@ print(
 
 Skills 用三層載入模型：
 
-![Progressive Disclosure - How Skills Load](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/skills/assets/prog-disc-1.png)
+![Progressive Disclosure - How Skills Load](../../../img/claude/skills/assets/prog-disc-1.png)
 
 1. **Metadata**（name：64 字元，description：1024 字元）：Claude 只看到 skill 的名稱和描述
 2. **完整指令**（<5k token）：skill 跟任務相關時才載入
 3. **連結的檔案**：額外資源只在需要時才載入
 
-![Progressive Disclosure Stages](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/skills/assets/prog-disc-2.png)
+![Progressive Disclosure Stages](../../../img/claude/skills/assets/prog-disc-2.png)
 
 這樣可以在提供深度專業能力的同時保持高效率。一開始 Claude 只看到 SKILL.md 的 YAML frontmatter 裡的 metadata。只有 skill 跟任務相關時，才會載入完整內容，包含 helper script 和資源。
 
@@ -243,7 +243,7 @@ Skills 用三層載入模型：
 
 ### Skills 概念總覽
 
-![Skills Conceptual Diagram](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/skills/assets/skills-conceptual-diagram.png)
+![Skills Conceptual Diagram](../../../img/claude/skills/assets/skills-conceptual-diagram.png)
 
 這張圖說明：
 - **Skill 目錄結構**：Skills 怎麼用 SKILL.md 和輔助檔案組織

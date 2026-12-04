@@ -112,7 +112,7 @@ LLM 可能產生有害的程式碼，造成意料之外的後果。最佳做法�
 
 整體的編排如下圖：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/oo_aa_image_1_code_interpreter_agents.png)
+![](../../../img/openai/images/oo_aa_image_1_code_interpreter_agents.png)
 
 ## 開始動手
 
@@ -216,7 +216,7 @@ LLM 可能產生有害的程式碼，造成意料之外的後果。最佳做法�
 #### 核心 Class 的 UML Class Diagram
 下面的 class diagram 顯示核心 class 之間的關係。這張 UML（Unified Modeling Language）是用 [Mermaid](https://mermaid) 產生的。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/oo_aa_image_2_uml_diagram.png)
+![](../../../img/openai/images/oo_aa_image_2_uml_diagram.png)
 
 **定義 Agent 1：搭配 FileAccessTool 的 FileAccessAgent**
 

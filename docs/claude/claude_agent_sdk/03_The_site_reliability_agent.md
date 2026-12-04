@@ -1212,7 +1212,7 @@ agent 自己決定呼叫哪些 tool、寫什麼查詢、怎麼解讀結果，並
 
 下圖說明這本 notebook 的 agent 怎麼延伸到 production 部署。核心的 agentic loop（Claude Agent SDK）不變，變的是你接上的 tool、平台和 skills。這裡用了 Prometheus 和 Docker；在 production 你可以加上 Kubernetes、Slack、Confluence 和自家 observability stack 的 MCP server，也可以加自訂的 Skills 和 Hooks。每個 MCP server 提供有範圍限制的 tool，agent 會自動發現。想想你們值班工程師在事故中會用哪些工具，那些就是你要建的 tool。
 
-![SRE Agent Architecture](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/claude_agent_sdk/site_reliability_agent/examples/architecture_diagram.png)
+![SRE Agent Architecture](../../img/claude/claude_agent_sdk/site_reliability_agent/examples/architecture_diagram.png)
 
 ### 從 Notebook 02 到 Notebook 03
 

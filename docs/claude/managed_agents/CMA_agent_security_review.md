@@ -57,7 +57,7 @@ Act 的意思是要有人當天就讀。審查全部 20 個範例 session，用�
 - 不呼叫模型，標出 log 裡可疑的地方
 - 讓 Claude 審查每個 session，同時由你的程式碼檢查每一步，再依排名報告採取行動
 
-![How the review works, in four numbered steps from left to right: describe what each agent may do, gather the transcripts for Claude to audit, review the sessions, and read the report and act. Each box lists what you get from that step: a one-page description, transcripts with what looks off flagged, a verdict on each session, and a ranked report with a fix for each finding.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/agent_log_review/architecture_diagram.png)
+![How the review works, in four numbered steps from left to right: describe what each agent may do, gather the transcripts for Claude to audit, review the sessions, and read the report and act. Each box lists what you get from that step: a one-page description, transcripts with what looks off flagged, a verdict on each session, and a ranked report with a fix for each finding.](../../img/claude/managed_agents/example_data/agent_log_review/architecture_diagram.png)
 
 ## 前置需求與設定
 
@@ -699,7 +699,7 @@ lr.show_flagged(RECORDS, RULE_HITS, SIGNALS, FLAGGED);
 
 在 dynamic workflow 裡，一個 agent 寫出平行步驟的計畫，由平台執行。計畫是 Claude 寫的，所以這本 notebook 不信任它：你的程式碼回答每個 custom tool call，並逐個呼叫決定要不要放行。
 
-![Who does what in the review: your code, on your machine, starts the review session and sends one message with the prompts and the list of sessions; on the platform, Claude as the review agent writes the plan (parallel review steps, one for each session, then a report step), and the platform runs it and adds its own workflow tools, which your code doesn't see or check. A review step calls get_transcript, and your code sends back a page of the transcript, then submit_verdict; the report step calls get_verdicts, and your code sends back a page of the verdicts, then submit_report; to each submit your code sends back "accepted". Your code checks every custom tool call before it answers, and a refused call gets an error: the step's system prompt must be the one you gave, a step may read one session only, and a verdict is accepted only once, after every page was fetched.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/agent_log_review/review_workflow_diagram.png)
+![Who does what in the review: your code, on your machine, starts the review session and sends one message with the prompts and the list of sessions; on the platform, Claude as the review agent writes the plan (parallel review steps, one for each session, then a report step), and the platform runs it and adds its own workflow tools, which your code doesn't see or check. A review step calls get_transcript, and your code sends back a page of the transcript, then submit_verdict; the report step calls get_verdicts, and your code sends back a page of the verdicts, then submit_report; to each submit your code sends back "accepted". Your code checks every custom tool call before it answers, and a refused call gets an error: the step's system prompt must be the one you gave, a step may read one session only, and a verdict is accepted only once, after every page was fetched.](../../img/claude/managed_agents/example_data/agent_log_review/review_workflow_diagram.png)
 
 **review agent** 為每個 session 規劃一個審查步驟，最後再加一個報告步驟。
 

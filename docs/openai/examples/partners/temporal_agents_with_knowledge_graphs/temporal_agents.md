@@ -219,9 +219,9 @@ if "OPENAI_API_KEY" not in os.environ:
 
 **正確的資料是所有好商業決策的基礎。**
 OpenAI 最新的模型，像 o3、o4-mini 和 GPT-4.1 系列，讓企業能為最重要的工作流程打造頂尖的檢索系統。不過資訊變得很快：昨天還信心滿滿匯入的事實，今天可能已經過時了。
-<!-- ![Benefits of Temporal Knowledge Base](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/partners/temporal_agents_with_knowledge_graphs/images/01_benefit_of_temporal_kb.jpg) -->
+<!-- ![Benefits of Temporal Knowledge Base](../../../../img/openai/examples/partners/temporal_agents_with_knowledge_graphs/images/01_benefit_of_temporal_kb.jpg) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/01_benefit_of_temporal_kb.jpg"
+  src="../../../../img/openai/images/01_benefit_of_temporal_kb.jpg"
   alt="Benefits of Temporal Knowledge Base"
   width="791"
   style="height:auto;"
@@ -274,9 +274,9 @@ OpenAI 最新的模型，像 o3、o4-mini 和 GPT-4.1 系列，讓企業能為�
 
 時間感知的知識圖譜讓你超越靜態的事實查詢。它能支援更豐富的檢索流程，例如有時間依據的事實問答、時間軸生成、變更追蹤、反事實分析等。這些我們會在後面的檢索章節詳細講。
 
-<!-- ![Question types suitable for temporal knowledge bases](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/partners/temporal_agents_with_knowledge_graphs/images/02_question_types_for_temporal_kbs.jpg) -->
+<!-- ![Question types suitable for temporal knowledge bases](../../../../img/openai/examples/partners/temporal_agents_with_knowledge_graphs/images/02_question_types_for_temporal_kbs.jpg) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/02_question_types_for_temporal_kbs.jpg"
+  src="../../../../img/openai/images/02_question_types_for_temporal_kbs.jpg"
   alt="Question types suitable for temporal knowledge bases"
   style="width:1091px; height:auto;"
 />
@@ -336,9 +336,9 @@ Triplet 是知識圖譜的基本單位。它用三個部分（所以叫 *triplet
 
 <br>
 
-<!-- ![Statement Invalidation in practice](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/partners/temporal_agents_with_knowledge_graphs/images/03_statement_invalidation.png) -->
+<!-- ![Statement Invalidation in practice](../../../../img/openai/examples/partners/temporal_agents_with_knowledge_graphs/images/03_statement_invalidation.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/03_statement_invalidation.png"
+  src="../../../../img/openai/images/03_statement_invalidation.png"
   alt="Statement Invalidation in practice"
   style="width:791px; height:auto;"
 />
@@ -387,7 +387,7 @@ Temporal Agent 用三階段的 pipeline 處理進來的 statement：
 
 <!-- ![Screenshot 2025-06-23 at 11.42.24.png](temporal_agents_files/4d2883b2-99d8-460f-939d-6333d49d3cce.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/04_temporal_agent.png"
+  src="../../../../img/openai/images/04_temporal_agent.png"
   alt="Temporal Agent"
   style="width:809px; height:auto;"
 />
@@ -485,7 +485,7 @@ GPT-4.1 系列的指令遵循能力很強，特別適合建 Temporal Agent。在
 
 <!-- ![Screenshot 2025-06-23 at 11.43.34.png](temporal_agents_files/290fc94d-2358-44d9-829c-220cd96a8b34.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/05_temporal_agent_arch.png"
+  src="../../../../img/openai/images/05_temporal_agent_arch.png"
   alt="Temporal Agent Architecture"
   style="width:791px; height:auto;"
 />
@@ -649,7 +649,7 @@ Chunker 在我們 pipeline 裡的位置如下：
 
 <!-- ![Screenshot 2025-06-23 at 11.44.13.png](temporal_agents_files/5463dc6a-17fc-4f35-adde-5a77dc191925.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/06_temporal_agent_chunker.png"
+  src="../../../../img/openai/images/06_temporal_agent_chunker.png"
   alt="Temporal Agent Pipeline - Chunker"
   style="width:791px; height:auto;"
 />
@@ -1927,7 +1927,7 @@ class TemporalEvent(BaseModel):
 
 <!-- ![Screenshot 2025-06-23 at 12.10.06.png](temporal_agents_files/79ba1c3c-35e6-406a-aff4-24ab9b8fe9e4.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/07_temporal_agent_class.png"
+  src="../../../../img/openai/images/07_temporal_agent_class.png"
   alt="Temporal Agent Class"
   style="width:791px; height:auto;"
 />
@@ -2583,7 +2583,7 @@ PREDICATE_GROUPS: list[list[str]] = [
 
 <!-- ![Screenshot 2025-06-23 at 11.45.20.png](temporal_agents_files/aa62bb3c-d497-4027-ac15-51649e4d9c4d.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/08_invalidation_agent.png"
+  src="../../../../img/openai/images/08_invalidation_agent.png"
   alt="Invalidation Agent"
   style="width:791px; height:auto;"
 />
@@ -3231,7 +3231,7 @@ async def batch_process_invalidation(
 
 <!-- ![Screenshot 2025-06-23 at 11.45.46.png](temporal_agents_files/826322ef-4eb8-4c3b-a1a1-f4c8b0d435e8.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/09_full_pipeline.png"
+  src="../../../../img/openai/images/09_full_pipeline.png"
   alt="Full Pipeline"
   style="width:791px; height:auto;"
 />
@@ -3894,7 +3894,7 @@ temporal_event = {
 
 <!-- ![Screenshot 2025-06-23 at 11.46.52.png](temporal_agents_files/55e196a3-2d42-469c-8b7d-938a56b47f38.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/10_multi_step_retrieval.png"
+  src="../../../../img/openai/images/10_multi_step_retrieval.png"
   alt="Multi Retrieval Agent"
   style="width:891px; height:auto;"
 />
@@ -3930,7 +3930,7 @@ temporal_event = {
 
 <!-- ![Screenshot 2025-06-23 at 11.47.19.png](temporal_agents_files/7fe7cc38-3551-4914-af4e-bfed38648ef1.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/11_retrieval_agent.png"
+  src="../../../../img/openai/images/11_retrieval_agent.png"
   alt="Retrieval Agent"
   style="width:791px; height:auto;"
 />
@@ -4079,7 +4079,7 @@ print(plan)
 
 <!-- ![Screenshot 2025-06-23 at 11.52.01.png](temporal_agents_files/150d9cc4-9989-4e8e-bfcf-f1223a7959ee.png) -->
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/12_spectrum_of_tools.png"
+  src="../../../../img/openai/images/12_spectrum_of_tools.png"
   alt="Spectrum of tools"
   style="width:891px; height:auto;"
 />

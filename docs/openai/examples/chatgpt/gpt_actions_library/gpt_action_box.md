@@ -72,7 +72,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_box.ipynb
 
 
 
-![gpt_actions_box_boxconfig1.png.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_box_boxconfig1.png)
+![gpt_actions_box_boxconfig1.png.png](../../../../img/openai/images/gpt_actions_box_boxconfig1.png)
 
 </br>
 
@@ -640,7 +640,7 @@ When a user wants to compare files retrieve the file for the user with out askin
 在 ChatGPT 點 "Authentication"，選 OAuth 
 
 
-<br> ![gptactions_box_gptauth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_box_gptauth.png)
+<br> ![gptactions_box_gptauth.png](../../../../img/openai/images/gpt_actions_box_gptauth.png)
 
 **OAuth 連線**
 
@@ -659,7 +659,7 @@ When a user wants to compare files retrieve the file for the user with out askin
 - 從 GPT 複製 CallBack URL，到 Box.com 加上一筆 OAuth 2.0 Redirect URIs
 </br>
 </br>
-![gpt_actions_box_boxconfig1.png.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_box_boxconfig1.png)
+![gpt_actions_box_boxconfig1.png.png](../../../../img/openai/images/gpt_actions_box_boxconfig1.png)
 
 </br>
 
@@ -676,7 +676,7 @@ When a user wants to compare files retrieve the file for the user with out askin
 
 **資料流程**
 
-![gpt_actions_box_azureflow.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_box_azuredataflow.png)
+![gpt_actions_box_azureflow.png](../../../../img/openai/images/gpt_actions_box_azuredataflow.png)
 
 </br></br>
 

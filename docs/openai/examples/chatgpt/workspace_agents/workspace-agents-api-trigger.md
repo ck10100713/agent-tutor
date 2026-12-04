@@ -58,7 +58,7 @@ Workspace Agents 讓團隊把重複的工作存在 ChatGPT 裡：instructions、
 來源系統決定什麼時候開始工作。Workspace Agent 用它的 instructions、context、app 和核准設定，決定存好的流程怎麼跑。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/business-technical-bridge.svg" alt="Flow from source event to backend, API trigger, Workspace Agent, and output" width="80%" />
+  <img src="../../../../img/openai/images/business-technical-bridge.svg" alt="Flow from source event to backend, API trigger, Workspace Agent, and output" width="80%" />
 </p>
 
 *後端啟動 run，agent 照存好的流程執行並寫出結果。*
@@ -77,7 +77,7 @@ API trigger 只負責啟動 run。接下來做什麼，要靠 Workspace Agent �
 這個 demo 的 instructions 要很窄：讀來源事件、對目的地寫一則更新、並附上 request ID 方便你驗證。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent_instructions.png" alt="Workspace Agent builder showing channels, connected apps, files, and instructions" width="80%" />
+  <img src="../../../../img/openai/images/agent_instructions.png" alt="Workspace Agent builder showing channels, connected apps, files, and instructions" width="80%" />
 </p>
 
 *用 instructions 區塊把目的地、寫入行為和核准預期寫清楚。*
@@ -140,7 +140,7 @@ print(api_output_instructions)
 把 agent 分享給會拿 access token 來呼叫 API 的使用者。trigger ID 放在 API 路徑裡，它跟 agent 名稱是兩回事。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/api_channel.png" alt="API channel with trigger ID" width="80%" />
+  <img src="../../../../img/openai/images/api_channel.png" alt="API channel with trigger ID" width="80%" />
 </p>
 
 *這個 API channel ID 就是 trigger endpoint 要用的。*
@@ -158,7 +158,7 @@ print(api_output_instructions)
 對 `https://api.chatgpt.com` 要用 Workspace Agent access token，不是 OpenAI Platform API key。token 擁有者必須有權限執行這個被分享的 agent，不然 API 會回 `403 Forbidden`。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/access_token.png" alt="Access token settings with Workspace Agents scope" width="80%" />
+  <img src="../../../../img/openai/images/access_token.png" alt="Access token settings with Workspace Agents scope" width="80%" />
 </p>
 
 *token 當成 secret 存放，不要貼進 notebook 程式碼。*
@@ -429,7 +429,7 @@ print(json.dumps(backend_preview, indent=2))
 API 不會回傳完成的回覆，所以要到 agent 的目的地確認動作。檢查 trigger input 裡指定的、或 agent instructions 裡存的那個目的地。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/api-trigger-check.svg" alt="API trigger flow showing accepted request and destination check" width="80%" />
+  <img src="../../../../img/openai/images/api-trigger-check.svg" alt="API trigger flow showing accepted request and destination check" width="80%" />
 </p>
 
 *HTTP 回應只告訴你 trigger 收到了，實際的工作要去目的地驗證。*

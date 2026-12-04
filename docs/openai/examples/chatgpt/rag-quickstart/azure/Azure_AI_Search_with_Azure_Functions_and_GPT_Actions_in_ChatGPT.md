@@ -44,7 +44,7 @@ Azure Functions 是 serverless 運算服務，執行事件驅動的程式碼，�
 # 架構
 下面是這個方案的架構圖，我們會一步步走過。
 
-![azure-rag-architecture.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/azure-rag-architecture.png)
+![azure-rag-architecture.png](../../../../../img/openai/images/azure-rag-architecture.png)
 
 
 > 注意：這種 vector data store 加 serverless function 的架構，也可以套用到其他 vector data store。例如想在 Azure 內用 Postgres，就把 [Configure Azure AI Search Settings](#configure-azure-ai-search-settings) 那步改成設定 Postgres 的需求，把 [Create Azure AI Vector Search](#create-azure-ai-vector-search) 改成在 Postgres 建資料庫和資料表，再把這個 repository 裡的 `function_app.py` 改成查 Postgres，不再查 Azure AI Search。資料準備和 Azure Function 的建立則維持不變。
@@ -882,7 +882,7 @@ print(instructions)
 
 我們的 GPT 現在能檢索資訊來回答使用者的問題，答案更準，也更貼合我們的資料。下面是這個 GPT 實際運作的樣子：
 
-# ![azure-rag-quickstart-gpt.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/azure-rag-quickstart-gpt.png)
+# ![azure-rag-quickstart-gpt.png](../../../../../img/openai/images/azure-rag-quickstart-gpt.png)
 
 
 ## 重點整理

@@ -23,7 +23,7 @@ source: examples/Realtime_eval_guide.ipynb
 <p align="center">
 <img
   width="650"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_01_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_01_image_01.png"
   alt="Diagram from page 1"
 />
 </p>
@@ -75,7 +75,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="700"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_02_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_02_image_01.png"
   alt="Diagram from page 2"
 />
 </p>
@@ -114,7 +114,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="650"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_03_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_03_image_01.png"
   alt="Diagram from page 3"
 />
 </p>
@@ -139,7 +139,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_04_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_04_image_01.png"
   alt="Diagram from page 4"
 />
 </p>
@@ -158,7 +158,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_04_image_02.png"
+  src="../../img/openai/images/realtime_eval_page_04_image_02.png"
   alt="Diagram from page 4"
 />
 </p>
@@ -173,7 +173,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_05_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_05_image_01.png"
   alt="Diagram from page 5"
 />
 </p>
@@ -192,7 +192,7 @@ Realtime 比文字難，因為你要評分的是一個**串流互動**，有兩�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_05_image_02.png"
+  src="../../img/openai/images/realtime_eval_page_05_image_02.png"
   alt="Diagram from page 5"
 />
 </p>
@@ -236,7 +236,7 @@ Tag 的例子：
 <p align="center">
 <img
   width="1200"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_07_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_07_image_01.png"
   alt="Diagram from page 7"
 />
 </p>
@@ -249,7 +249,7 @@ Tag 的例子：
 <p align="center">
 <img
   width="650"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_07_image_02.png"
+  src="../../img/openai/images/realtime_eval_page_07_image_02.png"
   alt="Diagram from page 7"
 />
 </p>
@@ -271,7 +271,7 @@ Tag 的例子：
 <p align="center">
 <img
   width="650"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_08_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_08_image_01.png"
   alt="Diagram from page 8"
 />
 </p>
@@ -312,7 +312,7 @@ Grader 是你的**量測儀器**。它們把混亂的即時語音 session 變成
 <p align="center">
 <img
   width="900"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_09_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_09_image_01.png"
   alt="Diagram from page 9"
 />
 </p>
@@ -333,7 +333,7 @@ realtime eval 的可信度，取決於執行它的 harness。好的 harness 只�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_10_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_10_image_01.png"
   alt="Diagram from page 10"
 />
 </p>
@@ -389,7 +389,7 @@ realtime eval 的可信度，取決於執行它的 harness。好的 harness 只�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_10_image_02.png"
+  src="../../img/openai/images/realtime_eval_page_10_image_02.png"
   alt="Diagram from page 10"
 />
 </p>
@@ -423,7 +423,7 @@ realtime eval 的可信度，取決於執行它的 harness。好的 harness 只�
 <p align="center">
 <img
   width="1000"
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_eval_page_11_image_01.png"
+  src="../../img/openai/images/realtime_eval_page_11_image_01.png"
   alt="Diagram from page 11"
 />
 </p>

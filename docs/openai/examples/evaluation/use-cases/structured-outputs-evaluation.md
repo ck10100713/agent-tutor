@@ -434,15 +434,15 @@ display(styled)
 
 **評估資料概覽**
 
-![Evaluation Data Part 1](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_qa_data_1.png)
+![Evaluation Data Part 1](../../../../img/openai/images/eval_qa_data_1.png)
 
-![Evaluation Data Part 2](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_qa_data_2.png)
+![Evaluation Data Part 2](../../../../img/openai/images/eval_qa_data_2.png)
 
 ---
 
 **評估程式碼流程**
 
-![Evaluation Code Structure](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_qa_code.png)
+![Evaluation Code Structure](../../../../img/openai/images/eval_qa_code.png)
 
 ---
 
@@ -598,7 +598,7 @@ sentiment_run = client.evals.runs.create(
 ```
 
 ### 視覺化 evals 資料
-![image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/evals_sentiment.png)
+![image](../../../../img/openai/images/evals_sentiment.png)
 
 ### 總結與下一步
 

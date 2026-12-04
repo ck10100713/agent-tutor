@@ -150,7 +150,7 @@ skill_name/
 
 ### Skills 不只是 Markdown
 
-![Skills Can Include Scripts and Files](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/skills/assets/not-just-markdown.png)
+![Skills Can Include Scripts and Files](../../../img/claude/skills/assets/not-just-markdown.png)
 
 Skill 可以打包各種檔案類型：
 - **Markdown 檔**：說明和文件（SKILL.md、REFERENCE.md 等）
@@ -189,7 +189,7 @@ skill_name/
 
 ### 打包檔案的範例
 
-![Bundled Files in Skills](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/skills/assets/skills-bundled-files.png)
+![Bundled Files in Skills](../../../img/claude/skills/assets/skills-bundled-files.png)
 
 這個例子顯示 Skill 能打包多個檔案：
 - **SKILL.md**：主要說明，包含顏色、字型和各個段落

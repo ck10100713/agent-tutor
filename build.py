@@ -480,7 +480,64 @@ def write_site(built):
     yaml.safe_dump(conf, open(os.path.join(ROOT, 'mkdocs.yml'), 'w'), allow_unicode=True, sort_keys=False)
 
 
+# 原 repo 已經沒有的圖：路徑前綴 -> 備援網址前綴
+# ponytail: 只列目前壞掉的；以後原 repo 再搬圖，build 會印「找不到」，再補一行
+IMG_FALLBACK = {
+    'images/dalle_3/': 'https://web.archive.org/web/2025id_/https://cookbook.openai.com/images/dalle_3/',
+}
+
+
+def localize_images():
+    """docs 裡連到來源 repo 的圖片，複製進 docs/img/<來源>/ 改成相對路徑，不怕原 repo 搬檔。"""
+    import shutil, subprocess
+    from urllib.parse import unquote
+    pat = {key: re.compile(rf'https://(?:raw\.githubusercontent\.com/{re.escape(s["repo"])}/(?:refs/heads/)?[^/]+|'
+                           rf'github\.com/{re.escape(s["repo"])}/blob/[^/]+)/([^?]+)(?:\?raw=true)?')
+           for key, s in SOURCES.items()}
+    index = {}  # 來源 -> {檔名: 路徑}，原路徑找不到時用檔名找（處理搬過目錄的圖）
+
+    def find(key, path):
+        root = os.path.abspath(os.path.join(ROOT, '..', SOURCES[key]['dir']))
+        if os.path.isfile(os.path.join(root, path)):
+            return os.path.join(root, path)
+        if key not in index:
+            index[key] = {f: os.path.join(d, f) for d, _, fs in os.walk(root) if '/.git' not in d for f in fs}
+        hit = index[key].get(os.path.basename(path))
+        if hit:
+            print('用檔名找到', path, '->', os.path.relpath(hit, root))  # 同名檔可能找錯，要看一下
+        return hit
+
+    def localize(url, md):
+        key, m = next(((k, p.fullmatch(url)) for k, p in pat.items() if p.fullmatch(url)), (None, None))
+        if not m:
+            return url
+        path = os.path.normpath(unquote(m[1])).lstrip('./')  # 也處理轉檔時拼出的 main/../images
+        dest = os.path.join(ROOT, 'docs', 'img', key, path)
+        if not os.path.exists(dest):
+            src = find(key, path)
+            fb = next((u + path[len(p):] for p, u in IMG_FALLBACK.items() if path.startswith(p)), None)
+            if not src and not fb:
+                print('找不到圖片', key, path)
+                return url
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            if src:
+                shutil.copyfile(src, dest)
+            else:
+                subprocess.run(['curl', '-sfL', '-m', '60', '--retry', '5', '--retry-all-errors', '-o', dest, fb], check=True)
+        return quote(os.path.relpath(dest, os.path.dirname(md)))
+
+    img = re.compile(r'(!\[[^\]]*\]\(|<img[^>]*?src=["\'])([^)"\'\s]+)')
+    for md in glob.glob(os.path.join(ROOT, 'docs', '**', '*.md'), recursive=True):
+        text = open(md).read()
+        new = img.sub(lambda m: m[1] + localize(m[2], md), text)
+        if new != text:
+            open(md, 'w').write(new)
+
+
 if __name__ == '__main__':
+    if sys.argv[1:] == ['images']:  # 只搬圖片，不重建
+        localize_images()
+        sys.exit()
     built = {}
     for key in SOURCES:
         use_source(key)
@@ -500,4 +557,5 @@ if __name__ == '__main__':
             for e in es:
                 add_notice(os.path.join(MD_OUT, slug(os.path.splitext(e['path'])[0]) + '.md'), SOURCES[key]['notice'])
         print(f'{key}: {len(es)} 篇，GPU {len(gpu_paths)} 篇')
+    localize_images()
     write_site(built)

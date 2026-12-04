@@ -40,7 +40,7 @@ notebook 使用預先算好的合成 trace 和存好的低層 eval labels，所�
 
 ## 端到端的 Agentic 系統地圖
 
-![End-to-end macro evals architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agentic-system-architecture.svg)
+![End-to-end macro evals architecture](../../../../img/openai/images/agentic-system-architecture.svg)
 
 關鍵想法是，這個 notebook 評估的是一個存下來的 agentic 系統，不是一般的聊天紀錄。情境輸入驅動一群有編排的 specialist agent，runtime 產出 trace bundle，存好的 Promptfoo labels 會接到正規化後的 trace 上，macro-eval 層再把這些證據變成 pattern 和 diagnosis 的視圖。
 

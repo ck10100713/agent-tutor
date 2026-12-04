@@ -79,7 +79,7 @@ Cache 折扣可以很可觀。折扣幅度依模型系列而異，隨著我們�
 
 我把一系列 prompt 跑了 2300 次，畫出 cached 跟 uncached 請求的比較。最短的 prompt（1024 token）cached 請求快 7%，到了最長的一端（150k+ token）TTFT 快了 67%。輸入越長，caching 對首 token 延遲的影響越大。
 
-![Figure 2](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt-caching-201/figure-2.svg)
+![Figure 2](../../img/openai/images/prompt-caching-201/figure-2.svg)
 
 ## 3. 先量測 caching（這樣才能迭代）
 
@@ -108,7 +108,7 @@ Cache 折扣可以很可觀。折扣幅度依模型系列而異，隨著我們�
 
 你也可以在 usage dashboard 裡篩選 cached / uncached token，看高層次的概況。
 
-![Figure 3](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt-caching-201/figure-3.png)
+![Figure 3](../../img/openai/images/prompt-caching-201/figure-3.png)
 
 ## 4. 提高 cache 命中率（實戰手冊）
 
@@ -189,7 +189,7 @@ Caching 要生效，兩個請求必須有相同 prefix 且落在同一台機器�
 
 我做了一個 10,000 個相同請求的對比測試。Flex（使用 extended prompt caching 加 `prompt_cache_key`）的 cache 命中率比 Batch job 高 8.5%，換算下來 input token 成本少了 23%。
 
-![Figure 4](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt-caching-201/figure-4.svg)
+![Figure 4](../../img/openai/images/prompt-caching-201/figure-4.svg)
 
 Batch API 在 caching 上沒有跟各模型對等：GPT-5 之前的模型不支援，所以如果你在用 o3 或 o4-mini，可以考慮改用 Flex 來享受 caching。最新資訊請看[定價文件](https://developers.openai.com/api/docs/pricing?latest-pricing=flex)。
 
@@ -286,7 +286,7 @@ Realtime API 的 caching 跟 Responses API 運作方式一樣：傳進去的所�
 代價是截斷一次會砍掉比較大塊，所以一次可能失去更多對話歷史，模型可能比逐步截斷更早突然「忘記」對話前面的部分。你等於是用記憶深度換取 cache 穩定性（prefix 更一致）。
 下圖是天真的逐回合截斷，跟使用 `retention_ratio` 的影響比較。
 
-![Figure 5](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt-caching-201/figure-5.svg)
+![Figure 5](../../img/openai/images/prompt-caching-201/figure-5.svg)
 
 
 ## 結論

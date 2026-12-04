@@ -62,13 +62,13 @@ GPT-Live 是兩層式架構。
 
 這個架構要求你分別評估每個邊界。要驗證 GPT-Live 有委派對的工作、後端有完成對的動作，以及 GPT-Live 有把已驗證的結果正確告訴使用者。
 
-![Voice frontend and delegated backend architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-01.png)
+![Voice frontend and delegated backend architecture](../../../img/openai/images/voice-agent-evaluation/figure-01.png)
 
 ### 以 GPT-Live 的連續音訊為基礎
 
 GPT-Live 在說話的同時也在聽，所以使用者說話、助理回應、打斷、委派的推理和 tool 執行可能互相重疊。評估 harness 因此必須把音訊和事件對齊到持續前進的時間軸上，不能假設對話是乾淨地輪流進行。它不能在兩次交談之間暫停時鐘：GPT-Live 預期收到連續的音訊串流，對話的回合是事後觀察出來的，不是在執行時強制規定的。
 
-![Continuous duplex audio timeline](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-02.png)
+![Continuous duplex audio timeline](../../../img/openai/images/voice-agent-evaluation/figure-02.png)
 
 ### 追蹤一個任務，從語音到狀態
 
@@ -109,7 +109,7 @@ GPT-Live 聽和說得好不好？包括清晰度、自然度、語速、回應�
 
 - **Run：** 模擬使用者加上連續的多回合對話
 
-![Crawl, walk, and run evaluation strategy](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-03.png)
+![Crawl, walk, and run evaluation strategy](../../../img/openai/images/voice-agent-evaluation/figure-03.png)
 
 每種模式設計成讓不同的品質面向看得見。
 
@@ -181,7 +181,7 @@ CRAWL 把書面的情境轉成來電者的語音，再把一個口說請求串�
 
 5. 擷取助理的回應、tool 活動和最終應用狀態；評估結果；並儲存佐證檔案。
 
-![Crawl evaluation workflow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-05.png)
+![Crawl evaluation workflow](../../../img/openai/images/voice-agent-evaluation/figure-05.png)
 
 ### 評估重點與代表性的失敗模式
 
@@ -271,7 +271,7 @@ WALK 讓任務跟預期結果保持不變，只改變錄音，藉此判斷來電
 
 參考逐字稿、預期答案、tool 預期和評分標準，都不會讓助理看到。
 
-![Walk evaluation workflow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-06.png)
+![Walk evaluation workflow](../../../img/openai/images/voice-agent-evaluation/figure-06.png)
 
 ### 評估重點與代表性的失敗模式
 
@@ -326,7 +326,7 @@ RUN 的靈感來自 [τ-Voice](https://arxiv.org/abs/2603.13686) 的模擬使用
 
 5. 擷取對話、tool 活動和最終應用狀態；評估觀察到的結果；並儲存佐證檔案。
 
-![Run simulation architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/voice-agent-evaluation/figure-07.png)
+![Run simulation architecture](../../../img/openai/images/voice-agent-evaluation/figure-07.png)
 
 即時音訊以均勻節奏的 20 毫秒 frame 串流。預設 200 毫秒的 `tick_ms` 間隔控制的是回報，不是即時音訊傳送或輪流發言。雙方全程都保持活躍，保留了停頓、重疊的說話、打斷和生成延遲。
 

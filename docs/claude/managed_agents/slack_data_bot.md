@@ -271,7 +271,7 @@ def on_thread_reply(event, ack):
 
 在 bot 所在的任何 channel 提及它並附上 CSV。它會貼出進度，然後在 thread 裡貼出摘要和 `report.html`：
 
-<img src="https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/slack_data_bot/slack_thread.png" alt="Slack thread showing the bot's analysis" width="600" />
+<img src="../../img/claude/managed_agents/example_data/slack_data_bot/slack_thread.png" alt="Slack thread showing the bot's analysis" width="600" />
 
 在 thread 裡回覆，就能針對同一份資料深入追問。
 

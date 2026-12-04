@@ -63,7 +63,7 @@ Notebook 是模組化的，你可以單獨跑某一節，也可以依序跑，�
 
 下圖說明如何透過回饋、meta prompting 和評估，持續改進 AI agent 的迭代流程。這個迴圈結合人類判斷，或用 LLM-as-a-judge 產生的自動回饋，一輪一輪提升表現。  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/baseline_agent.png" alt="Self-evolving loop" style="max-width:50%"/>
+<img src="../../../../img/openai/images/baseline_agent.png" alt="Self-evolving loop" style="max-width:50%"/>
 <br><em>圖 1：自動改進 agent 的 self-evolving 迴圈示意圖。</em>
 
 流程分成以下幾步：  
@@ -95,7 +95,7 @@ Notebook 是模組化的，你可以單獨跑某一節，也可以依序跑，�
 - **Summarizer**：產出科學且精簡的摘要。
 - **Compliance checker**：依主要法規要求（例如 FDA 21 CFR Part 11）檢查每份摘要。  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/simplified_reg_agent.png" alt="Baseline Agent" style="max-width:50%"/>
+<img src="../../../../img/openai/images/simplified_reg_agent.png" alt="Baseline Agent" style="max-width:50%"/>
 <br><em>圖 2：在 AgentBuilder UI 裡建立的 baseline agent。</em>
 
 在這份 cookbook 剩下的部分，我們實作的是簡化版的 Summarizer agent（見下面的 **Agent Setup**）。你也可以直接重用用 AgentBuilder 建立的 agent 程式碼。如果想在 AgentBuilder UI 直接重現這個 agent，關鍵的 prompt 和參數如下：
@@ -148,7 +148,7 @@ OpenAI Evals 平台提供直覺的介面來做 prompt 優化和評估。這一�
 
 在這裡定義初始的 system prompt，並設定資料如何流過模型。  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt_input.png" alt="Platform Prompt Configuration" style="max-width:50%">
+<img src="../../../../img/openai/images/prompt_input.png" alt="Platform Prompt Configuration" style="max-width:50%">
 <br><em>圖 3：平台的 "New prompt" 介面，顯示模型設定、變數和 system message 設定。</em>
 
 
@@ -192,7 +192,7 @@ prompt 設定好之後，就可以對整個資料集產生輸出。prompt 會對
 
 3. **儲存 Annotations**：你的回饋會跟著這次 evaluation run 一起儲存
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/feedback.png" alt="Platform Evaluation Interface" style="max-width:50%">
+<img src="../../../../img/openai/images/feedback.png" alt="Platform Evaluation Interface" style="max-width:50%">
 <br><em>圖 4：評估介面，顯示產生的輸出和供標註的 rating、feedback 欄位。</em>
 
 這些結構化回饋是自動 prompt 優化的基礎。
@@ -205,7 +205,7 @@ prompt 設定好之後，就可以對整個資料集產生輸出。prompt 會對
 2. 新版 prompt 會在新分頁產生
 3. 點 **"View Prompt"** 查看改進後的版本
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/updated_prompt.png" alt="Platform Optimized Prompt" style="max-width:50%">
+<img src="../../../../img/openai/images/updated_prompt.png" alt="Platform Optimized Prompt" style="max-width:50%">
 <br><em>圖 5：平台產生的改進版 prompt，包含詳細的指示和要求。</em>
 
 ### 步驟 7：迭代與比較
@@ -219,7 +219,7 @@ prompt 設定好之後，就可以對整個資料集產生輸出。prompt 會對
 
 平台的分頁結構讓你可以跨迭代比較表現，很容易看出輸出從最初的 prompt 到優化版本如何演變。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/updated_prompt_feedback.png" alt="Platform Updated Prompt Feedback" style="max-width:50%">
+<img src="../../../../img/openai/images/updated_prompt_feedback.png" alt="Platform Updated Prompt Feedback" style="max-width:50%">
 <br><em>圖 6：優化後 prompt 的回饋和評估結果，顯示輸出品質有進步。</em>
 
 #### 什麼時候停止迭代
@@ -381,7 +381,7 @@ print(f"Created Eval: {eval.id}")
 
 輸出裡應該會看到一個 eval ID，例如 `eval_...`。這就是剛剛建立的 eval 的 ID（如下圖）
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_set_config.png" alt="Platform Eval Configuration" style="max-width:50%">
+<img src="../../../../img/openai/images/eval_set_config.png" alt="Platform Eval Configuration" style="max-width:50%">
 <br><em>圖 7：平台的 Eval 介面，顯示資料來源設定和測試標準設定。</em>
 
 ### Grader 評分與解析
@@ -506,12 +506,12 @@ _Note: When you run it locally, graders other than `chemical_name_grader` may fa
 ### Dashboard Observability
 Eval runs and results can also be seen in the OpenAI Dashboard:  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_dashboard.png" alt="Eval dashboard" style="max-width:50%">
+<img src="../../../../img/openai/images/eval_dashboard.png" alt="Eval dashboard" style="max-width:50%">
 <br><em>Figure 8 - Eval dashboard showing evaluation runs and results.</em>
 
 
 We can also drill down into a specific eval run:  
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_run_results.png" alt="Eval results" style="max-width:50%">
+<img src="../../../../img/openai/images/eval_run_results.png" alt="Eval results" style="max-width:50%">
 <br><em>Figure 9 - Detailed eval run results showing grader scores and performance metrics.</em>
 
 
@@ -1074,12 +1074,12 @@ summarization_agent = await self_evolving_loop(summarization_agent)
 
 我們可以在 dashboard 的 logs 底下查看優化 workflow 的執行紀錄：  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent_log_traces.png" alt="Agent log traces" style="max-width:50%">
+<img src="../../../../img/openai/images/agent_log_traces.png" alt="Agent log traces" style="max-width:50%">
 <br><em>圖 10：Agent log traces，顯示 dashboard 裡的優化 workflow 執行紀錄。</em>
 
 也可以往下查看各個 agent 呼叫：  
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent_trace_details.png" alt="Agent trace details" style="max-width:50%">
+<img src="../../../../img/openai/images/agent_trace_details.png" alt="Agent trace details" style="max-width:50%">
 <br><em>圖 11：詳細的 agent trace，顯示各個 agent 呼叫和執行流程。</em>
 
 ### 持續監控

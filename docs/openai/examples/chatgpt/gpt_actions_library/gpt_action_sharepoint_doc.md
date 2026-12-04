@@ -50,7 +50,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_doc.ipynb
 
 ## 架構與範例
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/solution_1.gif)
+![](../../../../img/openai/images/solution_1.gif)
 
 
 這個方案用 Node.js Azure Function，依登入的使用者做這幾件事：
@@ -63,7 +63,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_doc.ipynb
 
 4. 回傳給 ChatGPT。GPT 就能像使用者上傳到對話的檔案一樣使用它們。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/solution_1_architecture.png)
+![](../../../../img/openai/images/solution_1_architecture.png)
 
 ## 應用程式資訊
 

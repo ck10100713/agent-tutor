@@ -294,7 +294,7 @@ print(json.dumps(response_multimodal.__dict__, default=lambda o: o.__dict__, ind
 
 下圖比較了兩種流程。
 
-![Responses vs Completions](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/comparisons.png)
+![Responses vs Completions](../../../img/openai/images/comparisons.png)
 
 ## 重點整理
 - Responses API 是有狀態的，用 response id 就能接續對話，不用自己維護完整歷史。

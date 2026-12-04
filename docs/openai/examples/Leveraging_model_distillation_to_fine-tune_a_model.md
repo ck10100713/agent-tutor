@@ -405,15 +405,15 @@ for model in models:
 
 選擇 gpt-4o 這個模型（一定要選對，你不會想蒸餾剛才跑的 4o-mini 的輸出）。再選 metadata `distillation: wine-distillation`，這樣只會篩出這篇 cookbook 跑出來的 stored completion。
 
-![Filtering out completions](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/filtering-out-completions.png)
+![Filtering out completions](../../img/openai/images/filtering-out-completions.png)
 
 選好 completion 之後，點右上角的「Distill」，就能用這些 completion 去 fine-tune 模型。點下去之後會自動建立跑 fine-tuning 所需的檔案。接著選 `gpt-4o-mini` 當 base model，參數保留預設（你也可以自己改，或反覆調整來提升表現）。
 
-![Distilling modal](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/distilling.png)
+![Distilling modal](../../img/openai/images/distilling.png)
 
 fine-tuning job 開始之後，可以在 fine-tuning 頁面拿到 job ID。我們會用它來監控 job 狀態，完成後也用它取得 fine-tuned 模型的 id。
 
-![Fine tuning job](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/fine-tuning-job.png)
+![Fine tuning job](../../img/openai/images/fine-tuning-job.png)
 
 ```python
 # copy paste your fine-tune job ID below

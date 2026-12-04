@@ -32,7 +32,7 @@ source: examples/chatgpt/rag-quickstart/gcp/Getting_started_with_bigquery_vector
 
 下面是這個方案的架構圖，後面會一步一步走過：
 
-![bigquery-rag-architecture.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/bigquery_rag_architecture.png)
+![bigquery-rag-architecture.png](../../../../../img/openai/images/bigquery_rag_architecture.png)
 
 ## 目錄
 
@@ -663,7 +663,7 @@ print(instructions)
 
 這個 GPT 現在能檢索資料來回答使用者問題，答案會更準確，也更貼近你的資料。下面是實際運作的樣子：
 
-![gcp-rag-quickstart-gpt.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gcp_rag_quickstart_gpt.png)
+![gcp-rag-quickstart-gpt.png](../../../../../img/openai/images/gcp_rag_quickstart_gpt.png)
 
 ## 重點整理
 

@@ -41,7 +41,7 @@ source: examples/multimodal/grounded_spatial_reasoning_layouts.ipynb
 可見的證據是空的平面圖 `empty.png`。模型要從圖本身推斷牆、門、樓梯、廁所、隔間、開口和可用的房間形狀。生成期間它看不到填好家具的參考圖或 gold JSON，這些留到評估時才用。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_figure_1_empty_vs_reference.png" alt="Figure 1: empty floorplan and hand-filled reference" width="90%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_figure_1_empty_vs_reference.png" alt="Figure 1: empty floorplan and hand-filled reference" width="90%">
 </p>
 <p align="center"><em>圖 1：生成時模型只看得到空的平面圖，填好的參考圖留給評估和質性比較。</em></p>
 
@@ -136,7 +136,7 @@ source: examples/multimodal/grounded_spatial_reasoning_layouts.ipynb
 每次執行的輸出會寫到 `eval_results.json`，並顯示在 trace viewer 裡。viewer 刻意做得很簡單，但讓評估迴圈變得具體：每次執行都在同一個地方顯示案例、模型、reasoning 設定、渲染狀態、validity 結果、語意依據分數和參考相似度分數。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_failed_run_viewer.png" alt="Example failed run in the trace viewer" width="90%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_failed_run_viewer.png" alt="Example failed run in the trace viewer" width="90%">
 </p>
 <p align="center"><em>viewer 裡顯示的一次失敗執行範例。</em></p>
 
@@ -154,7 +154,7 @@ source: examples/multimodal/grounded_spatial_reasoning_layouts.ipynb
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_run_1_valid_layout.png" alt="Run 1: empty floorplan, filled floorplan, and rendered floorplan" width="90%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_run_1_valid_layout.png" alt="Run 1: empty floorplan, filled floorplan, and rendered floorplan" width="90%">
 </p>
 <p align="center"><em>生成的規劃看起來合理，但跟人工參考答案的視覺相似度，不該是主要指標。</em></p>
 
@@ -185,7 +185,7 @@ JSON 比渲染圖更容易看出模型的解讀：
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_run_2_wrong_decomposition.png" alt="Run 2: empty floorplan, filled floorplan, and rendered floorplan" width="90%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_run_2_wrong_decomposition.png" alt="Run 2: empty floorplan, filled floorplan, and rendered floorplan" width="90%">
 </p>
 <p align="center"><em>看得到的家具規劃很合理，但房間配置的解讀在擺放之前就已經偏掉了。</em></p>
 
@@ -196,7 +196,7 @@ JSON 比渲染圖更容易看出模型的解讀：
 拆成兩階段之後，workflow 變得比較容易檢查，但短暫地變差了，而且是有用的那種變差。確定性的家具配置邏輯產出了 38 個工作站的規劃，因為需求被太廣泛地套用到模糊的 `other` 房間。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_run_8_overfilled_layout.png" alt="Run 8: overfilled rendered floorplan" width="75%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_run_8_overfilled_layout.png" alt="Run 8: overfilled rendered floorplan" width="75%">
 </p>
 <p align="center"><em>過度指定的家具配置契約把工作站需求套得太廣，導致不切實際的 38 個工作站規劃。</em></p>
 
@@ -209,7 +209,7 @@ JSON 比渲染圖更容易看出模型的解讀：
 在後期最強的案例裡，這次執行達到了物理上的有效性，雖然跟參考的房間配置還有一些語意上的分歧。候選在模型修復一次區域邊界問題之後達到 `completed_valid`，而剩下的桌子和收納櫃碰撞，由確定性幾何透過修復流程、正交旋轉搜尋、局部修復和一個小型的聯合重新排列後備方案清掉。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/grounded_spatial_run_15_trace_viewer.png" alt="Run 15: valid rendered floorplan and trace viewer" width="90%">
+  <img src="../../../img/openai/examples/multimodal/images/grounded_spatial_run_15_trace_viewer.png" alt="Run 15: valid rendered floorplan and trace viewer" width="90%">
 </p>
 <p align="center"><em>較難的辦公大樓案例中，第一個物理上有效的結果。GPT-5.5 產出有依據的配置規劃，確定性修復清掉最後的幾何錯誤。</em></p>
 

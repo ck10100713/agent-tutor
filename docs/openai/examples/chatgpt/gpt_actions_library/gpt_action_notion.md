@@ -387,9 +387,9 @@ paths:
 
 **注意！** 如果 integration 標記為「Public」，Notion 允許它使用 OAuth。請看 [Notion's Auth Documentation](https://developers.notion.com/docs/authorization)，判斷哪種 integration 路線最適合你的需求。
 
-![notion_connections.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/creating_notion_integration.png)
+![notion_connections.png](../../../../img/openai/images/creating_notion_integration.png)
 
-![sharing_notion_pages.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/sharing_notion_with_GPT.png)
+![sharing_notion_pages.png](../../../../img/openai/images/sharing_notion_with_GPT.png)
 
 ### 在 ChatGPT 裡
 

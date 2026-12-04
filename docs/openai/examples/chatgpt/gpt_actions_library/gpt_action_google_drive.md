@@ -396,20 +396,20 @@ Image or video files modified after a specific date	modifiedTime > '2012-06-04T1
 * 進入 Enabled API & Services，啟用 Google Drive API
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_api_services_pin.png "api_and_services")
+![alt_text](../../../../img/openai/images/gptactions_gd_api_services_pin.png "api_and_services")
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_nav_to_enabled_api.png "api_lib")
+![alt_text](../../../../img/openai/images/gptactions_gd_nav_to_enabled_api.png "api_lib")
 
 
 * 在搜尋列裡搜尋 Google Drive API：
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_search_google_drive_api.png "gpt_actions")
+![alt_text](../../../../img/openai/images/gptactions_gd_search_google_drive_api.png "gpt_actions")
 
 
 * 建立新的 OAuth 憑證（或用現有的）。注意，如果你還沒設定 OAuth 同意畫面，就需要先設定。
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_oauth_consent_screen.png "oauth_consent")
+![alt_text](../../../../img/openai/images/gptactions_gd_oauth_consent_screen.png "oauth_consent")
 
 
 
@@ -418,7 +418,7 @@ Image or video files modified after a specific date	modifiedTime > '2012-06-04T1
 * 接著前往 credentials，點 “+ Create Credentials”，再點 “Create Credentials”。下面是這個畫面已經設定好時的樣子。
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_go_to_create_credentials.png "creds")
+![alt_text](../../../../img/openai/images/gptactions_gd_go_to_create_credentials.png "creds")
 
 
 
@@ -427,7 +427,7 @@ Image or video files modified after a specific date	modifiedTime > '2012-06-04T1
 
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_oauthcid_and_csecret.png "id and secret")
+![alt_text](../../../../img/openai/images/gptactions_gd_oauthcid_and_csecret.png "id and secret")
 
 
 
@@ -454,7 +454,7 @@ Image or video files modified after a specific date	modifiedTime > '2012-06-04T1
 * 從 GPT Action 複製 callback URL
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_callbackurl_from_gpt_action.png "callback")
+![alt_text](../../../../img/openai/images/gptactions_gd_callbackurl_from_gpt_action.png "callback")
 
 
 
@@ -462,7 +462,7 @@ Image or video files modified after a specific date	modifiedTime > '2012-06-04T1
 * 在 “Authorized redirect URIs” 裡加入你的 callback URL
 
 
-![alt_text](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_gd_authorized_redirect_uris.png "image_tooltip")
+![alt_text](../../../../img/openai/images/gptactions_gd_authorized_redirect_uris.png "image_tooltip")
 
 
 

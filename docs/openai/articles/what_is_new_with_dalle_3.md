@@ -53,7 +53,7 @@ DALL·E-3 上線時帶來很多新功能，幫你生成想要的圖片。以下�
 
 _注意這個功能目前沒辦法關掉，不過你可以在 prompt 裡直接對 relabeler 下指示，一樣能得到很高的忠實度，後面的範例會示範。_
 
-![Prompt Rewriting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/dalle_3_improved_prompts.png)
+![Prompt Rewriting](../../img/openai/images/dalle_3/dalle_3_improved_prompts.png)
 
 ### Standard 與 HD 品質
 
@@ -61,11 +61,11 @@ DALL·E-3 新增 'quality' 參數，讓你調整所有生成結果的細節程�
 
 例如這裡有兩個 icon，分別是 'hd' 和 'standard' 品質。兩種品質的選擇通常看口味，但需要捕捉更多細節、質感，或把場景構圖弄得更好時，'hd' 常常比較好。
 
-![Icons](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/icons.jpg)
+![Icons](../../img/openai/images/dalle_3/icons.jpg)
 
 再看另一個例子，prompt 是 'An infinite, uniform grid of tessellated cubes.'，DALL·E 順手把它改寫成 _"An infinite, uniform grid of tessellated cubes painted carefully in an isometric perspective. The cubes are meticulously arranged in such a way that they seem to stretch endlessly into the distance. Each cube is identical to the next, with light reflecting consistently across all surfaces, underscoring their uniformity. This is a digitally rendered image."_：
 
-![Cubes](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/cubes.jpg)
+![Cubes](../../img/openai/images/dalle_3/cubes.jpg)
 
 ### 新尺寸
 
@@ -75,19 +75,19 @@ DALL·E-3 接受三種圖片尺寸：1024px x 1024px、1792px x 1024px 和 1024p
 
 這是方形的生成結果（HD 和 standard 品質都有）：
 
-![square_coffee](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/square_coffee.jpg)
+![square_coffee](../../img/openai/images/dalle_3/square_coffee.jpg)
 
 可以看到這些圖的取景貼近物品，像是在比較封閉的空間裡拍的，周圍有各種東西。
 
 這是同樣 prompt 用比較寬的長寬比的結果：
 
-![wide_coffee](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/wide_coffee.jpg)
+![wide_coffee](../../img/openai/images/dalle_3/wide_coffee.jpg)
 
 跟前面比，這些是特寫的形式。背景模糊，焦點更集中在物品本身，更像專業安排的攝影，而不是隨手拍。
 
 最後是直幅：
 
-![tall_coffee](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/tall_coffee.jpg)
+![tall_coffee](../../img/openai/images/dalle_3/tall_coffee.jpg)
 
 這些更像手機照片，比較隨性自然，動作也比較多：慢慢滴落的咖啡，或是從壺裡倒出來的畫面。
 
@@ -99,11 +99,11 @@ DALL·E-3 新增兩種風格：natural 和 vivid。natural 風格比較接近 DA
 
 這是同樣 prompt 用 vivid 風格的例子。vivid 電影感強很多（而且很好看），但如果你不需要那種效果，可能會太搶眼。
 
-![vivid_coffee](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/vivid_coffee.jpg)
+![vivid_coffee](../../img/openai/images/dalle_3/vivid_coffee.jpg)
 
 很多情況我比較喜歡 natural 風格，例如這張湯瑪斯·科爾（Thomas Cole）《Desolation》風格的畫：
 
-![thomas_cole](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/thomas_cole.jpg)
+![thomas_cole](../../img/openai/images/dalle_3/thomas_cole.jpg)
 
 ## 範例與 Prompt
 
@@ -113,7 +113,7 @@ DALL·E-3 新增兩種風格：natural 和 vivid。natural 風格比較接近 DA
 
 你有沒有為網站或 app 找不到完美的 icon 而苦惱過？如果有個客製 icon 產生器 app，讓你選 icon 的風格、尺寸和主題，然後從 DALL·E 生成的圖產出客製 SVG，應該很棒。這是我用 DALL·E-3 生成的一些網站 icon：
 
-![icon_set](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/icon_set.jpg)
+![icon_set](../../img/openai/images/dalle_3/icon_set.jpg)
 
 這裡我用 Potrace 把圖片轉成 SVG，你可以在[這裡](https://potrace.sourceforge.net/)下載。我是這樣轉換圖片的：
 
@@ -131,27 +131,27 @@ convert cat.jpg -brightness-contrast 50x50 cat.jpg
 
 DALL·E-3 很適合幫公司或產品的 logo 設計起個頭。用 'Vector logo design of a Greek statue, minimalistic, with a white background' 當 prompt，我得到下面的結果：
 
-![logo_greece](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/logo_greece.jpg)
+![logo_greece](../../img/openai/images/dalle_3/logo_greece.jpg)
 
 這是我做的另一個 logo，給一間阿拉伯咖啡店：
 
-![logo_arabia](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/logo_arabia.jpg)
+![logo_arabia](../../img/openai/images/dalle_3/logo_arabia.jpg)
 
 要在既有 logo 上迭代的話，我拿 OpenAI 的 logo，請 GPT-4V 描述它，再請 DALL·E 生成這個 logo 的變化版：
 
-![iteration](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/iteration.jpg)
+![iteration](../../img/openai/images/dalle_3/iteration.jpg)
 
 ### 客製刺青
 
 DALL·E-3 很會生成線稿，可以拿來做客製刺青。這是我用 DALL·E-3 生成的一些線稿：
 
-![tattoos](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/tattoos.jpg)
+![tattoos](../../img/openai/images/dalle_3/tattoos.jpg)
 
 ### 模切貼紙與 T 恤
 
 如果能用 DALL·E-3 生成客製模切貼紙和 T 恤，再串接 Printful 或 Stickermule 這類 print-on-demand 服務呢？幾分鐘內就能拿到客製貼紙或 T 恤，完全不用設計經驗。這是我用 DALL·E-3 生成的一些貼紙：
 
-![stickers](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/stickers.jpg)
+![stickers](../../img/openai/images/dalle_3/stickers.jpg)
 
 ### Minecraft 造型（Skin）
 
@@ -159,7 +159,7 @@ DALL·E-3 很會生成線稿，可以拿來做客製刺青。這是我用 DALL·
 
 這是我做出來的結果，可能還需要修一修，但我覺得是個不錯的起點：
 
-![minecraft](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/minecraft.jpg)
+![minecraft](../../img/openai/images/dalle_3/minecraft.jpg)
 
 ### 還有更多⋯⋯
 
@@ -176,7 +176,7 @@ DALL·E-3 很會生成線稿，可以拿來做客製刺青。這是我用 DALL·
 
 我們才剛開始摸索 DALL·E-3 能做到什麼。這裡是我目前看過最棒的一些風格、生成結果和 prompt。有些圖我找不到原作者，如果你知道是誰做的，請告訴我！
 
-![collage](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/collage.jpg)
+![collage](../../img/openai/images/dalle_3/collage.jpg)
 
 來源：
 
@@ -197,19 +197,19 @@ DALL·E-3 還很新，還有很多它不擅長的事（也可能是我還沒摸�
 
 DALL·E 很不擅長生成看起來真實的網站、app 等等，常常生成的像是網頁設計師的作品集頁面。這是我目前做出最好的結果：
 
-![websites](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/websites.jpg)
+![websites](../../img/openai/images/dalle_3/websites.jpg)
 
 ### 無縫貼圖（Seamless Textures）
 
 DALL·E-3 感覺離生成無縫貼圖只差一點點。常常生成得很棒，只是邊緣稍微被切掉，或有一些瑕疵。看下面的例子：
 
-![seamless](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/seamless.jpg)
+![seamless](../../img/openai/images/dalle_3/seamless.jpg)
 
 ### 字型
 
 用 DALL·E 生成客製字型或迭代字母設計應該很酷，但我還沒辦法讓它成功。這是我目前做出最好的結果：
 
-![fonts](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_3/fonts.jpg)
+![fonts](../../img/openai/images/dalle_3/fonts.jpg)
 
 ## 更多資源
 

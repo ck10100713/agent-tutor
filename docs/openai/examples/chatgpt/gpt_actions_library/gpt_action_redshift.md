@@ -448,7 +448,7 @@ paths:
 
 你現在部署好了一個 GPT，它透過 AWS 的 middleware 以已驗證的方式連到 Redsfhit。有權限的使用者（在 Cognito 裡的）現在可以查詢你的資料庫來做資料分析任務：
 
-![../../../images/redshift_gpt.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/redshift_gpt.png)
+![../../../images/redshift_gpt.png](../../../../img/openai/images/redshift_gpt.png)
 
 
 ## 重點整理

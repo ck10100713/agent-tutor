@@ -222,7 +222,7 @@ paths:
 
 點 "CREATE CREDENTIALS" 並選 "Oauth client ID"。"Application type" 選 "Web Application"，並填入應用名稱（見下圖）。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gcp-function-middleware-oauthclient.png)
+![](../../../../img/openai/images/gcp-function-middleware-oauthclient.png)
 
 在跳出的 "OAuth client created" 對話框裡，記下
 
@@ -244,7 +244,7 @@ paths:
 
 編輯你稍早在 Google Cloud 建立的 OAuth 2.0 Client ID，加上建立 custom action 後拿到的 callback URL。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gcp-function-middleware-oauthcallback.png)
+![](../../../../img/openai/images/gcp-function-middleware-oauthcallback.png)
 
 ### 測試 GPT
 

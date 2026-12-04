@@ -60,9 +60,9 @@ Workday 是雲端平台，提供人力資本管理、薪資和財務管理的解
 
 *Redirection URI 要在 GPT 設定頁選了 OAuth 當驗證方式之後才看得到。* 
 
-![workday-cgpt-oauth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/workday-cgpt-oauth.png)
+![workday-cgpt-oauth.png](../../../../img/openai/images/workday-cgpt-oauth.png)
 
-![workday-api-client.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/workday-api-client.png)
+![workday-api-client.png](../../../../img/openai/images/workday-api-client.png)
 
 想深入了解可以看 [Workday Community 的 API client 頁面](https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/gpt_actions_library/(https:/doc.workday.com/admin-guide/en-us/authentication-and-security/authentication/oauth/dan1370797831010.html))*（需要 community 帳號）*。
 
@@ -100,9 +100,9 @@ Workday 是雲端平台，提供人力資本管理、薪資和財務管理的解
 在 Workday 對員工執行動作需要員工 ID，所以在做任何查詢之前要先取得。我們的做法是在驗證完成後呼叫一個 Workday RAAS report，它會回傳目前登入的使用者。也許光用 REST API 呼叫也能做到。ID 取回來之後，其他所有動作都會用它。
 
 RAAS report 範例：使用 Current User 欄位，會回傳透過 OAuth 驗證的那位員工。    
-![custom-report-workday-01.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/custom-report-workday-01.png)
+![custom-report-workday-01.png](../../../../img/openai/images/custom-report-workday-01.png)
 
-![custom-report-workday-02.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/custom-report-workday-02.png)
+![custom-report-workday-02.png](../../../../img/openai/images/custom-report-workday-02.png)
 
 ### OpenAPI Schema
 
@@ -419,9 +419,9 @@ components:
 
 這個整合可以簡化 HR 流程，讓員工快速查到個人資料，也讓請 PTO 變簡單。這份指南是個可調整的框架，你可以很容易地加入更多 action，進一步擴充 GPT 的能力。
 
-![workday-gpt.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/workday-gpt.png)
+![workday-gpt.png](../../../../img/openai/images/workday-gpt.png)
 
-![pto-request.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/pto-request.png)
+![pto-request.png](../../../../img/openai/images/pto-request.png)
 
 ## 重點整理
 - Custom Actions 用 OAuth 連 Workday，Client ID 和 Secret 來自 Workday 的 API client，Redirection URI 來自 GPT。

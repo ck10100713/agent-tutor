@@ -33,7 +33,7 @@ Agent 跑過很多 session，每次開始時都不記得前面的事。Dreaming 
 
 [Dreams](https://platform.claude.com/docs/en/managed-agents/dreams) 是 Managed Agents 的 research preview：一個 dream 會同時讀 memory store 和過去的 session，並把整理過的副本寫進新的 store。這份 cookbook 是自己用 [dynamic workflow](https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration#dynamic-workflows) 做出同樣的概念：prompt、模型和輸入都由你選，而且 dream 會直接更新你原本的 store。
 
-![How it works: export your agent's finished sessions as transcript files, one per session; dream over them in one session, with the files read-only and the memory store read-write, where your message describes the work and the lead agent writes the workflow and starts it as a workflow run, one analyzer per file, then the organizer once; your agent mounts the memory store read-only, so its next session starts from what the earlier ones learned. Every night at 1 AM, cron runs dreaming_nightly.py on the sessions since the last run.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/memory_distill/dreaming_how_it_works.png)
+![How it works: export your agent's finished sessions as transcript files, one per session; dream over them in one session, with the files read-only and the memory store read-write, where your message describes the work and the lead agent writes the workflow and starts it as a workflow run, one analyzer per file, then the organizer once; your agent mounts the memory store read-only, so its next session starts from what the earlier ones learned. Every night at 1 AM, cron runs dreaming_nightly.py on the sessions since the last run.](../../img/claude/managed_agents/example_data/memory_distill/dreaming_how_it_works.png)
 
 運作方式：
 
@@ -230,7 +230,7 @@ print(inspect.getsource(md.export_session))
 
 ### 定義做夢的 agent
 
-![The workflow: your user.message states the goal in plain words: the transcripts, the memory directory and your two agents. In one session, the lead agent writes the workflow and starts it, then reports; it reads no transcripts. The platform runs the workflow's two phases: Analyze, one analyzer per transcript, each verifying, enriching and adding to memory, then Organize, one organizer, once. The result is the memory store: linked files, with _index.md first.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/memory_distill/dreaming_flow.png)
+![The workflow: your user.message states the goal in plain words: the transcripts, the memory directory and your two agents. In one session, the lead agent writes the workflow and starts it, then reports; it reads no transcripts. The platform runs the workflow's two phases: Analyze, one analyzer per transcript, each verifying, enriching and adding to memory, then Organize, one organizer, once. The result is the memory store: linked files, with _index.md first.](../../img/claude/managed_agents/example_data/memory_distill/dreaming_flow.png)
 
 這一步建三個 agent：lead agent、analyzer 和 organizer。做夢的是 analyzer，一份 transcript 一個。Analyzer 和 organizer 是 **predefined agent**：你先建好它們，再列在 lead agent 的 `workflows.predefined_agents` 裡。
 

@@ -229,7 +229,7 @@ components:
 13. 複製 Client ID 和 Secret，之後在 GPT 設定 OAuth 時使用
 
 
-![confluence_gpt.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/confluence_gpt.png)
+![confluence_gpt.png](../../../../img/openai/images/confluence_gpt.png)
 
 ### 在 ChatGPT 裡設定
 

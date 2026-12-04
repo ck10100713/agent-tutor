@@ -23,7 +23,7 @@ source: customer-support-agent/README.md
 - AWS 帳號（有 Bedrock 權限）、IAM 使用者的 access key 和 secret
 - 一個 Bedrock knowledge base（下面有建立步驟）
 
-![preview](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/preview.png)
+![preview](../../img/quickstarts/customer-support-agent/tutorial/preview.png)
 
 ## 主要功能
 
@@ -73,16 +73,16 @@ BAWS_SECRET_ACCESS_KEY=your_aws_secret_key
 3. 在左側選單點「Users」
 
 4. 點「Create user」，照提示建立新使用者
-   ![Add User](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/create-user.png)
+   ![Add User](../../img/quickstarts/customer-support-agent/tutorial/create-user.png)
 5. 在 Set Permission 頁選「Attach policies directly」
-   ![Attach Policy](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/attach.png)
+   ![Attach Policy](../../img/quickstarts/customer-support-agent/tutorial/attach.png)
 5. 在權限頁使用「AmazonBedrockFullAccess」policy
-   ![Attach Policy](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/bedrock.png)
+   ![Attach Policy](../../img/quickstarts/customer-support-agent/tutorial/bedrock.png)
 6. 檢查並建立使用者
 7. 在 Summary 頁點 Create access key。
 8. 接著選「Application running on an AWS compute service」。想的話加個描述，然後點「Create」。
 9. 這時會顯示 Access Key ID 和 Secret Access Key。注意這些 key 只會在建立時顯示一次，務必安全地保存。
-   ![Access Keys](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/access-keys.png)
+   ![Access Keys](../../img/quickstarts/customer-support-agent/tutorial/access-keys.png)
 8. 把這兩個 key 複製到 `.env.local`
 
 注意：務必保管好你的 key，不要公開分享。
@@ -113,10 +113,10 @@ app 會在對話中用這些 knowledge base 做 context 檢索。
 2. 在左側選單的「More」下點「Knowledge base」。
 
 3. 點「Create knowledge base」。
-   ![Create Knowledge Base](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/create-knowledge-base.png)
+   ![Create Knowledge Base](../../img/quickstarts/customer-support-agent/tutorial/create-knowledge-base.png)
 4. 幫 knowledge base 取名。可以保留「Create a new service role」。
 5. 選 knowledge base 的來源。這個範例用 Amazon S3 儲存服務。
-   ![Choose Source](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/customer-support-agent/tutorial/choose-source.png)
+   ![Choose Source](../../img/quickstarts/customer-support-agent/tutorial/choose-source.png)
 
    注意：用 S3 的話，要先建一個 bucket 來上傳檔案。也可以等 knowledge base 建好之後再上傳檔案。
 

@@ -82,7 +82,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_middleware_azure_function.ipynb
 
 ##### 第 1 部分：建立 Function
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/create_function_app.png)
+![](../../../../img/openai/images/create_function_app.png)
 
 1. 建立 [Azure Function app](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview?pivots=programming-language-csharp)。我用下面的設定，你可以用自己習慣的。注意不是每個語言 / 作業系統都能直接在 console 編輯 function，我選的組合可以。我其他都用預設值，只做了下面的選擇。這組設定可以直接用在 SharePoint Node.js 方案，見[這裡](https://cookbook.openai.com/examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_doc)和[這裡](https://cookbook.openai.com/examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text)。 
 
@@ -148,7 +148,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_middleware_azure_function.ipynb
 
 10. 點進剛建好的 function（可能要按 refresh 才看得到）。點 **Get Function URL** 並存起來，用 Postman 測試。之後貼進 GPT 時，建立 OpenAPI spec 也會用到。 
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/get_function_url.png)
+![](../../../../img/openai/images/get_function_url.png)
 
 11. 回到 function app，點 **Configuration。**顯示 `MICROSOFT_PROVIDER_AUTHENTICATION_SECRET` 這個變數的值，複製起來（點 advanced edit 才能複製），**存起來備用。**  
 

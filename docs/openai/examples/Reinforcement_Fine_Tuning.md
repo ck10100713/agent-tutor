@@ -734,7 +734,7 @@ multi_python_grader_tool_call = {
 
 下面是它的訓練曲線，綠色是訓練集 reward，藍色是測試集 reward：
 
-![RFT String Grader](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/rft_string_grader.png)
+![RFT String Grader](../../img/openai/images/rft_string_grader.png)
 
 ### Model Grader 1
 為了解決這個限制，我們改用更進階的做法：**model grader**。以模型為基礎的 grader 可以把語意理解和細微差別放進回饋裡，碰到領域專有的同義詞或需要模糊推理時特別有用。
@@ -868,7 +868,7 @@ rubric 一開始給出合理的回饋，但模型很快就找到漏洞，開始 
 
 下面是它的訓練曲線（綠色是訓練 reward，藍色是測試 reward）：
 
-![RFT Model Hacking](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/rft_hacking.png)
+![RFT Model Hacking](../../img/openai/images/rft_hacking.png)
 
 ### Model Grader 2
 為了減輕這個 reward hack，我們改良 grader prompt：把期望講得更清楚、對輸出加更嚴格的限制，並提供正確與錯誤行為的對照範例。我們再 用 `o3` 反覆迭代，用 base `o4-mini` 的預測和前一個被 hack 的 fine-tuned model 範例來設計並驗證 grader。這個新版 grader 還有一點很重要：降低 *lexical_similarity* 的權重，讓 *clinical_similarity* 佔上風。
@@ -1165,7 +1165,7 @@ except requests.exceptions.RequestException as e:
 
 下面是我們的訓練曲線，綠色和橘色是訓練集，藍色和紅色是測試子集：
 
-![RFT Dashboard Example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/rft_dashboard_modelgrader2.png)
+![RFT Dashboard Example](../../img/openai/images/rft_dashboard_modelgrader2.png)
 
 訓練期間，測試集上的評估 run 會直接記錄到 [Evaluation API](https://platform.openai.com/evaluations?tab=runs)。你可以去那裡追蹤樣本的表現，看預測怎麼隨時間演變。
 

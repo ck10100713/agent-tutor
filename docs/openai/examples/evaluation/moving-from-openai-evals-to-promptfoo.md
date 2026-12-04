@@ -76,7 +76,7 @@ promptfoo view
 promptfoo validate config -c promptfooconfig.yaml
 ```
 
-![Promptfoo results view after running the recreated evaluation](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/promptfoo-custom-example-view.png)
+![Promptfoo results view after running the recreated evaluation](../../../img/openai/images/promptfoo-custom-example-view.png)
 
 ### 驗證遷移後的評測
 

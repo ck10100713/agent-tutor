@@ -277,7 +277,7 @@ DESCRIBE SECURITY INTEGRATION CHATGPT_INTEGRATION;
 需要的資訊在這 3 列：
 
 
-![../../../images/snowflake_direct_oauth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/snowflake_direct_oauth.png)
+![../../../images/snowflake_direct_oauth.png](../../../../img/openai/images/snowflake_direct_oauth.png)
 
 
 * 用 SHOW_OAUTH_CLIENT_SECRETS 取得 OAuth Client Secret

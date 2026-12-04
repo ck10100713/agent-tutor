@@ -234,7 +234,7 @@ plot_file = client.files.create(
 
 來載入圖表吧！
 
-![The Image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/NotRealCorp_chart.png)
+![The Image](../../img/openai/images/NotRealCorp_chart.png)
 
 很棒！只用一句話，我們就讓 assistant 用 code interpreter 計算獲利，並畫出三個通路的折線圖。<br><br>
 現在投影片有漂亮的視覺圖了，但我們還想要搭配一些洞見。
@@ -344,7 +344,7 @@ dalle_file = client.files.create(
 ```
 
   
-![Image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dalle_image.png)
+![Image](../../img/openai/images/dalle_image.png)
 
 ## 4. 製作投影片
 
@@ -546,11 +546,11 @@ with open("data/created_slides.pptx", "wb") as f:
 
 標題頁：
 
-![Title Slide](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/title_slide.png)
+![Title Slide](../../img/openai/images/title_slide.png)
 
 資料頁：
 
-![Data Slide](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/data_vis_slide.png)
+![Data Slide](../../img/openai/images/data_vis_slide.png)
 
 ## 5. 結論
 

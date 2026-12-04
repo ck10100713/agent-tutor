@@ -133,7 +133,7 @@ def image_to_data_url(image_path: str | Path) -> str:
 
 這個範例刻意放了很小的 email 和電話欄位，而不只是較大的手寫姓名。圖片被降低解析度時，最先劣化的就是這類細節。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3C_insurance_form.png" alt="Handwritten insurance form" style="max-width: 100%; width: 720px;" />
+<img src="../../../img/openai/images/3C_insurance_form.png" alt="Handwritten insurance form" style="max-width: 100%; width: 720px;" />
 
 
 ````python
@@ -192,7 +192,7 @@ display(Markdown(f"### Extracted insurance form\n\n```json\n{json.dumps(handwrit
 
 下面的範例用 `Ticket To The Arts` 版面，要求完整轉錄四則刊登內容，同時固定 image detail 不變。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/newspaper.png" alt="Newspaper clipping" style="max-width: 100%; width: 720px;" />
+<img src="../../../img/openai/examples/multimodal/images/newspaper.png" alt="Newspaper clipping" style="max-width: 100%; width: 720px;" />
 
 
 ````python
@@ -238,7 +238,7 @@ display(Markdown(f"### Transcription preview\n\n```text\n{section_response.outpu
 
 下面的平面圖是個好例子，任務已經超出轉錄。要答對，模型得讀房間標籤、理解空間關係，並利用圖上可見的尺寸算出數值。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/apartment_floorplan.png" alt="Apartment floorplan" style="max-width: 100%; width: 720px;" />
+<img src="../../../img/openai/examples/multimodal/images/apartment_floorplan.png" alt="Apartment floorplan" style="max-width: 100%; width: 720px;" />
 
 
 ````python
@@ -291,7 +291,7 @@ display(Markdown(f"### Floorplan reasoning result\n\n```json\n{json.dumps(floorp
 
 圖表理解也有同樣的模式。如果任務只是讀標題或找出某一個點的數值，預設設定可能就夠了。但如果答案取決於比較多條數列、追蹤相鄰區間的變化，或估計隨時間的趨勢，推理就會變成限制因素。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/NotRealCorp_chart.png" alt="Line chart" style="max-width: 100%; width: 720px;" />
+<img src="../../../img/openai/images/NotRealCorp_chart.png" alt="Line chart" style="max-width: 100%; width: 720px;" />
 
 
 ````python
@@ -341,7 +341,7 @@ display(Markdown(f"### Chart reasoning result\n\n```json\n{json.dumps(chart_resu
 
 密集的比賽賽程表很適合用來測試 reasoning，因為模型要在擁擠的版面中沿著路徑追蹤，分清左右兩邊的區域，並在不迷失結構的情況下找出最終結果。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/bracket.png" alt="Tournament bracket" style="max-width: 100%; width: 1000px;" />
+<img src="../../../img/openai/examples/multimodal/images/bracket.png" alt="Tournament bracket" style="max-width: 100%; width: 1000px;" />
 
 
 ````python
@@ -403,7 +403,7 @@ Code Interpreter 在這些視覺任務特別有用：
 
 實務上，這個組合（code interpreter 加上明確的框格式）通常比單次視覺呼叫更可靠、更可重現。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/police_form.png" alt="Police report form" style="max-width: 100%; width: 720px;" />
+<img src="../../../img/openai/examples/multimodal/images/police_form.png" alt="Police report form" style="max-width: 100%; width: 720px;" />
 
 
 ````python

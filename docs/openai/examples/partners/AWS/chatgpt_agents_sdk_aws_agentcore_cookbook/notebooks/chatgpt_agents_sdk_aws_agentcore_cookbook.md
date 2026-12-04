@@ -34,7 +34,7 @@ Eliza 跟 OpenAI 合作的 cookbook。
 
 **Model Context Protocol (MCP)** 讓 ChatGPT 能發現 tool、用結構化輸入呼叫、再收到結構化結果。這個 repo 裡的 **MCP adapter** 就是對外提供三個航班 tool 的 server，它會檢查 request、跑 agent，並在把結果回給 ChatGPT 之前先驗證回應。
 
-![Default request flow: ChatGPT sends a tool call through the hosted tunnel and local tunnel-client to the MCP adapter and local Agents SDK agent. The agent calls Amazon Bedrock and exports traces to AWS.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/images/cookbook-boundaries.svg)
+![Default request flow: ChatGPT sends a tool call through the hosted tunnel and local tunnel-client to the MCP adapter and local Agents SDK agent. The agent calls Amazon Bedrock and exports traces to AWS.](../../../../../../img/openai/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/images/cookbook-boundaries.svg)
 
 圖上的箭頭是 tool request 的走向，結果會沿同一條路徑回來，**widget**（ChatGPT 裡的一個小 HTML 畫面）負責顯示驗證過的結果。在 MCP 裡，結果放在 `structuredContent` 欄位。widget 自己不會呼叫航班後端。
 
@@ -235,7 +235,7 @@ print("Typed MCP server and self-contained widget validated.")
 
 **Evaluation（評估）** 檢查輸出是否符合預期，**Tracing** 記錄執行過程中發生了什麼。這份 cookbook 用 Promptfoo 幫回應打分數，用 AgentCore Observability 檢視執行紀錄，兩者是分開的檢查。
 
-![Promptfoo scores fresh agent responses before release. AWS receives traces by default, with OpenAI Traces available in dual mode. An optional AWS evaluation path scores a dedicated Runtime's completed spans.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/images/tracing-evaluation-paths.svg)
+![Promptfoo scores fresh agent responses before release. AWS receives traces by default, with OpenAI Traces available in dual mode. An optional AWS evaluation path scores a dedicated Runtime's completed spans.](../../../../../../img/openai/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/images/tracing-evaluation-paths.svg)
 
 [Promptfoo](https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/runtime-agent/promptfooconfig.agent.cjs) 會把三個航班情境送進本機的 Agents SDK workflow，再檢查每個回應的結構跟預期行為。**AWS Distro for OpenTelemetry (ADOT)** 負責在 agent 裡埋點，記錄 span 並匯出到 AWS。預設是 `COOKBOOK_TRACING_MODE=aws`，`dual` 則會另外用獨立的 `OPENAI_TRACE_API_KEY` 把 trace 也送到 OpenAI。
 

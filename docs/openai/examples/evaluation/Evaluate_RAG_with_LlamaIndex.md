@@ -35,7 +35,7 @@ LLM 是用大量資料訓練出來的，但裡面不會有你自己的資料。R
 
 就算你要做的是 chatbot 或 agent，也需要懂 RAG 的技巧，才知道怎麼把資料送進應用程式。
 
-![RAG Overview](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/llamaindex_rag_overview.png)
+![RAG Overview](../../../img/openai/images/llamaindex_rag_overview.png)
 
 **RAG 的幾個階段**
 

@@ -90,7 +90,7 @@ OpenAI Agents SDK 支援多種讓 agent 一起工作的模式：
 
 我們的系統採用**中心輻射式設計**。**Portfolio Manager agent** 是中心（中央協調者），**專家 agent** 是輻條。使用者的問題（例如「預計降息會怎麼影響我持有的 GOOGL？」）會先交給 Portfolio Manager。Portfolio Manager agent 的 prompt 要它拆解問題，並委派給合適的專家 agent。它把每位專家當成可呼叫的 tool，用來處理分析的對應部分。三位專家都回報給 Portfolio Manager，再由它整合出給使用者的最終答案。
 
-![Multi-Agent Investment Report Workflow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_agent_architecture.png)
+![Multi-Agent Investment Report Workflow](../../../../img/openai/images/multi_agent_collab_agent_architecture.png)
 
 
 
@@ -379,19 +379,19 @@ Alphabet 的核心業務由數位廣告（Google Search、YouTube）的主導地
 
 主要圖表：
 
-![GOOGL Daily Returns](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_googl_daily_returns.png)
-![GOOGL Moving Averages](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_googl_moving_averages.png)
-![GOOGL RSI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_googl_rsi.png)
-![GOOGL Rolling Volatility](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_googl_rolling_volatility.png)
-![Cumulative Return Comparison](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_cumulative_return_comparison.png)
-![Rolling Volatility Comparison](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_rolling_volatility_comparison.png)
-![Rolling Corr/Reg Daily Fed Funds](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_rolling_corr_reg_daily_fedfunds.png)
-![Rolling Corr/Reg Daily 10Y](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_rolling_corr_reg_daily_dgs10.png)
-![Rolling Corr/Reg Weekly Fed Funds](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_rolling_corr_reg_weekly_fedfunds.png)
-![Rolling Corr/Reg Weekly 10Y](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_rolling_corr_reg_weekly_dgs10.png)
-![GOOGL Quarterly Trends](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_GOOGL_quarterly_trends.png)
-![GOOGL Quarterly Margins](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_GOOGL_quarterly_margins.png)
-![GOOGL Analyst Recommendations Trend](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_collab_GOOGL_analyst_recommendations_trend.png)
+![GOOGL Daily Returns](../../../../img/openai/images/multi_agent_collab_googl_daily_returns.png)
+![GOOGL Moving Averages](../../../../img/openai/images/multi_agent_collab_googl_moving_averages.png)
+![GOOGL RSI](../../../../img/openai/images/multi_agent_collab_googl_rsi.png)
+![GOOGL Rolling Volatility](../../../../img/openai/images/multi_agent_collab_googl_rolling_volatility.png)
+![Cumulative Return Comparison](../../../../img/openai/images/multi_agent_collab_cumulative_return_comparison.png)
+![Rolling Volatility Comparison](../../../../img/openai/images/multi_agent_collab_rolling_volatility_comparison.png)
+![Rolling Corr/Reg Daily Fed Funds](../../../../img/openai/images/multi_agent_collab_rolling_corr_reg_daily_fedfunds.png)
+![Rolling Corr/Reg Daily 10Y](../../../../img/openai/images/multi_agent_collab_rolling_corr_reg_daily_dgs10.png)
+![Rolling Corr/Reg Weekly Fed Funds](../../../../img/openai/images/multi_agent_collab_rolling_corr_reg_weekly_fedfunds.png)
+![Rolling Corr/Reg Weekly 10Y](../../../../img/openai/images/multi_agent_collab_rolling_corr_reg_weekly_dgs10.png)
+![GOOGL Quarterly Trends](../../../../img/openai/images/multi_agent_collab_GOOGL_quarterly_trends.png)
+![GOOGL Quarterly Margins](../../../../img/openai/images/multi_agent_collab_GOOGL_quarterly_margins.png)
+![GOOGL Analyst Recommendations Trend](../../../../img/openai/images/multi_agent_collab_GOOGL_analyst_recommendations_trend.png)
 
 量化觀點的原創之處在於聚焦情境分析和不高的利率敏感度，並因為不單純跟隨共識而符合公司願景。限制包括疫情後的資料窗口較短，以及 GOOGL 的價格受利率以外的多重因素（AI、廣告市場、監管）驅動。
 

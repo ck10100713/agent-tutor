@@ -654,7 +654,7 @@ plt.show()
 
     ![](SDG1_files/out_34_0.png)
 
-![elbow_chart](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/elbow_chart.png)
+![elbow_chart](../../img/openai/images/elbow_chart.png)
 
 為了示範，我們選 5 當最佳群數，說明只要大致正確，選在哪裡不太重要。分類資料有很多種正確的方式。我們也記錄每筆資料屬於哪個群。
 

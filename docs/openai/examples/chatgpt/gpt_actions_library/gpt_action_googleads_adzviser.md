@@ -48,7 +48,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_googleads_adzviser.ipynb
 
 ## Demo / 範例
 
-![GPT Search Term Analysis Part 1](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_googleads_search_term_analysis_1.png)![GPT Search Term Analysis Part 2](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_googleads_search_term_analysis_2.png)
+![GPT Search Term Analysis Part 1](../../../../img/openai/images/gptactions_googleads_search_term_analysis_1.png)![GPT Search Term Analysis Part 2](../../../../img/openai/images/gptactions_googleads_search_term_analysis_2.png)
 
 ## 應用程式資訊
 
@@ -500,7 +500,7 @@ Step 2. Use '/google_ads_audit/<specfic_section_to_check>' function to retrieve 
 
 下面是跟這個第三方應用程式設定驗證的步驟。有疑問可以看 [Getting Started 範例](https://platform.openai.com/docs/actions/getting-started)。
 
-![GPT OAuth Settings](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_adzviser_oauth.png)
+![GPT OAuth Settings](../../../../img/openai/images/gptactions_adzviser_oauth.png)
 
 ### 在 ChatGPT 裡設定
 

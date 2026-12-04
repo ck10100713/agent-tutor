@@ -199,12 +199,12 @@ paths:
 
 1. 進入 Salesforce Setup
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_setup.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_setup.png)
 
 2. 搜尋 “App Manager”
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_manager.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_manager.png)
 
 3. 點 “New Connected App”
 4. 輸入 Connected App 名稱
@@ -213,12 +213,12 @@ paths:
 7. 填入 callback URL（先用佔位的，例如 https://chat.openai.com/aip//oauth/callback，之後在 ChatGPT 建好 Action 再更新） 
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_oauth2.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_oauth2.png)
 
 8. 選 “Selected OAuth Scopes” 並給予適當權限。範圍請依你們內部的資安政策決定。 
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_scope.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_scope.png)
 
 9. 確認以下選項都已勾選：
 - Enable Client Credentials Flow
@@ -228,7 +228,7 @@ paths:
 - Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization Flows
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_settings_condensed.png) 
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_settings_condensed.png) 
 
 11. 儲存你的 New Connected App
 12. 在 “Consumer Key and Secret” 下點 “Manage Consumer Details”。用寄到你帳號 email 的驗證碼驗證身分，然後複製 key 和 secret。 
@@ -236,7 +236,7 @@ paths:
 - Salesforce Consumer Secret = ChatGPT Client Secret
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_credentials.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_credentials.png)
 
 13. 回到 App 頁面
 14. 點 “Manage” 
@@ -244,7 +244,7 @@ paths:
 16. 在 OAuth Policies 底下，勾選 “Enable Token Exchange Flow”
 
 
-![gptactions_salesforce.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt_actions_salesforce_token.png)
+![gptactions_salesforce.png](../../../../img/openai/images/gpt_actions_salesforce_token.png)
 
 17. 按儲存
 

@@ -185,7 +185,7 @@ paths:
 - 建立新的 OAuth 憑證（或使用現有的）
 - 找到 OAuth Client ID 和 Client Secret，並安全地保存這兩個值（見下方截圖）
 
-![gptactions_BigQuery_auth.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_BigQuery_auth.png)
+![gptactions_BigQuery_auth.png](../../../../img/openai/images/gptactions_BigQuery_auth.png)
 
 ### 在 ChatGPT 裡
 

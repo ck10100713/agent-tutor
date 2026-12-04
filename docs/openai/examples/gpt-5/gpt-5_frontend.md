@@ -136,7 +136,7 @@ make_website_and_open_in_browser(
 
 一行 prompt、一次生成，結果不錯。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retro_dark.png" style="width:60vw; display:block; margin:auto;">
+<img src="../../../img/openai/images/retro_dark.png" style="width:60vw; display:block; margin:auto;">
 
 
 現在引導它改成比較亮、比較柔和的風格。
@@ -159,11 +159,11 @@ make_website_and_open_in_browser(
 
 可以看到 GPT-5 很好引導，一行字就能輕鬆改掉整個應用的樣子。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retro_light.png" style="width:60vw; display:block; margin:auto;">
+<img src="../../../img/openai/images/retro_light.png" style="width:60vw; display:block; margin:auto;">
 
 那如果你已經有網站設計，想在上面加東西呢？例如我們已經有這個 dashboard。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/input_image.png" style="width:60vw; display:block; margin:auto;">
+<img src="../../../img/openai/images/input_image.png" style="width:60vw; display:block; margin:auto;">
 
 GPT-5 原生支援多模態，可以同時吃圖片和文字輸入，所以生成前端時可以用圖片輸入來提升效果。
 
@@ -206,7 +206,7 @@ make_website_and_open_in_browser(
 
 可以看到 GPT-5 把既有應用的風格和氛圍抓得很準。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/login_page.png" style="width:60vw; display:block; margin:auto;">
+<img src="../../../img/openai/images/login_page.png" style="width:60vw; display:block; margin:auto;">
 
 到目前為止都是靜態的，來試一個互動性更高的任務。
 
@@ -228,7 +228,7 @@ make_website_and_open_in_browser(
 
 我們得到一個主題一致的貪食蛇遊戲：配色、字體，連音效都對得上。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/snake_game.png" style="width:60vw; display:block; margin:auto;">
+<img src="../../../img/openai/images/snake_game.png" style="width:60vw; display:block; margin:auto;">
 
 一個沒寫清楚的 prompt 就能在一次 API call 生成前端程式碼，但要上 production 還是得 review 和反覆調整。
 

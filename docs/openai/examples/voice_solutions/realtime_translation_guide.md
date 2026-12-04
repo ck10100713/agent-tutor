@@ -102,7 +102,7 @@ Session 的生命週期也跟一般的 Realtime 語音 session 不同：
 
 這個模式適合原本的體驗就在瀏覽器裡發生的情況：公開會議、直播、研討會演講、線上課程，或沒有內建即時配音的影片。你不用重做播放器，也不用另外發布各語言的串流，app 只要放在頁面旁邊，就能即時給聽眾譯文語音和字幕。
 
-![Browser tab translation architecture](https://github.com/openai/openai-cookbook/blob/main/images/realtime_translation_guide/browser-tab-translation.png?raw=true)
+![Browser tab translation architecture](../../../img/openai/images/realtime_translation_guide/browser-tab-translation.png)
 
 ### 運作方式
 
@@ -250,7 +250,7 @@ npm run dev
 
 接下來把 `gpt-realtime-translate` 放進 Twilio 的通話路徑。對話式翻譯在每位參與者都有獨立音訊串流時效果最好。Twilio Media Streams 給你的後端一條伺服器端的 WebSocket 來收電話音訊，格式轉換的邊界由你的 server 處理：接收通話者音訊、轉成 Realtime Translation 要的格式，再把譯文音訊轉回 Twilio 的 media 訊息。
 
-![Twilio phone translation architecture](https://github.com/openai/openai-cookbook/blob/main/images/realtime_translation_guide/twilio-phone-translation.png?raw=true)
+![Twilio phone translation architecture](../../../img/openai/images/realtime_translation_guide/twilio-phone-translation.png)
 
 ### 運作方式
 
@@ -409,7 +409,7 @@ npm run dev
 
 最後，把 `gpt-realtime-translate` 整合進群組視訊會議。如果你已經有視訊房間，想在對話裡加上即時口譯，就用這個模式。[LiveKit](https://docs.livekit.io/) 負責房間、參與者、麥克風 track、鏡頭 track、裝置選擇和斷線重連。Realtime Translation 則扮演口譯層，掛在每位聽者收到的音訊 track 上。
 
-![LiveKit video translation architecture](https://github.com/openai/openai-cookbook/blob/main/images/realtime_translation_guide/livekit-video-translation.png?raw=true)
+![LiveKit video translation architecture](../../../img/openai/images/realtime_translation_guide/livekit-video-translation.png)
 
 ### 運作方式
 

@@ -202,21 +202,21 @@ La estadística es una ciencia que estudia la variabilidad, colección, organiza
 
 [Takeshi Kojima 等人在 2022 年發表](https://arxiv.org/abs/2205.11916)的研究指出，最簡單的做法是在答案前面加上 `Let's think step by step.`。圖 2 是一個例子：
 
-[![zero-shot reasoning example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/zero-shot_reasoners_fig2.png)
+[![zero-shot reasoning example](../../img/openai/images/zero-shot_reasoners_fig2.png)
 <br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)
 
 #### 結果
 
 作者把這個簡單的招數用在 MultiArith 數學資料集上，發現 `Let's think step by step` 讓準確率翻了四倍，從 18% 到 79%。
 
-[![zero-shot reasoning example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/zero-shot_reasoners_tab5.png)
+[![zero-shot reasoning example](../../img/openai/images/zero-shot_reasoners_tab5.png)
 <br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)
 
 #### 啟示
 
 雖然 `Let's think step by step` 在數學題上效果很好，但並不是對所有任務都有用。作者發現它對多步驟算術、符號推理、策略題和其他推理題幫助最大。對簡單數學題或常識題沒幫助，推測對很多非推理類的任務也不會有用。
 
-[![zero-shot reasoning example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/zero-shot_reasoners_tab1.png)
+[![zero-shot reasoning example](../../img/openai/images/zero-shot_reasoners_tab1.png)
 <br>Source: _Large Language Models are Zero-Shot Reasoners_ by Takeshi Kojima et al. (2022).](https://arxiv.org/abs/2205.11916)
 
 想了解更多，可以讀[完整論文](https://arxiv.org/abs/2205.11916)。
@@ -268,12 +268,12 @@ Because the Toyota Prius Prime meets all of the criteria for a federal tax credi
 
 要讓模型把答案推理出來，有很多做法。其中一種是用幾個範例示範（few-shot），這是 [Google 的 Jason Wei 和 Denny Zhou 等人](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html)研究的。下面是一個 few-shot 的 chain-of-thought prompt 範例：
 
-[![chain of thought example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/chain_of_thought_fig1.png)
+[![chain of thought example](../../img/openai/images/chain_of_thought_fig1.png)
 <br>Source: _Chain of Thought Prompting Elicits Reasoning in Large Language Models_ Jason Wei and Denny Zhou et al. (2022)](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html)
 
 更多由人工標註者寫的推理鏈示範：
 
-[![chain of thought example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/chain_of_thought_fig3.png)
+[![chain of thought example](../../img/openai/images/chain_of_thought_fig3.png)
 <br>Source: _Chain of Thought Prompting Elicits Reasoning in Large Language Models_ Jason Wei and Denny Zhou et al. (2022)](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html)
 
 [（附註：梨子到底會不會浮在水上，其實有人質疑過）](https://twitter.com/Meaningness/status/1561062170074370048?s=20&t=mpHt8f3RRboztXxdhLFnWQ)
@@ -282,12 +282,12 @@ Because the Toyota Prius Prime meets all of the criteria for a federal tax credi
 
 在小學程度的數學題上測試，作者發現 chain of thought prompting 讓解題率變成三倍，從 18% 到 57%。
 
-[![chain of thought example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/chain_of_thought_fig5.png)
+[![chain of thought example](../../img/openai/images/chain_of_thought_fig5.png)
 <br>Source: _Chain of Thought Prompting Elicits Reasoning in Large Language Models_ Jason Wei and Denny Zhou et al. (2022)](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html)
 
 除了數學題，chain of thought prompting 在運動常識理解、拋硬幣追蹤、末字母串接這些題目上也提升了表現。大多數情況下不需要很多範例就能把效果推到頂（大約 8 個以內）。
 
-[![chain of thought example](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/chain_of_thought_fig11.png)
+[![chain of thought example](../../img/openai/images/chain_of_thought_fig11.png)
 <br>Source: _Chain of Thought Prompting Elicits Reasoning in Large Language Models_ Jason Wei and Denny Zhou et al. (2022)](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html)
 
 想了解更多，可以讀[完整論文](https://arxiv.org/abs/2201.11903)。
@@ -304,7 +304,7 @@ Because the Toyota Prius Prime meets all of the criteria for a federal tax credi
 
 2022 年，Eric Zelikman 和 Yuhuai Wu 等人發表了一個很聰明的做法：用 few-shot prompt 產生一個解釋資料集，拿來 fine-tune 模型。想法是先用 few-shot prompt 產生候選解釋，只留下能得到正確答案的那些。接著，對一部分答錯的題目，再試一次 few-shot prompt，但這次把正確答案放進題目裡，取得更多解釋。作者把這個流程叫做 STaR (Self-taught Reasoner)：
 
-[![STaR procedure](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/star_fig1.png)
+[![STaR procedure](../../img/openai/images/star_fig1.png)
 <br>Source: _STaR: Bootstrapping Reasoning With Reasoning_ by Eric Zelikman and Yujuai Wu et al. (2022)](https://arxiv.org/abs/2203.14465)
 
 用這個技巧，你可以同時拿到 fine-tuning 和 chain-of-thought prompting 的好處，又不用寫幾千筆範例解釋。
@@ -313,7 +313,7 @@ Because the Toyota Prius Prime meets all of the criteria for a federal tax credi
 
 作者把這個技巧用在 Common Sense Q&A 資料集上，發現 STaR 同時贏過單用 chain-of-thought prompting（73% > 37%）和單用 fine-tuning（73% > 60%）：
 
-[![STaR results](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/star_tab1.png)
+[![STaR results](../../img/openai/images/star_tab1.png)
 <br>Source: _STaR: Bootstrapping Reasoning With Reasoning_ by Eric Zelikman and Yujuai Wu et al. (2022)](https://arxiv.org/abs/2203.14465)
 
 想了解更多，可以讀[完整論文](https://arxiv.org/abs/2203.14465)。
@@ -331,14 +331,14 @@ chain-of-thought prompting 也有不少延伸做法被發表出來。
 
 這是 Antonia Creswell 等人發表的，chain-of-thought 的一個延伸做法，把原本同時產生解釋和答案的單一 prompt，拆成比較小的部分。首先，一個 prompt 從文字中選出相關的事實子集（selection prompt）。然後第二個 prompt 根據選出的事實推論出結論（inference prompt）。這兩個 prompt 會在迴圈裡輪流執行，產生多步推理，最後得到最終答案。作者用下面的圖說明這個想法：
 
-[![Selection-inference prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/selection-inference_fig1.png)
+[![Selection-inference prompting](../../img/openai/images/selection-inference_fig1.png)
 <br>Source: _Selection-Inference: Exploiting Large Language Models for Interpretable Logical Reasoning_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2205.09712)
 
 #### 結果
 
 用在 7B 參數的模型上，作者發現 selection-inference prompting 在 bAbi 和 Proof Writer 這兩個 benchmark 任務上，表現比 chain-of-thought prompting 好很多（這兩個任務都需要比較長的推理步驟）。他們達到的最佳表現是把 selection-inference prompting 和 fine-tuning 結合起來。
 
-[![Selection-inference prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/selection-inference_fig4.png)
+[![Selection-inference prompting](../../img/openai/images/selection-inference_fig4.png)
 <br>Source: _Selection-Inference: Exploiting Large Language Models for Interpretable Logical Reasoning_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2205.09712)
 
 #### 啟示
@@ -370,32 +370,32 @@ halter 模型有幾個好處：
 - 它可以視需要告訴 selection-inference 流程該停還是該繼續。
 - 如果流程一直沒停，就不會有答案，這通常比一個 hallucinated 的猜測好。
 
-[![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_fig3.png)
+[![Faithful reasoning](../../img/openai/images/faithful-reasoning_fig3.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
-[![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_fig5.png)
+[![Faithful reasoning](../../img/openai/images/faithful-reasoning_fig5.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
 第二，他們加了 value function，用來評估推理步驟的品質，並在多條推理軌跡上搜尋。這呼應了提升可靠度的常見主題：不要只讓模型產生一個答案，而是產生一組答案，再用某種 value function、discriminator 或 verifier 模型挑出最好的。
 
-[![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_fig7.png)
+[![Faithful reasoning](../../img/openai/images/faithful-reasoning_fig7.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
 除了這兩個延伸，作者還用了一個技巧來減少編造假事實的 hallucination。他們不讓模型寫出事實句子，而是 fine-tune 模型去處理句子標籤（例如 sen1）。這樣可以避免模型編出 prompt context 裡沒提到的假事實。
 
-[![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_fig4.png)
+[![Faithful reasoning](../../img/openai/images/faithful-reasoning_fig4.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
 #### 結果
 
 作者在兩個 benchmark 上評估這個技巧：ProofWriter 任務（沒有附圖）和 [EntailmentBankQA](https://allenai.org/data/entailmentbank)（有附圖）。這個技巧大幅提升了準確率，尤其是在比較難的推理題上。
 
-![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_tab2.png)
+![Faithful reasoning](../../img/openai/images/faithful-reasoning_tab2.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
 而且，他們的句子標籤技巧幾乎消除了 hallucination。
 
-![Faithful reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/faithful-reasoning_tab5.png)
+![Faithful reasoning](../../img/openai/images/faithful-reasoning_tab5.png)
 <br>Source: _Faithful Reasoning Using Large Language Models_ by Antonia Creswell et al. (2022)](https://arxiv.org/abs/2208.14271)
 
 #### 啟示
@@ -418,7 +418,7 @@ chain-of-thought prompting 除了在長推理鏈上表現不好（selection-infe
 
 Least-to-most prompting 是另一個把推理任務拆成更小、更可靠子任務的技巧。做法是用類似 `To solve {question}, we need to first solve: "` 的 prompt，讓模型提出一個子任務。有了這個子任務，模型就能產生解答。解答會被接到原本的問題後面，然後重複這個流程，直到產生最終答案。
 
-[![Least-to-most prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/least-to-most_fig1.png)
+[![Least-to-most prompting](../../img/openai/images/least-to-most_fig1.png)
 <br>Source: _Least-to-most Prompting Enables Complex Reasoning in Large Language Models_ by Denny Zhou et al. (2022)](https://arxiv.org/abs/2205.10625)
 
 #### 結果
@@ -426,9 +426,9 @@ Least-to-most prompting 是另一個把推理任務拆成更小、更可靠子�
 用 `code-davinci-002`（針對程式碼優化，但仍能理解文字）在涉及長推理鏈的 benchmark 上測試，作者量到最高 16% -> 99.7% 的提升。
 
 [
-![Least-to-most prompting results on last-letter-concatenation task](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/least-to-most_tab4.png)
-![Least-to-most prompting results on SCAN](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/least-to-most_tab9.png)
-![Least-to-most prompting results on DROP numerical reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/least-to-most_tab11.png)
+![Least-to-most prompting results on last-letter-concatenation task](../../img/openai/images/least-to-most_tab4.png)
+![Least-to-most prompting results on SCAN](../../img/openai/images/least-to-most_tab9.png)
+![Least-to-most prompting results on DROP numerical reasoning](../../img/openai/images/least-to-most_tab11.png)
 <br>Source: _Least-to-most Prompting Enables Complex Reasoning in Large Language Models_ by Denny Zhou et al. (2022)](https://arxiv.org/abs/2205.10625)
 
 #### 啟示
@@ -462,13 +462,13 @@ least-to-most prompting 的提升很亮眼，但這些是在一小組需要長�
   - 具體來說，利用每個節點的信心強度和節點之間的邏輯關係，把問題寫成加權最大可滿足性問題 (MAX-SAT)
   - 用 solver 找出最自洽的一組信念，把它們當成真的
 [
-![Maieutic prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/maieutic_fig2.png)
-![Maieutic prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/maieutic_fig6.png)
+![Maieutic prompting](../../img/openai/images/maieutic_fig2.png)
+![Maieutic prompting](../../img/openai/images/maieutic_fig6.png)
 <br>Source: _Maieutic Prompting: Logically Consistent Reasoning with Recursive Explanations_ by Jaehun Jung et al. (2022)](https://arxiv.org/abs/2205.11822)
 
 #### 結果
 
-[![Maieutic prompting results](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/maieutic_tab1.png)
+[![Maieutic prompting results](../../img/openai/images/maieutic_tab1.png)
 <br>Source: _Maieutic Prompting: Logically Consistent Reasoning with Recursive Explanations_ by Jaehun Jung et al. (2022)](https://arxiv.org/abs/2205.11822)
 
 #### 啟示
@@ -485,14 +485,14 @@ least-to-most prompting 的提升很亮眼，但這些是在一小組需要長�
 
 對答案是離散集合的任務，有一個簡單的提升可靠度做法：從模型採樣多組解釋和答案（用大於 0 的 temperature），然後選出現最多次的那個當最終答案。
 
-[![Self-consistency method](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/self-consistency_fig1.png)
+[![Self-consistency method](../../img/openai/images/self-consistency_fig1.png)
 <br>Source: _Self-Consistency Improves Chain of Thought Reasoning in Language Models_ by Xuezhi Wang et al. (2022)](https://arxiv.org/abs/2203.11171)
 
 #### 結果
 
 這個技巧在一系列數學和推理 benchmark 上，讓準確率提升了 1 到 24 個百分點。（下圖是 Google LaMDA 模型的結果；用 Google 較大的 PaLM 模型時，基準線比較高，但提升幅度小一些。）
 
-[![Self-consistency results](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/self-consistency_fig3.png)
+[![Self-consistency results](../../img/openai/images/self-consistency_fig3.png)
 <br>Source: _Self-Consistency Improves Chain of Thought Reasoning in Language Models_ by Xuezhi Wang et al. (2022)](https://arxiv.org/abs/2203.11171)
 
 #### 啟示
@@ -517,14 +517,14 @@ least-to-most prompting 的提升很亮眼，但這些是在一小組需要長�
 - 用這些解答（有些標正確、有些標錯誤）fine-tune 一個 verifier 模型，讓它判斷某個題目加候選解答是正確還是錯誤
 - 最後，在測試時，生成模型對每題產生 100 個解答，verifier 模型給分最高的那個被選為最終答案
 
-[![Verifier method](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/verifiers_fig3.png)
+[![Verifier method](../../img/openai/images/verifiers_fig3.png)
 <br>Source: _Training Verifiers to Solve Math Word Problems_ by Karl Cobbe et al. (2021)](https://arxiv.org/abs/2110.14168)
 
 #### 結果
 
 用 175B 的 GPT-3 模型和 8,000 筆訓練範例，這個技巧把小學數學的準確率從約 33% 大幅拉到約 55%。
 
-[![Verifier results](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/verifiers_fig5.png)
+[![Verifier results](../../img/openai/images/verifiers_fig5.png)
 <br>Source: _Training Verifiers to Solve Math Word Problems_ by Karl Cobbe et al. (2021)](https://arxiv.org/abs/2110.14168)
 
 #### 啟示
@@ -546,22 +546,22 @@ least-to-most prompting 的提升很亮眼，但這些是在一小組需要長�
 
 #### Chain of thought prompting
 
-[![graphical model of chain of thought prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/lm_cascades_fig1.png)
+[![graphical model of chain of thought prompting](../../img/openai/images/lm_cascades_fig1.png)
 <br>Source: _Language Model Cascades_ by David Dohan et al. (2022)](https://arxiv.org/abs/2207.10342)
 
 #### Fine-tuned chain of thought prompting / Self-taught reasoner
 
-[![graphical model of fine-tuned chain of thought prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/lm_cascades_fig3.png)
+[![graphical model of fine-tuned chain of thought prompting](../../img/openai/images/lm_cascades_fig3.png)
 <br>Source: _Language Model Cascades_ by David Dohan et al. (2022)](https://arxiv.org/abs/2207.10342)
 
 #### Selection-inference prompting
 
-[![graphical model of selection-inference prompting](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/lm_cascades_fig4.png)
+[![graphical model of selection-inference prompting](../../img/openai/images/lm_cascades_fig4.png)
 <br>Source: _Language Model Cascades_ by David Dohan et al. (2022)](https://arxiv.org/abs/2207.10342)
 
 #### Verifiers
 
-[![graphical model of verifiers](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/lm_cascades_fig5.png)
+[![graphical model of verifiers](../../img/openai/images/lm_cascades_fig5.png)
 <br>Source: _Language Model Cascades_ by David Dohan et al. (2022)](https://arxiv.org/abs/2207.10342)
 
 #### 啟示

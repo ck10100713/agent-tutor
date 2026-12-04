@@ -420,7 +420,7 @@ await Eval(
 看起來數字評分器總共拿到將近 94%。不算差，但如果你的 eval 有 6% 被判錯，會讓人很難信任它們。我們到 Braintrust
 UI 看看到底發生什麼事。
 
-![Partial credit](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/Custom-LLM-as-a-Judge-Partial-Credit.gif)
+![Partial credit](../../img/openai/images/Custom-LLM-as-a-Judge-Partial-Credit.gif)
 
 看起來有一些錯誤的答案被打了 1 到 10 之間的分數。但是我們現在看不出模型為什麼給這些分數。接著看看能不能
 解決這點。
@@ -548,11 +548,11 @@ await Eval(
 加入推理似乎沒有讓分數變好（其實還差了 3%）。不過看其中一個失敗案例，可以看出
 模型當時在想什麼。這是一個 hallucinated 答案的例子：
 
-![Output](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/Custom-LLM-as-a-Judge-Output.png)
+![Output](../../img/openai/images/Custom-LLM-as-a-Judge-Output.png)
 
 以及分數和它的理由：
 
-![Reasoning](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/Custom-LLM-as-a-Judge-Reasoning.png)
+![Reasoning](../../img/openai/images/Custom-LLM-as-a-Judge-Reasoning.png)
 
 
 看起來模型用自己的判斷去算部分分數。這是數字評分常見的問題，模型和人類都會這樣，通常可以靠更好的 prompt

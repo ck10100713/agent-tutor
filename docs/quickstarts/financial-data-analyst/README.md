@@ -23,7 +23,7 @@ source: financial-data-analyst/README.md
 
 需要 Node.js 20+ 和 Claude API key，並在根目錄的 `.env.local` 設定 key。
 
-![hero](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/financial-data-analyst/public/hero.png)
+![hero](../../img/quickstarts/financial-data-analyst/public/hero.png)
 
 一個進階的 Next.js 應用，結合 Claude 的能力與互動式資料視覺化，透過聊天分析財務資料。
 
@@ -139,7 +139,7 @@ npm run dev
 
 你甚至可以用圖表和圖片做出有趣的結果，例如用圓餅圖看一張圖片裡最常出現的東西是什麼。
 
-![Image Analysis](https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/financial-data-analyst/public/image-analysis.png)
+![Image Analysis](../../img/quickstarts/financial-data-analyst/public/image-analysis.png)
 
 ## 重點整理
 

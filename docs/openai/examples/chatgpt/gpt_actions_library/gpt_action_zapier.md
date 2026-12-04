@@ -60,9 +60,9 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_zapier.ipynb
 開始之前，先在 Zapier 完成下面這一步：
 - 透過 [AI Action Manager](https://actions.zapier.com/gpt/actions/) 設定想要的 AI Actions
 
-![zapier_ai_actions.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/zapier_ai_actions.png)
+![zapier_ai_actions.png](../../../../img/openai/images/zapier_ai_actions.png)
 
-![zapier_action_config.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/zapier_action_config.png)
+![zapier_action_config.png](../../../../img/openai/images/zapier_action_config.png)
 
 ### 在 ChatGPT 裡
 

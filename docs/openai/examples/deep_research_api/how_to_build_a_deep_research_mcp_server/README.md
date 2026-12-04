@@ -61,7 +61,7 @@ ngrok http 8000
 
 ## MCP Server 範例流程圖
 
-![../../../images/mcp_dr.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mcp_dr.png)
+![../../../images/mcp_dr.png](../../../../img/openai/images/mcp_dr.png)
 
 ## 請求範例
 

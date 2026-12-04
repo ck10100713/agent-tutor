@@ -127,7 +127,7 @@ result = await Runner.run(designer_agent, "Implement a fun new game!")
 
 | 遊戲進行畫面 | Game Over 分數 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/game_example_1.png" alt="Example gameplay" width="320" /> | <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/game_example_2.png" alt="Game Over Score" width="320" /> |
+| <img src="../../../../img/openai/images/game_example_1.png" alt="Example gameplay" width="320" /> | <img src="../../../../img/openai/images/game_example_2.png" alt="Game Over Score" width="320" /> |
 
 這是完整可執行的程式。注意可能要跑幾分鐘。看到產生 index.html 就代表成功。你也可能看到一些關於格式的 MCP event 警告，可以忽略這些 event。
 
@@ -198,7 +198,7 @@ if __name__ == "__main__":
 這個範例裡，我們刻意讓 Project Manager agent 在每個下游專職 agent 之間做 gating 邏輯。這樣能確保 handoff 之前，產出物已經存在。這對應真實世界的企業流程，像 JIRA 任務編排、長鏈的 rollout 和 QA 簽核。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_codex_workflow.png" alt="Multi-Agent Codex Workflow with Codex MCP" style="max-width: 100%; width: 960px;" />
+  <img src="../../../../img/openai/images/multi_agent_codex_workflow.png" alt="Multi-Agent Codex Workflow with Codex MCP" style="max-width: 100%; width: 960px;" />
   <br />
   <em>使用 Codex MCP 的多 agent 編排，透過 gated handoff 產出 artifact。</em>
 </div>
@@ -616,7 +616,7 @@ if __name__ == "__main__":
 來看上面那個 agent 團隊的 trace。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_trace.png" alt="Multi-Agent Codex Workflow with Codex MCP" style="max-width: 100%; width: 960px;" />
+  <img src="../../../../img/openai/images/multi_agent_trace.png" alt="Multi-Agent Codex Workflow with Codex MCP" style="max-width: 100%; width: 960px;" />
 </div>
 
 從這份 Trace 可以確認，每次 agent handoff 都由 Project Manager Agent 主導，它會先確認特定產出物存在，才交給下一個 agent。另外，我們也能看到 Codex MCP Server 的具體呼叫，以及每個輸出是呼叫 Responses API 產生的。timeline 的長條標示執行時間，容易找出跑很久的步驟，也看得出控制權怎麼在 agent 之間傳遞。
@@ -624,7 +624,7 @@ if __name__ == "__main__":
 你甚至可以點進每個 trace，看 prompt、tool call 和其他 metadata 的細節。長期下來，可以用這些資訊進一步調整、優化並追蹤你的 agent 系統表現。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi_agent_trace_details.png" alt="Multi-Agent Trace Details" style="max-width: 100%; width: 960px;" />
+  <img src="../../../../img/openai/images/multi_agent_trace_details.png" alt="Multi-Agent Trace Details" style="max-width: 100%; width: 960px;" />
 </div>
 
 

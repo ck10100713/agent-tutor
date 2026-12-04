@@ -49,7 +49,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text.ipynb
 
 ## 架構 / 範例
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/solution_2.gif)
+![](../../../../img/openai/images/solution_2.gif)
 
 這個方案用一個 Node.js Azure Function，依登入的使用者做下面的事：
 
@@ -63,7 +63,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text.ipynb
 
 從下面的架構圖可以看到，前三步跟方案 1 一樣。主要差別是這個方案把檔案轉成文字，而不是 base64 字串，然後再用 GPT 4o mini 摘要那段文字。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/solution_2_architecture.png)
+![](../../../../img/openai/images/solution_2_architecture.png)
 
 ## 應用程式資訊
 

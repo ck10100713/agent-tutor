@@ -594,7 +594,7 @@ print(
 現在把所有東西串起來。一個 Managed Agent 審查被標記的交易，每個建議都以第 2 節的 MongoDB 訊號為依據（透過 Path A 的來回，以 **custom tool** 的形式提供），遇到高風險案例就暫停等人工。決策和 append-only 的稽核紀錄會寫回同一個 cluster。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/cma_with_mongodb_atlas.jpg" width="70%" alt="The agent loop runs on Anthropic; the data path runs in your notebook. MongoDB Atlas serves the retrieval signals and stores the decision and audit trail." />
+  <img src="../../img/claude/images/cma_with_mongodb_atlas.jpg" width="70%" alt="The agent loop runs on Anthropic; the data path runs in your notebook. MongoDB Atlas serves the retrieval signals and stores the decision and audit trail." />
 </p>
 
 **Agent loop 跑在 Anthropic**；**資料路徑跑在你的 notebook**。因此 `MONGO_URI` 和 embedding key 都不會進到 agent 或它的 sandbox。等人的過程是持久的：session 會在 server 端透過 `requires_action` 閒置，直到你回應。下面簡單的串流迴圈是給開發用的（正式環境請用 webhook 模式，從持久的後端來驅動）。

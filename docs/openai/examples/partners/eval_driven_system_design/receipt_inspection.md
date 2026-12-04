@@ -95,7 +95,7 @@ source: examples/partners/eval_driven_system_design/receipt_inspection.ipynb
 
 每個專案的走法不盡相同，但通常都有一些重要的共通環節。
 
-![Project Lifecycle](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_project_lifecycle.png)
+![Project Lifecycle](../../../../img/openai/images/partner_project_lifecycle.png)
 
 實線箭頭是主要的進展步驟，虛線代表對問題的理解是持續進行的，對客戶領域了解越多，就會影響流程中的每一步。下面會詳細看其中幾個反覆精進的循環。
 
@@ -283,7 +283,7 @@ async def extract_receipt_details(
 
 先只評估一張收據，手動檢查，看看聰明的模型搭配陽春的 prompt 能做到什麼程度。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/Supplies_20240322_220858_Raven_Scan_3_jpeg.rf.50852940734939c8838819d7795e1756.jpg" alt="Walmart_image" width="400"/>
+<img src="../../../../img/openai/images/Supplies_20240322_220858_Raven_Scan_3_jpeg.rf.50852940734939c8838819d7795e1756.jpg" alt="Walmart_image" width="400"/>
 
 ```python
 from rich import print
@@ -435,7 +435,7 @@ async def evaluate_receipt_for_audit(
 
 整個流程的示意圖，包含兩次 LLM 呼叫：
 
-![Process Flowchart](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_process_flowchart.png)
+![Process Flowchart](../../../../img/openai/images/partner_process_flowchart.png)
 
 把上面的範例丟進這個流程，會得到下面的結果。一樣只是範例結果，你自己跑可能會有些微不同。
 
@@ -646,11 +646,11 @@ print(f"View results at: {eval_run.report_url}")
 
 （注意：如果你有 Zero-Data-Retention 協議，這些資料不會被 OpenAI 儲存，所以不會出現在這個介面。）
 
-![Summary UI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_summary_ui.png)
+![Summary UI](../../../../img/openai/images/partner_summary_ui.png)
 
 可以點進 data 分頁查看個別範例：
 
-![Details UI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_details_ui.png)
+![Details UI](../../../../img/openai/images/partner_details_ui.png)
 
 ## 把 Eval 連到商業指標
 
@@ -987,13 +987,13 @@ eval_run = await client.evals.runs.create(
 
 eval_run.report_url
 ```
-![Large Summary UI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_large_summary_ui.png)
+![Large Summary UI](../../../../img/openai/images/partner_large_summary_ui.png)
 
 ## 啟動飛輪
 
 有了商業模型，就等於有一張地圖，知道哪些事值得做、哪些不用做。初始 eval 像一個路標，讓我們知道方向對不對，但最後還需要更多路標。到這個階段，通常有很多事可以做，其中有幾個互相連動的循環，一個循環改善了，會替另一個循環騰出更多改進空間。
 
-![Development Flywheel](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_development_flywheel.png)
+![Development Flywheel](../../../../img/openai/images/partner_development_flywheel.png)
 
 1. eval 告訴我們哪裡能改進，可以馬上拿來引導模型選擇、prompt engineering、tool 使用和 fine-tuning 策略。
 2. 系統在 eval 上表現好，不代表就做完了。這時候該*改進 eval*。我們會處理更多資料，交給領域專家檢視，再把修正回饋到更完整的 eval。
@@ -1299,7 +1299,7 @@ eval_run.report_url
 
 結果相當有希望。抽取準確度看起來完全沒下降。有一個退步（又是雪刷），但我們的稽核決定正確的頻率，是 prompt 修改前的兩倍。
 
-![Eval Variations](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_eval_variations.png)
+![Eval Variations](../../../../img/openai/images/partner_eval_variations.png)
 
 這是個很好的證據，顯示我們可以換成比較便宜的模型，不過可能需要更多 prompt engineering、fine-tuning 或某種 model distillation。另外要注意，依照我們目前的模型，這樣換已經能省錢。但我們還不太敢相信，因為樣本不夠大，真正的 false negative 率會比我們現在看到的 0 高。
 
@@ -1316,7 +1316,7 @@ print(f"Cost using gpt-4.1-mini: ${system_cost_4_1_mini:,.0f}")
 
 這本 cookbook 專注在 eval 的理念和實務，不談所有改善模型的技術。要提升或維持模型表現（尤其是換到更小、更快或更便宜的模型時），建議依序考慮下面這些步驟：從最上面開始，必要時才往下。例如，一定要先優化 prompt 再考慮 fine-tuning，因為在差的 prompt 上做 fine-tuning，即使之後改好 prompt，也可能把糟糕的表現鎖死。
 
-![Model Improvement Waterfall](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_model_improvement_waterfall.png)
+![Model Improvement Waterfall](../../../../img/openai/images/partner_model_improvement_waterfall.png)
 
 1. **模型選擇：** 試更聰明的模型，或增加它們的 reasoning 預算。
 2. **Prompt 調整：** 把指令講清楚，給很明確的規則。

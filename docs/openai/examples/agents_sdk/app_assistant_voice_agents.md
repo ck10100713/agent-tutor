@@ -76,7 +76,7 @@ set_default_openai_key("YOUR_API_KEY")
 
 為此我們用 agent 架構，把每個情境的功能拆到獨立的 agent，降低單一 agent 要處理的任務複雜度和範圍，準確度也會比較高。目前的架構很簡單，只針對上面三個情境，但 Agents SDK 的好處是之後想加新功能，很容易就能在 workflow 裡加 agent：
 
-![Agent Architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/app_assistant_voice_agents_arch.png)
+![Agent Architecture](../../../img/openai/images/app_assistant_voice_agents_arch.png)
 
 
 
@@ -283,7 +283,7 @@ await test_queries()
 
 用 [Traces dashboard](https://platform.openai.com/traces)，我們能在開發和正式環境中除錯、視覺化和監控 workflow。如下圖所示，每個測試問題都被正確導到對應的 agent。
 
-![Traces Dashboard](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/app_assistant_voice_agents.png)
+![Traces Dashboard](../../../img/openai/images/app_assistant_voice_agents.png)
 
 # 啟用語音
 
@@ -293,7 +293,7 @@ workflow 設計好之後，實務上我們會花時間檢視 trace 並迭代，�
 
 整個流程變成這樣：
 
-![Agent Architecture 2](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/app_assistant_voice_agents_arch_2.png)
+![Agent Architecture 2](../../../img/openai/images/app_assistant_voice_agents_arch_2.png)
 
 
 實作的程式碼如下：
@@ -375,7 +375,7 @@ display(Audio("voice_agents_audio/trending_items_response_base.mp3"))
 
 *提示：voice agent 搭配 tracing 時，可以在 traces dashboard 直接播放音訊*
 
-![Audio trace](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/app_assistant_voice_agents_trace.png)
+![Audio trace](../../../img/openai/images/app_assistant_voice_agents_trace.png)
 
 
 # 優化語音

@@ -42,7 +42,7 @@ source: examples/agents_api/sandboxes/databricks/README.md
 - 送出 input 並 stream 這個 turn，agent 會在 sandbox 裡執行 shell 和檔案 tool。
 - 拆掉 session 和 sandbox。
 
-![Application-managed Databricks sandbox sequence](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/sandboxes/databricks/images/databricks-sandbox.png)
+![Application-managed Databricks sandbox sequence](../../../../../img/openai/examples/agents_api/sandboxes/databricks/images/databricks-sandbox.png)
 
 ## 用 Databricks SDK 的使用範例
 

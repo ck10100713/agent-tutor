@@ -81,7 +81,7 @@ OpenAI 有兩個不同的模型家族，各有強項：
 
 ### OpenAI 模型演進
 
-![OpenAI Model Evolution](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/2.2_model_evolution.png)
+![OpenAI Model Evolution](../../../../img/openai/images/2.2_model_evolution.png)
 
 ### 主要特性
 
@@ -99,7 +99,7 @@ OpenAI 有兩個不同的模型家族，各有強項：
 
 ## 3A. Use Case：Legal Q&A 的 Long-Context RAG
 
-![Long-Context RAG for Legal Q&A](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3A_rag_task_card.png)
+![Long-Context RAG for Legal Q&A](../../../../img/openai/images/3A_rag_task_card.png)
 ## 🗂️ TL;DR Matrix
 
 下表整理了**這個 Long-Context Agentic RAG 實作**的核心技術選擇和理由。
@@ -147,7 +147,7 @@ OpenAI 有兩個不同的模型家族，各有強項：
 
 這種階層式導覽模仿人怎麼瀏覽文件：先掃過章節，再看相關小節，最後只讀最相關的段落。
 
-![Hierarchical Router](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3A_rag_hierarchical_router.png)
+![Hierarchical Router](../../../../img/openai/images/3A_rag_hierarchical_router.png)
 
 
 ## Agentic RAG 系統：模型用法
@@ -1044,7 +1044,7 @@ for citation in answer.citations:
 ================================================================================
 
 ## 3B. Use Case：製藥研發的 AI Co-Scientist
-![AI Co-Scientist for Pharma R&D](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3B_reasoning_task_card.png)
+![AI Co-Scientist for Pharma R&D](../../../../img/openai/images/3B_reasoning_task_card.png)
 
 這一節說明怎麼建一個扮演「co-scientist」的 AI 系統，加速製藥研發的實驗設計，重點是在特定限制下優化藥物合成流程。
 
@@ -1083,7 +1083,7 @@ for citation in answer.citations:
 
 系統採用 multi-agent 架構，模擬高效能的科學團隊。不同的 AI 元件扮演專門角色（例如發想、批判、從結果學習），用各種模型和 tool 協作完成 workflow。
 
-![AI Co-Scientist Architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3B_coscientist_architecture.png)
+![AI Co-Scientist Architecture](../../../../img/openai/images/3B_coscientist_architecture.png)
 
 ### 2.1. **科學家輸入與限制：** 
 流程從科學家定義目標、目標化合物和限制開始。
@@ -1541,7 +1541,7 @@ print(f"\n🎉 Completed. Summary written to {out_path}")
 
 ## 3C. Use Case：保險理賠處理
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3C_insurance_task_card.png)
+![](../../../../img/openai/images/3C_insurance_task_card.png)
 
 很多企業都要處理手寫表單數位化的工作。這一節示範怎麼用 OpenAI 把手寫的保險表單數位化並驗證。這在保險業很常見，同樣的技術也能用在其他產業和表單，例如稅務表單、發票等。
 
@@ -1571,7 +1571,7 @@ print(f"\n🎉 Completed. Summary written to {out_path}")
 
 解決方案的高階基本架構如下。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3C_insurance_architecture.png)
+![](../../../../img/openai/images/3C_insurance_architecture.png)
 
 這個任務很複雜，需要多種模型能力，包括 vision、function calling、reasoning 和 structured output。`o3` 雖然能一次做完這些，但實驗發現只靠 `o4-mini` 達不到需要的效能。因為 `o3` 成本相對較高，我們改採兩階段做法。
 
@@ -1581,7 +1581,7 @@ print(f"\n🎉 Completed. Summary written to {out_path}")
 
 為了具體示範怎麼運作，來看一張保險表單的範例圖片。
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3C_insurance_form.png)
+![](../../../../img/openai/images/3C_insurance_form.png)
 
 這張表單本身很單純，但有缺漏和模糊的資料，傳統 OCR 系統很難正確填完。第一，注意郵遞區號和 county 沒填。第二，使用者的 email 很模糊 \-- 可能是 `jsmith1@gmail.com`，也可能是 `jsmithl@gmail.com`。接下來幾節會一步步說明，設計良好的方案怎麼處理這些模糊之處，並回傳正確的表單結果。
 
@@ -2110,7 +2110,7 @@ for summary in summaries:
 
 ## Adaptation Decision Tree
 
-![Model Selection Decision Tree](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/3D_model_selection_flowchart.png)
+![Model Selection Decision Tree](../../../../img/openai/images/3D_model_selection_flowchart.png)
 
 ## 向非技術背景的利害關係人說明模型選擇
 

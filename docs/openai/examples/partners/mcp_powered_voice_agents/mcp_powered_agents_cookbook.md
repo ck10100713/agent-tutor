@@ -61,7 +61,7 @@ MCP 就是連接 AI 模型和外部世界的「middleware」，讓真實世界�
 端到端流程如下圖：
 
 
-![Cookbook_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partner_mcp_Cookbook.svg)
+![Cookbook_image](../../../../img/openai/images/partner_mcp_Cookbook.svg)
 
 ### 安裝相依套件
 先安裝專案需要的函式庫。
@@ -587,7 +587,7 @@ async def main():
 
 各個元件都就位之後，我們退一步看整個系統的工作流程：
 
-![Cookbook_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/System_flow_partner_mcp.png)
+![Cookbook_image](../../../../img/openai/images/System_flow_partner_mcp.png)
 
 ### 全部串起來
 最後，建立自訂的 tool server 實例並啟動服務：
@@ -646,15 +646,15 @@ display(Audio("sample_output/web_search.mp3"))
 ## 檢視 Traces
 預設情況下，應用裡用到的模型和 tool call 會直接加進 [Traces](https://platform.openai.com/traces) 儀表板。這些 trace 能讓你看到使用者使用 agent 時實際的體驗。
 
-![Cookbook_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/trace-sk1_partner.png)
+![Cookbook_image](../../../../img/openai/images/trace-sk1_partner.png)
 
 除了 agent 的表現，建語音 agent 還有一個關鍵是回應延遲。Traces 儀表板可以看到每個步驟的 wall time 分解，幫你 debug 並找出延遲可以改善的地方：
 
-![Cookbook_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/Traces-2_partner.png)
+![Cookbook_image](../../../../img/openai/images/Traces-2_partner.png)
 
 也可以點進個別的 trace，看每次 function call 和它的輸出，如下所示。
 
-![image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/traces_partner_granular.png)
+![image](../../../../img/openai/images/traces_partner_granular.png)
 
 Traces 讓你細看 function call 和執行時間，很容易找出延遲的來源（例如上面的 web search tool）。分析每個 tool 呼叫的回應時間變化，能幫你找出正式環境中的瓶頸和可優化的地方。
 

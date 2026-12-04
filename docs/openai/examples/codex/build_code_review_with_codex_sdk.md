@@ -40,7 +40,7 @@ Codex Cloud 的 Code Review 只能接雲端的 GitHub repo。這篇教你用 Cod
 4. 解析 JSON 結果，拿去呼叫 SCM 的 API 建立 review comment
 
 做完之後，Codex 就能留下 inline 的 code review comment：
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/codex_code_review.png" alt="Codex Code Review in GitHub" width="500"/>
+<img src="../../../img/openai/images/codex_code_review.png" alt="Codex Code Review in GitHub" width="500"/>
 
 ## Code Review Prompt
 

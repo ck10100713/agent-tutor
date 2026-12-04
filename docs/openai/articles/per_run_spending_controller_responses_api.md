@@ -48,7 +48,7 @@ source: articles/per_run_spending_controller_responses_api.md
 
 用 Python 內建的 `Fraction` 型別讓金額保持精確。真的送請求之前，要檢查模型、預設處理層級、token 上限和價格。`verified_at` 日期記錄的是這些價格何時查證過，不代表它們現在還是正確的。見[目前的 API 價格](https://developers.openai.com/api/docs/pricing)和[模型文件](https://developers.openai.com/api/docs/models)。
 
-![Model spending control: count the input, set aside the highest possible cost, run the model, and record the actual cost.](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/per_run_spending_controller/decision_flow.svg)
+![Model spending control: count the input, set aside the highest possible cost, run the model, and record the actual cost.](../../img/openai/images/per_run_spending_controller/decision_flow.svg)
 
 ## 讓每次執行不超出預算
 
@@ -306,7 +306,7 @@ def format_dollars(amount: Fraction) -> str:
 
 第一個回應花 $0.01，剩下 $0.01。下一個回應最高可能花 $0.0146，所以控制器在送出另一個模型請求之前就停下來。
 
-![Support ticket budget: the first answer spends $0.01 and the second answer is blocked because $0.0146 exceeds the remaining $0.01.](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/per_run_spending_controller/support_ticket.svg)
+![Support ticket budget: the first answer spends $0.01 and the second answer is blocked because $0.0146 exceeds the remaining $0.01.](../../img/openai/images/per_run_spending_controller/support_ticket.svg)
 
 把上面三個程式碼區塊和下面的離線範例，依序存成 `controller.py`。安裝 SDK 並執行：
 

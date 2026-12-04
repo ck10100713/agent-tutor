@@ -293,15 +293,15 @@ security:
 
 1. <b>建立應用</b>：第一步是在 Jira 建一個新應用，用來跟 ChatGPT 整合。到 [Atlassian Developer Console](https://developer.atlassian.com/console/myapps/)，點 **Create**，選 **OAuth 2.0 Integration**。 
 
-![gptactions_jira_devconsole.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_devconsole.png)
+![gptactions_jira_devconsole.png](../../../../img/openai/images/gptactions_jira_devconsole.png)
 
 接著輸入整合的名稱，點 **Create**。
 
-![gptactions_jira_newapplication.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_newapplication.png)
+![gptactions_jira_newapplication.png](../../../../img/openai/images/gptactions_jira_newapplication.png)
 
 2. <b>設定權限</b>：接下來要給應用所需的權限。在新應用裡，從側邊欄打開 **Permissions** 選單，找到 **Jira API**，點 **Add**，再點 **Configure**。
 
-![gptactions_jira_permissions.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_permissions.png)
+![gptactions_jira_permissions.png](../../../../img/openai/images/gptactions_jira_permissions.png)
 
 需要哪些權限取決於這個 GPT 要做什麼。這裡我們要讀寫 Jira issue，所以點 **Edit Scopes**，在 **Jira platform REST API** 底下選這幾個 scope：
 
@@ -311,18 +311,18 @@ security:
 
 選好後點 **Save**
 
-![gptactions_jira_scopes.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_scopes.png)
+![gptactions_jira_scopes.png](../../../../img/openai/images/gptactions_jira_scopes.png)
 
 3. <b>設定佔位用的 Callback URL</b>：要取得 **Client ID** 和 **Secret**（用來讓 ChatGPT 和 Jira 之間安全驗證），得先加一個佔位用的 callback URL。做法是點側邊欄的 **Authorization**，再點 **OAuth 2.0 (3LO)** 旁邊的 **Configure**。在這裡隨便輸入一個佔位 URL，點 **Save Changes**。
 
 
-![gptactions_jira_placeholder.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_placeholder.png)
+![gptactions_jira_placeholder.png](../../../../img/openai/images/gptactions_jira_placeholder.png)
 
 4. <b>應用的 Client ID/Secret</b>：接著找出 **Client ID** 和 **Secret**。點側邊欄的 **Settings**，往下捲到 **Authentication Details** 就能看到。 
 
       這個頁面先不要關，下一階段的設定會用到這些值！
 
-![gptactions_jira_clientsecret.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_clientsecret.png)
+![gptactions_jira_clientsecret.png](../../../../img/openai/images/gptactions_jira_clientsecret.png)
 
 ### 在 ChatGPT 裡
 
@@ -341,12 +341,12 @@ security:
 
 - 從 GPT Action 複製 callback URL
 
-![gptactions_jira_redirect.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_redirect.png)
+![gptactions_jira_redirect.png](../../../../img/openai/images/gptactions_jira_redirect.png)
 
 - 在 Atlassian Developer Console 的應用裡，進到 **Authorization** 側邊欄分頁，點 **OAuth 2.0 (3L0)** 旁邊的 **Configure**，把你的 callback URL 加到 **Callback URL**
 
 
-![gptactions_jira_callback.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_jira_callback.png)
+![gptactions_jira_callback.png](../../../../img/openai/images/gptactions_jira_callback.png)
 
 ### FAQ 與疑難排解
 

@@ -38,7 +38,7 @@ Realtime API 最令人興奮的地方之一，是說話的情緒、語調和節�
 
 這個專案有兩個應用：speaker app 和 listener app。speaker app 從瀏覽器接收音訊，把音訊 fork 出去，為每種語言建立獨立的 Realtime session，並透過 WebSocket 送到 OpenAI Realtime API。翻譯後的音訊串流回來，再經由另一個 WebSocket server 鏡像給 listener app。listener app 會同時收到所有翻譯音訊串流，但只播放選定的語言。這個架構是為 POC 設計的，不適合 production。來看流程吧！
 
-![Architecture](https://github.com/openai/openai-cookbook/blob/main/examples/voice_solutions/translation_images/Realtime_flow_diagram.png?raw=true)
+![Architecture](../../../img/openai/examples/voice_solutions/translation_images/Realtime_flow_diagram.png)
 
 ## Step 1：語言與 Prompt 設定
 
@@ -62,7 +62,7 @@ const languageConfigs = [
 
 ## Step 2：設定 Speaker App
 
-![SpeakerApp](https://github.com/openai/openai-cookbook/blob/main/examples/voice_solutions/translation_images/SpeakerApp.png?raw=true) 
+![SpeakerApp](../../../img/openai/examples/voice_solutions/translation_images/SpeakerApp.png) 
 
 
 需要處理連到 Realtime API 的 client instance 的設定和管理，讓應用能處理並串流不同語言的音訊。`clientRefs` 存放一個 `RealtimeClient` instance 的 map，每個 instance 對應一個語言代碼（例如 'fr' 是法文、'es' 是西班牙文），代表一條獨立的 Realtime API 連線。

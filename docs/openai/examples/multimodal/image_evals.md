@@ -670,7 +670,7 @@ def render_result_table(
 
 範例：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/mockup_sample.png" width="400"/> 
+<img src="../../../img/openai/images/mockup_sample.png" width="400"/> 
 
 這一節用一個畫面層級的例子，示範怎麼評估生成的 UI mockup。目標是看生成的 UI 版面是否連貫、元件是否辨識得出來、呈現的產品體驗是否合理。
 
@@ -1034,7 +1034,7 @@ ui_result
 把 prompt、生成的圖和分數放進同一張 pandas 表格。
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gen_ui_checkout_mockup_gpt-image-1.5-ui_1769656414221_0.png" width="400"/> 
+<img src="../../../img/openai/images/gen_ui_checkout_mockup_gpt-image-1.5-ui_1769656414221_0.png" width="400"/> 
 
 ```python
 render_result_table(case=ui_case, result=ui_result, title="UI Mockup: Prompt vs. Scores")
@@ -1058,7 +1058,7 @@ render_result_table(case=ui_case, result=ui_result, title="UI Mockup: Prompt vs.
 
 範例：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/sample_flyer.png" width="400"/> 
+<img src="../../../img/openai/images/sample_flyer.png" width="400"/> 
 
 **為什麼行銷圖 eval 不一樣**
 
@@ -1474,7 +1474,7 @@ coffee_result
 把生成的圖、prompt 和分數並排顯示。
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gen_coffee_flyer_generation_gpt-image-1.5_1769657762450_0.png" width="400"/> 
+<img src="../../../img/openai/images/gen_coffee_flyer_generation_gpt-image-1.5_1769657762450_0.png" width="400"/> 
 
 ```python
 render_result_table(case=coffee_case, result=coffee_result, title="Coffee Flyer: Prompt vs. Scores")
@@ -1554,13 +1554,13 @@ text_rendering_df
 
 | Full Body | Item 1 |
 |:------------:|:--------------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/woman_in_museum.png)  | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jacket.png) |
+| ![](../../../img/openai/images/woman_in_museum.png)  | ![](../../../img/openai/images/jacket.png) |
 | Item 2 | Item 3 |
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/tank_top.png) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/boots.png) |
+| ![](../../../img/openai/images/tank_top.png) | ![](../../../img/openai/images/boots.png) |
 
 輸出圖片： 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/outfit.png" width="400"/> 
+<img src="../../../img/openai/images/outfit.png" width="400"/> 
 
 #### 要評什麼（實用指標）：
 
@@ -1875,11 +1875,11 @@ response_crop
 
 | Full Body | Item 1 |
 |:------------:|:--------------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/base_woman.png)  | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jacket.png) |
+| ![](../../../img/openai/images/base_woman.png)  | ![](../../../img/openai/images/jacket.png) |
 
 編輯後的圖片：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/edit_vto_jacket_tryon_gpt-image-1.5-vto_1769658750053_0.png" width="400"/> 
+<img src="../../../img/openai/images/edit_vto_jacket_tryon_gpt-image-1.5-vto_1769658750053_0.png" width="400"/> 
 
 
 ```python
@@ -1901,7 +1901,7 @@ render_result_table(case=vto_case, result=vto_result, title="Virtual Try-On: Pro
 Logo 編輯是高精度的圖像編輯任務。給一個**既有的 logo** 和一個**範圍很窄的指令**，模型必須精確套用要求的修改，同時把其他東西完美保留。跟創意設計不同，logo 編輯通常只有一個正確答案，任何偏差，即使很細微，都算失敗。
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/logo_sample.png" width="400"/> 
+<img src="../../../img/openai/images/logo_sample.png" width="400"/> 
 
 
 **為什麼 Logo 編輯 eval 不一樣**：
@@ -2239,7 +2239,7 @@ logo_result
 把編輯後的 logo 和 logo 編輯分數放進同一張 pandas 表格。
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/edit_logo_year_edit_gpt-image-1.5-logo_1769659071403_0.png" width="400"/> 
+<img src="../../../img/openai/images/edit_logo_year_edit_gpt-image-1.5-logo_1769659071403_0.png" width="400"/> 
 
 ```python
 render_result_table(case=logo_case, result=logo_result, title="Logo Editing: Prompt vs. Scores")

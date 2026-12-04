@@ -91,7 +91,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_sql_database.ipynb
 
 這份指南會專注在第一種。如果你對第二種有興趣，可以考慮用 [PostgREST](https://github.com/PostgREST/postgrest) 或 [Hasura](https://hasura.io/) 這類服務簡化流程。
 
-![An application architecture diagram depicting the interaction between the user, GPT, middleware, and database](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_sql_database_middleware.png)
+![An application architecture diagram depicting the interaction between the user, GPT, middleware, and database](../../../../img/openai/images/gptactions_sql_database_middleware.png)
 _應用架構圖_
 
 ## Middleware 的考量

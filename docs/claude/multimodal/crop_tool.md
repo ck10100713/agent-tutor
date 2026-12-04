@@ -39,13 +39,13 @@ Claude 要求看某個區域時，工具從完整解析度的原圖裁出那塊�
 
 這份 notebook 用圖表當範例，不過只要「細節相對整張圖很小」都適用：密集的文件、UI 截圖、電路圖、掃描表單、標籤照片。
 
-![The zoom-tool loop: one user message carries the question and the chart image to Claude; Claude sees the image in 28-by-28-pixel patches, and when a detail is too small it calls zoom(x1, y1, x2, y2) in pixel coordinates; your handle_zoom() implementation crops that region from the full-resolution original and returns it magnified; the exchange repeats until Claude answers — here, that the Widget-E line is higher.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/crop_tool/architecture_diagram.png)
+![The zoom-tool loop: one user message carries the question and the chart image to Claude; Claude sees the image in 28-by-28-pixel patches, and when a detail is too small it calls zoom(x1, y1, x2, y2) in pixel coordinates; your handle_zoom() implementation crops that region from the full-resolution original and returns it magnified; the exchange repeats until Claude answers — here, that the Widget-E line is higher.](../../img/claude/images/crop_tool/architecture_diagram.png)
 
 ## 先看結果
 
 ### 範例問題
 
-![A dense six-series line chart of monthly production by product line, with a tiny peak annotation and several close crossings.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/crop_tool/example_problem.png)
+![A dense six-series line chart of monthly production by product line, with a tiny peak annotation and several close crossings.](../../img/claude/images/crop_tool/example_problem.png)
 
 **在第 48 個月，Widget-A 和 Widget-E 哪個產品線的值比較高？** 那個月兩條線只差約 26 個單位，在這張圖裡大約 8 個像素，而且就在一個真正的交叉點旁邊。（這是 notebook 自己產生的示範問題，風格模仿下面 benchmark 用的那種密集真實圖表；benchmark 本身的題目是保留的評測集，不會在這裡公開。）
 
@@ -57,7 +57,7 @@ Claude 要求看某個區域時，工具從完整解析度的原圖裁出那塊�
 
 同樣的做法，用 [Chartography](https://huggingface.co/datasets/surgeai/chartography) 測過。這是 Surge AI 的公開 benchmark，有 100 題針對密集真實圖表的閱讀問題。每個模型每題各問兩次（有 tool 和沒 tool），自由格式的答案依 dataset card 的做法由模型評審打分。下圖每根長條是一個模型在一種條件下、100 題的準確率，箭頭表示加上 tool 後的變化；每題平均成本在圖的註解裡。tool 換來準確率的代價是更多 token：每次 zoom 呼叫都要重送整段對話加一張放大的裁圖。
 
-![Grouped bar chart of accuracy on Chartography: for each model, a translucent bar for the no-tool condition and a solid bar for the zoom-tool condition, with an arrow marking the improvement. claude-fable-5 rises from 29% to 73% (+44 points); claude-sonnet-5 from 13% to 44% (+31 points). The figure note lists mean cost per question: claude-fable-5 $0.08 without the tool and $0.95 with it; claude-sonnet-5 $0.02 and $0.64.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/crop_tool/results_accuracy.png)
+![Grouped bar chart of accuracy on Chartography: for each model, a translucent bar for the no-tool condition and a solid bar for the zoom-tool condition, with an arrow marking the improvement. claude-fable-5 rises from 29% to 73% (+44 points); claude-sonnet-5 from 13% to 44% (+31 points). The figure note lists mean cost per question: claude-fable-5 $0.08 without the tool and $0.95 with it; claude-sonnet-5 $0.02 and $0.64.](../../img/claude/images/crop_tool/results_accuracy.png)
 
 這些數字來自對公開 Claude API 跑 benchmark，用的就是圖上標的模型：每個模型每種條件取 100 題的準確率（2026-07-18），成本取 30 題 usage 樣本的平均（2026-07-19），照公開 API 價格計算（Sonnet 5 用推出期優惠價），不含評審的費用。zoom 組有開 prompt caching，沒 tool 組是單次不快取的呼叫，因為一次性請求用不到快取；loop 最後的收尾呼叫會 miss cache，所以最佳化過的 client 會再便宜一點。
 
@@ -665,7 +665,7 @@ print(f"\nGround truth (from the data): {higher} is higher at month 48, by about
     ```
 下面是這個過程的動態版：完整視圖、模型的 zoom 呼叫，以及兩條線終於分開的放大裁圖：
 
-![Animated walkthrough of the zoom exchange: the full chart appears with the question; without the tool, the model answers Widget-A, marked wrong; the view then zooms in twice, each crop tighter than the last, until the magnified crossing shows the Widget-E line still above Widget-A at month 48; with the tool, the model answers Widget-E, marked correct.](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/crop_tool/zoom_demo.gif)
+![Animated walkthrough of the zoom exchange: the full chart appears with the question; without the tool, the model answers Widget-A, marked wrong; the view then zooms in twice, each crop tighter than the last, until the magnified crossing shows the Widget-E line still above Widget-A at month 48; with the tool, the model answers Widget-E, marked correct.](../../img/claude/images/crop_tool/zoom_demo.gif)
 
 ## 多張圖片的對話
 

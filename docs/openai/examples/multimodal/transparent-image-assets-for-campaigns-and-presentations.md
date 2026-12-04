@@ -147,9 +147,9 @@ if generate_images:
 
 | Wild Fig Eau de Parfum | Meadow Botanical Oil |
 | --- | --- |
-| ![Wild Fig Eau de Parfum in a transparent amber-glass bottle](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/amber-parfum.png) | ![Meadow Botanical Oil in a transparent amber-glass bottle](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/botanical-oil.png) |
+| ![Wild Fig Eau de Parfum in a transparent amber-glass bottle](../../../img/openai/examples/multimodal/images/transparent-image-assets/amber-parfum.png) | ![Meadow Botanical Oil in a transparent amber-glass bottle](../../../img/openai/examples/multimodal/images/transparent-image-assets/botanical-oil.png) |
 | **Cedar Reed Diffuser** | **Garden After Rain Candle** |
-| ![Cedar Reed Diffuser with fine reeds and feathery pampas fibers](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/reed-diffuser.png) | ![Garden After Rain Candle in a frosted amber-glass vessel](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/garden-candle.png) |
+| ![Cedar Reed Diffuser with fine reeds and feathery pampas fibers](../../../img/openai/examples/multimodal/images/transparent-image-assets/reed-diffuser.png) | ![Garden After Rain Candle in a frosted amber-glass vessel](../../../img/openai/examples/multimodal/images/transparent-image-assets/garden-candle.png) |
 
 下一個 cell 會確認每個檔案都有 alpha channel，並回報每張圖有多少比例是完全透明的。
 
@@ -203,11 +203,11 @@ print(codex_prompt)
 
 **春季活動：四項商品的完整系列，綠色背景。**
 
-![STILLROOM spring campaign website showing all four transparent product images on a green background](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/stillroom-spring-campaign.png)
+![STILLROOM spring campaign website showing all four transparent product images on a green background](../../../img/openai/examples/multimodal/images/transparent-image-assets/stillroom-spring-campaign.png)
 
 **冬季活動：兩項商品的排列，深藍色背景。**
 
-![STILLROOM winter campaign website showing the reed diffuser and candle on a dark blue background](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/stillroom-winter-campaign.png)
+![STILLROOM winter campaign website showing the reed diffuser and candle on a dark blue background](../../../img/openai/examples/multimodal/images/transparent-image-assets/stillroom-winter-campaign.png)
 
 #### 仔細看難處理的邊緣
 
@@ -317,7 +317,7 @@ if generate_charts:
 
 | Quarterly revenue | Regional pipeline mix |
 | --- | --- |
-| ![Transparent bar chart showing quarterly revenue increasing from 42 million to 78 million dollars](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/quarterly-revenue-growth.png) | ![Transparent doughnut chart showing regional pipeline shares for North America, Europe, and APAC](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/regional-pipeline-mix.png) |
+| ![Transparent bar chart showing quarterly revenue increasing from 42 million to 78 million dollars](../../../img/openai/examples/multimodal/images/transparent-image-assets/quarterly-revenue-growth.png) | ![Transparent doughnut chart showing regional pipeline shares for North America, Europe, and APAC](../../../img/openai/examples/multimodal/images/transparent-image-assets/regional-pipeline-mix.png) |
 
 下一個 cell 會檢查兩個檔案是否有真正的 alpha channel，並回報每張圖表有多少比例是完全透明的。
 
@@ -383,7 +383,7 @@ print(presentation_prompt)
 
 PowerPoint 檔案不會直接在 notebook 輸出裡顯示，所以下面的圖是完成的單頁簡報。兩張產生的圖表在 PowerPoint 檔案裡仍然是獨立的 PNG 素材。
 
-![Enterprise board-review slide with transparent quarterly revenue and regional pipeline charts placed directly on a subtle navy-to-teal gradient background](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/enterprise-chart-slide.png)
+![Enterprise board-review slide with transparent quarterly revenue and regional pipeline charts placed directly on a subtle navy-to-teal gradient background](../../../img/openai/examples/multimodal/images/transparent-image-assets/enterprise-chart-slide.png)
 
 漸層在長條後面、甜甜圈圖的中間和每個標籤周圍都看得到，因為這些圖表有真正的 alpha channel。團隊可以把產生的視覺素材加進指定的企業簡報主題，不會出現礙眼的白框。
 
@@ -439,11 +439,11 @@ if generate_design_assets:
 
 | App icon | Transparent sticker | Decorative element |
 | --- | --- | --- |
-| ![Transparent rounded app icon with an abstract folded paper bird](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/design-app-icon.png) | ![Transparent strawberry character sticker with a close-fitting die-cut border](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/design-sticker.png) | ![Transparent botanical decoration with fine branches and separate leaves](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/design-decoration.png) |
+| ![Transparent rounded app icon with an abstract folded paper bird](../../../img/openai/examples/multimodal/images/transparent-image-assets/design-app-icon.png) | ![Transparent strawberry character sticker with a close-fitting die-cut border](../../../img/openai/examples/multimodal/images/transparent-image-assets/design-sticker.png) | ![Transparent botanical decoration with fine branches and separate leaves](../../../img/openai/examples/multimodal/images/transparent-image-assets/design-decoration.png) |
 
 範例網頁把三個素材組合在有顏色的模板上，訪客可以切換背景，同樣的 PNG 維持在原位。
 
-![Simple design-template website showing a transparent app icon, strawberry sticker, and botanical decoration reused on a colored canvas](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/design-template-studio.png)
+![Simple design-template website showing a transparent app icon, strawberry sticker, and botanical decoration reused on a colored canvas](../../../img/openai/examples/multimodal/images/transparent-image-assets/design-template-studio.png)
 
 ## 情境 4：隨需列印商品
 
@@ -501,7 +501,7 @@ if generate_merchandise_assets:
 
 | Reusable print design | Blank ivory T-shirt | Blank forest-green sweatshirt |
 | --- | --- | --- |
-| ![Transparent outdoor apparel illustration with mountains, pine trees, and a setting sun](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/merchandise-design.png) | ![Transparent product photograph of a blank ivory crew-neck T-shirt](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/merchandise-blank-tshirt.png) | ![Transparent product photograph of a blank forest-green crew-neck sweatshirt](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/merchandise-blank-sweatshirt.png) |
+| ![Transparent outdoor apparel illustration with mountains, pine trees, and a setting sun](../../../img/openai/examples/multimodal/images/transparent-image-assets/merchandise-design.png) | ![Transparent product photograph of a blank ivory crew-neck T-shirt](../../../img/openai/examples/multimodal/images/transparent-image-assets/merchandise-blank-tshirt.png) | ![Transparent product photograph of a blank forest-green crew-neck sweatshirt](../../../img/openai/examples/multimodal/images/transparent-image-assets/merchandise-blank-sweatshirt.png) |
 
 用 Pillow 裁掉透明的空白邊緣，把同一份圖案放到每件衣物上，再做出簡單的雙商品目錄預覽。
 
@@ -581,7 +581,7 @@ print(f"Saved merchandise preview to {output_path}")
 
 同一份透明設計自然地融入兩種衣物顏色，空白商品仍然可以留給其他設計使用。
 
-![Print-on-demand catalog showing the same transparent outdoor illustration printed on an ivory T-shirt and a forest-green sweatshirt](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/multimodal/images/transparent-image-assets/merchandise-print-mockups.png)
+![Print-on-demand catalog showing the same transparent outdoor illustration printed on an ivory T-shirt and a forest-green sweatshirt](../../../img/openai/examples/multimodal/images/transparent-image-assets/merchandise-print-mockups.png)
 
 ## 評估產生的素材
 

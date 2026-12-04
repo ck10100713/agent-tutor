@@ -235,7 +235,7 @@ for i in tqdm(range(0, len(ds_dataframe['merged']), batch_size), desc="Upserting
     Upserting to Pinecone: 100%|██████████| 4/4 [00:06<00:00,  1.64s/it]
     ```
 
-![Pinecone Image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/responses_pinecone_rag.png)
+![Pinecone Image](../../../img/openai/images/responses_pinecone_rag.png)
 
 ### 查詢 Pinecone Index
 

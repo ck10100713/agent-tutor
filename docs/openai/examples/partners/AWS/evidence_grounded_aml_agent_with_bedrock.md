@@ -30,7 +30,7 @@ source: examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.ipynb
 
 這份 notebook 把確定性證據、模型提案、應用程式控制、人類決定權分成四個獨立的邊界。
 
-![Four boundaries for the regulated-investigation workflow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partners/AWS/evidence-grounded-four-boundaries.png)
+![Four boundaries for the regulated-investigation workflow](../../../../img/openai/images/partners/AWS/evidence-grounded-four-boundaries.png)
 
 
 ## 1. 啟動 notebook

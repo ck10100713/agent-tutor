@@ -184,7 +184,7 @@ A/B testing 不只用在 landing page 或按鈕顏色，它對挑選產品該用
 
 下面的流程圖說明整個過程：
 
-![Process diagram](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/stripe_eval_diagram.png)
+![Process diagram](../../../img/openai/images/stripe_eval_diagram.png)
 
 #### 使用者流程
 HyperWrite 的使用者歷程大概是這樣：

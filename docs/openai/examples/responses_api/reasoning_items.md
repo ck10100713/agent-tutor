@@ -41,7 +41,7 @@ source: examples/responses_api/reasoning_items.ipynb
 
 在多輪對話裡，每一輪結束後 reasoning token 都會被丟棄，而每個步驟的 input 和 output token 會被送進下一步。
 
-![reasoning-context](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/reasoning-turns.png)
+![reasoning-context](../../../img/openai/images/reasoning-turns.png)
 圖片引用自我們的[文件](https://platform.openai.com/docs/guides/reasoning?api-mode=responses#how-reasoning-works)
 
 來看看回傳的 response 物件：
@@ -203,7 +203,7 @@ print(response_2.output_text)
 
 如上所示，reasoning model 會產生 reasoning token 和 completion token，API 對兩者的處理方式不同。這個差異會影響 caching 的運作，也影響效能和延遲。下圖說明這些概念：
 
-![reasoning-context](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/responses-diagram.png)
+![reasoning-context](../../../img/openai/images/responses-diagram.png)
 
 在第 2 輪，第 1 輪的所有 reasoning item 都會被忽略並移除，因為模型不會重複使用先前輪次的 reasoning item。所以圖裡第四次 API 呼叫無法完整命中 cache，因為 prompt 裡缺了那些 reasoning item。不過帶上它們沒有壞處，API 會直接丟掉跟當前輪次無關的 reasoning item。注意 caching 只影響超過 1024 token 的 prompt。在我們的測試中，從 Completions API 換成 Responses API，cache 使用率從 40% 提升到 80%。更高的 cache 使用率代表更低的成本（例如 `o4-mini` 有 cache 的 input token 比沒 cache 的便宜 75%），延遲也更好。
 

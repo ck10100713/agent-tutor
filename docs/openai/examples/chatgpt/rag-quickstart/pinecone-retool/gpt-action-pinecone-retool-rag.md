@@ -51,7 +51,7 @@ source: examples/chatgpt/rag-quickstart/pinecone-retool/gpt-action-pinecone-reto
 如果還沒有 Pinecone 帳號，先註冊一個。看到下面的畫面就可以進行下一節。到 API Keys 建立一把新的 API key。
 
 
-![Vectors in Pinecone](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pinecone-dashboard.png)
+![Vectors in Pinecone](../../../../../img/openai/images/pinecone-dashboard.png)
 
 
 ## 設定 Notebook
@@ -164,7 +164,7 @@ index.upsert(
 
 現在應該能在 Pinecone Dashboard 看到這些 vector。
 
-![Vectors in Pinecone](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pinecone-dashboard-2.png)
+![Vectors in Pinecone](../../../../../img/openai/images/pinecone-dashboard-2.png)
 
 這些 vector 現在應該已經顯示在 Pinecone Dashboard 了。
 
@@ -210,11 +210,11 @@ vector database 可以用了，接著建一個 Retool workflow 連到它，讓 C
 
 打開 Retool，建立一個新的 workflow。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool-new-workflow.png" alt="Create Retool Workflowt" width="500"/>
+<img src="../../../../../img/openai/images/retool-new-workflow.png" alt="Create Retool Workflowt" width="500"/>
 
 你應該會看到下面的畫面。
 
-![Retool Workflow 2](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool-workflow-1.png)
+![Retool Workflow 2](../../../../../img/openai/images/retool-workflow-1.png)
 
 這個例子用 Python 查詢 Pinecone index，所以需要匯入 `pinecone` 和 `openai` 套件。先切換到 Python。
 
@@ -274,7 +274,7 @@ return results.to_dict()['matches']
 
 在 UI 裡會長得像這樣。點 code block 上方的執行按鈕就能測試，結果會顯示在 code block 下方的 Data 區。
 
-![Retool Workflow 3](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool-workflow-2.png)
+![Retool Workflow 3](../../../../../img/openai/images/retool-workflow-2.png)
 
 現在 workflow 有一個 start trigger，會接收使用者的 query 並傳給 Vector_Search code block，由它從 Pinecone index 回傳前 2 筆結果。接下來要加一個 block，把這些結果拿去回應 start trigger 的請求。
 
@@ -285,11 +285,11 @@ return results.to_dict()['matches']
 
 到 Triggers，打開 Webhook 的開關，再點 Webhook 進入設定畫面。可以選擇加一個 Alias 來描述這個 webhook 會觸發什麼。這裡取名為 `vector_search`，這樣 URL 裡會有比較好辨識的名稱。完成後按 Save Changes。
 
-![Retool Workflow 4](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool-workflow-3.png)
+![Retool Workflow 4](../../../../../img/openai/images/retool-workflow-3.png)
 
 最後一步是部署 workflow。點畫面上方的 Deploy 按鈕，workflow 就能透過 API 存取了。要測試的話，點 Alias URL 旁的複製按鈕，選 Copy as cURL，然後在終端機執行。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool-workflow-4.png" alt="Retool Workflow 5" width="400"/>
+<img src="../../../../../img/openai/images/retool-workflow-4.png" alt="Retool Workflow 5" width="400"/>
 
 
 ## 建立 Custom GPT Action
@@ -336,12 +336,12 @@ paths:
 
 在 Authentication 區塊，把驗證方式設成 API Key。貼上 Retool Workflow trigger 設定裡的 API key。再把 Auth Type 設成 Custom，Custom Header Name 填 ```X-Workflow-Api-Key```
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/chatgpt-auth-config.png" alt="ChatGPT Auth Config" width="400"/>
+<img src="../../../../../img/openai/images/chatgpt-auth-config.png" alt="ChatGPT Auth Config" width="400"/>
 
 
 設定完成。你可以傳訊息給你的 GPT，問一個向量資料庫裡有的資訊來測試。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gpt-rag-result.png" alt="GPT RAG Result" width="600"/>
+<img src="../../../../../img/openai/images/gpt-rag-result.png" alt="GPT RAG Result" width="600"/>
 
 ## 重點整理
 

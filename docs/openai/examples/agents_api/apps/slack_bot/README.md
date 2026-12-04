@@ -36,7 +36,7 @@ Slack 提供觸發和介面。Agents API 把對話和 tool 結果保存在 sessi
 應用程式控制 Slack 存取、工作場所憑證和 sandbox
 生命週期。後續追問可以延續調查，不用重複原本的 context。
 
-![Slack bot workflow: create or resume a thread session, search connected tools, work in a sandbox, and respond to follow-up requests.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/apps/slack_bot/assets/workflow.svg)
+![Slack bot workflow: create or resume a thread session, search connected tools, work in a sandbox, and respond to follow-up requests.](../../../../../img/openai/examples/agents_api/apps/slack_bot/assets/workflow.svg)
 
 ## 需要準備什麼
 

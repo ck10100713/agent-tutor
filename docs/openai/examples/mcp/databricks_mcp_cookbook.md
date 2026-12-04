@@ -29,7 +29,7 @@ source: examples/mcp/databricks_mcp_cookbook.ipynb
 
 在供應鏈營運中，agent 可以回答直接影響服務水準和營收的問題：庫存和產能夠不夠滿足目前需求？製造延遲會發生在哪裡，又會怎麼往下游傳？調整哪些工作流程能把中斷降到最低？
 
-![Databricks MCP UI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/databricks_mcp_ui.png)
+![Databricks MCP UI](../../../img/openai/images/databricks_mcp_ui.png)
 
 這份 cookbook 說明怎麼用 OpenAI Agent SDK 和 Databricks Managed MCP 打造供應鏈 copilot。MCP 讓 agent 能查詢結構化和非結構化的企業資料，例如庫存、銷售、供應商 feed、當地活動等，達到即時可視性、提早發現原料短缺，並主動給建議。底下有一層 orchestration 把這些整合起來：
 - 查詢結構化的庫存、需求和供應商資料
@@ -56,7 +56,7 @@ source: examples/mcp/databricks_mcp_cookbook.ipynb
 
 結果是一個近乎即時的單一對話介面，提供細粒度的預測、動態的庫存建議，以及整條供應鏈的資料導向決策。這個架構讓 agent 層能運用你現有的企業資料（結構化和非結構化）、傳統 ML 模型和 graph 分析能力。
 
-![Databricks MCP Architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/databricks_mcp_architecture.png)
+![Databricks MCP Architecture](../../../img/openai/images/databricks_mcp_architecture.png)
 
 ## 設定 Databricks 認證
 
@@ -93,7 +93,7 @@ token = dapi123...    # add your PAT here
 
 範例資料模擬一個真實的製藥網路：三間工廠生產 30 種產品，送到五個配送中心，每個配送中心服務 30 到 60 個批發商。repo 內含每個產品與批發商組合的時間序列需求、配送中心到批發商的對應、工廠到配送中心的成本矩陣、工廠產出上限，以及標記出貨延遲的 e-mail 封存。
 
-![Pharma Network](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pharma_network.png)
+![Pharma Network](../../../img/openai/images/pharma_network.png)
 
 要回答供應鏈營運的問題，得建模上游瓶頸如何在生產、物流和出貨之間層層擴散，相關人員才能縮短 lead time、避免庫存過多並控制成本。這些 notebook 把原始資料轉成受治理、可呼叫的產物：
 - 需求預測與彙總（[notebook 2](https://github.com/lara-openai/databricks-supply-chain/blob/main/02_Fine_Grained_Demand_Forecasting.py)）：用 Holt-Winters 季節性模型（或任何你偏好的時間序列方法），對每個批發商和配送中心產生未來一週的 SKU 需求。它用 Pandas UDF 發揮 Spark 的平行化能力來處理大規模預測（把你的單機資料科學程式碼分散到多個節點）。預測再彙總成每個產品的配送中心層級總量，輸出是 product_demand_forecasted 這張表。
@@ -479,7 +479,7 @@ while (true) {
 
 UI 會在 agent 回應抵達時串流顯示，帶來流暢的即時聊天體驗。這也清楚展示 UI 如何從後端 agent 得到互動式、對話式的回饋。
 
-![Databricks MCP UI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/databricks_mcp_ui.png)
+![Databricks MCP UI](../../../img/openai/images/databricks_mcp_ui.png)
 
 ## 操作這個 app
 
@@ -498,7 +498,7 @@ agent 會呼叫相關的 tool，整理出有依據的答案給使用者。
 
 在 OpenAI API [dashboard](https://platform.openai.com/prompts) 可以打開 Traces 檢視，看 agent 呼叫過的每個 function。下面的例子裡，agent 先呼叫 raw_from_product 取得某個產品相關的原料，再呼叫 revenue_risk 估算原料短缺的營收影響。
 
-![Tracing Dashboard](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/tracing_dashboard_databricks_mcp.png)
+![Tracing Dashboard](../../../img/openai/images/tracing_dashboard_databricks_mcp.png)
 
 ## 下一步
 

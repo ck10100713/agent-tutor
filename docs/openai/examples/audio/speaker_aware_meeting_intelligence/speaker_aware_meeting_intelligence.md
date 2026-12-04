@@ -53,7 +53,7 @@ source: examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_
 
 ## 架構
 
-![Architecture diagram](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/audio/speaker_aware_meeting_intelligence/images/architecture.svg)
+![Architecture diagram](../../../../img/openai/examples/audio/speaker_aware_meeting_intelligence/images/architecture.svg)
 
 | Layer | Responsibility | Output |
 | --- | --- | --- |

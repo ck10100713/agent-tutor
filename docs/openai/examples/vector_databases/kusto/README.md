@@ -29,15 +29,15 @@ Kusto 也支援內建函式 [series_cosine_similarity_fl](https://learn.microsof
 
 [免費開始](https://aka.ms/kustofree)使用 Kusto。 
 
-![Kusto_Vector](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/vector_databases/kusto/images/kusto_vector_db.png)
+![Kusto_Vector](../../../../img/openai/examples/vector_databases/kusto/images/kusto_vector_db.png)
 
 ## 開始用 Kusto 和 Open AI embedding
 
 ### Demo 情境
 
-![Wiki_embeddings](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/vector_databases/kusto/images/wiki_embeddings.png)
+![Wiki_embeddings](../../../../img/openai/examples/vector_databases/kusto/images/wiki_embeddings.png)
 
-![semantic_search_flow](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/vector_databases/kusto/images/semantic_search_user_flow.png)
+![semantic_search_flow](../../../../img/openai/examples/vector_databases/kusto/images/semantic_search_user_flow.png)
 
 想試這個 demo 的話，請照 [Notebook](Getting_started_with_kusto_and_openai_embeddings.md) 裡的說明操作。
 

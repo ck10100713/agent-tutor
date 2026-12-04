@@ -223,19 +223,19 @@ paths:
 
 現在可以測試這個 GPT 了。你可以輸入簡單的 prompt，例如 "Can you review my pull request? owner: <org_name>, repo: <repo_name>, pull request number: <PR_Number>"，預期會看到：
 
-![landing_page.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/../images/landing_page.png)
+![landing_page.png](../../../../img/openai/images/landing_page.png)
 
 1. 所引用 pull request（PR）的變更摘要。
 
-![First Interaction](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/first_interaction.png)
+![First Interaction](../../../../img/openai/images/first_interaction.png)
 
 2. 品質和安全的回饋，以及下一版 PR 可以採納的建議。
 
-![First Feedback](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/first_feedback.png)
+![First Feedback](../../../../img/openai/images/first_feedback.png)
 
 3. 可以選擇繼續調整回饋，或接受它，讓 GPT 直接以你的名義把它當留言貼到 PR 上。 
 
-![First Interaction](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/final_result.png)
+![First Interaction](../../../../img/openai/images/final_result.png)
 
 *有想要我們優先處理的整合嗎？我們的整合有錯誤嗎？到我們的 github 開 PR 或 issue，我們會去看。*
 

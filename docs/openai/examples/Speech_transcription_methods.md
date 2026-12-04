@@ -114,7 +114,7 @@ print("✅ OpenAI client ready")
 ### 運作方式
 
 
-![STT Not Streaming Transcription flow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/speech-to-text-not-streaming.png)
+![STT Not Streaming Transcription flow](../../img/openai/images/speech-to-text-not-streaming.png)
 
 #### 優點
 
@@ -171,7 +171,7 @@ if AUDIO_PATH.exists():
 - 你想在結果（部分或最終）一產生就立刻拿到。  
 - 部分回饋能改善體驗的情境，例如上傳很長的語音備忘錄。
 
-![STT Streaming Transcription flow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/speech-to-text-streaming.png)
+![STT Streaming Transcription flow](../../img/openai/images/speech-to-text-streaming.png)
 
 #### 優點
 - **有即時感：** 使用者幾乎馬上就看到轉錄更新。  
@@ -223,7 +223,7 @@ for event in stream:
 
 ### 運作方式
 
-![Realtime Transcription flow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_api_transcription.png)
+![Realtime Transcription flow](../../img/openai/images/realtime_api_transcription.png)
 
 #### 優點
 - **超低延遲：** 通常 300 到 800 ms，幾乎即時轉錄。  
@@ -367,7 +367,7 @@ transcript
 
 ### 運作方式
 
-![Agents Transcription flow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agents_sdk_transcription.png)
+![Agents Transcription flow](../../img/openai/images/agents_sdk_transcription.png)
 
 **優點**
 

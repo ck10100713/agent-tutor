@@ -42,7 +42,7 @@ Codex 被訓練成能讀懂、推理大型複雜的 codebase，跟工程師一�
 
 我們分成 5 個階段，圍繞一份 executive plan（簡稱 ExecPlan）進行，它是一份 agent 可以照著執行、完成系統變更的設計文件。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/code-modernization-phases.png" alt="Code Modernization Phases" width="700"/>
+<img src="../../../img/openai/images/code-modernization-phases.png" alt="Code Modernization Phases" width="700"/>
 
 針對選好的 pilot flow，我們會產出 4 種文件：
 
@@ -95,7 +95,7 @@ For each candidate, list:
 
 這裡我們選報表流程當 pilot。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pilot-candidate.png" alt="Pilot Candidate Flow" width="700"/>
+<img src="../../../img/openai/images/pilot-candidate.png" alt="Pilot Candidate Flow" width="700"/>
 
 ### 1.2 請 Codex 建立 pilot ExecPlan
 
@@ -146,7 +146,7 @@ In the modernization technical report section, describe:
 
 pilot_reporting_overview.md 裡的流程圖範例
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pilot-flow-diagram.png" alt="Pilot Flow Diagram" width="700"/>
+<img src="../../../img/openai/images/pilot-flow-diagram.png" alt="Pilot Flow Diagram" width="700"/>
 
 ### 2.2 更新 ExecPlan
 
@@ -214,7 +214,7 @@ Using pilot_reporting_design.md, draft an OpenAPI file at modern/openapi/pilot.y
 
 輸出範例：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pilot-yaml.png" alt="Pilot Yaml" width="700"/>
+<img src="../../../img/openai/images/pilot-yaml.png" alt="Pilot Yaml" width="700"/>
 
 ### 3.3 驗證與測試計畫
 
@@ -372,7 +372,7 @@ Using the same pilot files, write how_to_use_codex_for_cobol_modernization.md th
 
 不管 pilot 是哪個，照這份 cookbook 的步驟做，最後的資料夾結構大致會像這樣：ExecPlan、三份 pilot 文件、一份 OpenAPI spec、一個 pilot 模組和一個 parity test。你也可以把 markdown 檔再分到 pilot 和 template 子資料夾，結構更清楚。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pilot-folder-structure.png" alt="Pilot Folder Structure" width="700"/>
+<img src="../../../img/openai/images/pilot-folder-structure.png" alt="Pilot Folder Structure" width="700"/>
 
 你會發現 modern/python/pilot 裡還沒有可以執行的進入點，因為這些模組（models.py、repositories.py、services.py）只是初稿的積木。想在本機試的話有兩個選擇：
 

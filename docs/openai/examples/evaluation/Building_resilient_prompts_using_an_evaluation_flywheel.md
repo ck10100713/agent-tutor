@@ -60,7 +60,7 @@ AI 應用常常感覺很脆弱。一個 prompt 某天運作得很好，隔天可
 
 這是持續的循環。隨著系統改進，更細微的新失敗模式會浮現，flywheel 就再轉一圈。這個流程是打造穩健、可靠 AI 應用的核心方法。
 
-![Evaluation flywheel](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/evaluation-flywheel.png)
+![Evaluation flywheel](../../../img/openai/images/evaluation-flywheel.png)
 > **Source:** Shankar, S., & Husain, H. (2025). *Application-Centric AI Evals for Engineers and Technical Product Managers*. AI Evals Course Reader.
 
 ## 範例
@@ -74,7 +74,7 @@ AI 應用常常感覺很脆弱。一個 prompt 某天運作得很好，隔天可
 
 假設我們想分析應用中的某個特定 prompt。在 OpenAI Platform 上，可以先加入 prompt，並把輸入和輸出資料上傳到 Dataset（怎麼做請看[我們的文件](https://platform.openai.com/docs/guides/evaluations-getting-started)）。
 
-![Leasing agent data](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/dataset.png)
+![Leasing agent data](../../../img/openai/images/dataset.png)
 
 prompt 和 trace 都載入後，就可以開始分析 prompt 的效果了。
 
@@ -90,7 +90,7 @@ prompt 和 trace 都載入後，就可以開始分析 prompt 的效果了。
 
 在 OpenAI Platform 上，可以用標註欄位對資料集做 open coding。這裡我們新增一個 **Feedback** 類型的標註欄位，叫 `open_coding`，用來記錄結果。
 
-![Creating a feedback column](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/creating-feedback-column.png)
+![Creating a feedback column](../../../img/openai/images/creating-feedback-column.png)
 
 以我們的公寓租賃助理來說，最初的 open code 可能像這樣：
 
@@ -101,7 +101,7 @@ prompt 和 trace 都載入後，就可以開始分析 prompt 的效果了。
 
 這些具體、來自資料的標籤，是下一步的原始素材。
 
-![Open coding](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/open-coding.png)
+![Open coding](../../../img/openai/images/open-coding.png)
 
 這是 open coding 之後的資料集。
 
@@ -120,7 +120,7 @@ prompt 和 trace 都載入後，就可以開始分析 prompt 的效果了。
 
 我們會在資料集新增一個 **Label** 類型的標註欄位，叫 `axial_coding`，來記錄這些分類。
 
-![Axial coding](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/axial-coding.png)
+![Axial coding](../../../img/openai/images/axial-coding.png)
 
 這個簡單的分類，讓我們清楚、量化地看到系統主要的弱點。我們可能發現 35% 的失敗跟導覽排程有關，只有 10% 是格式錯誤。這告訴我們改進該把力氣放在哪裡。想了解更多怎麼做錯誤分析，請看[這份逐步示範](https://youtu.be/qH1dZ8JLLdU?si=Sxczt-LpKVVnMEdG)。
 
@@ -132,11 +132,11 @@ prompt 和 trace 都載入後，就可以開始分析 prompt 的效果了。
 * **Availability accuracy grader：** 把模型回傳的可預約時間，跟你在資料集裡指定的 ground truth 值做比較
 
 Formatting grader 的指令相當直接。
-![Creating formatting grader](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/creating-formatting-grader.png)
+![Creating formatting grader](../../../img/openai/images/creating-formatting-grader.png)
 
 Availability accuracy grader 會參考我們在資料集額外加的輸入欄位，裡面記錄營業時間和每天的可預約狀況。
-![Creating availability grader](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/creating-availability-grader.png)
-![Ground truth columns](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/ground-truth-columns.png)
+![Creating availability grader](../../../img/openai/images/creating-availability-grader.png)
+![Ground truth columns](../../../img/openai/images/ground-truth-columns.png)
 
 有了自動 grader，系統不論怎麼改，不管是更新 prompt、模型參數，還是新發現的邊界案例，我們都能輕鬆評估表現。
 

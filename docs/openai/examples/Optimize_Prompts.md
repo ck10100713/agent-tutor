@@ -457,9 +457,9 @@ fewshot_rewriter = Agent(
 
 這 20 組人工標註的 golden output 涵蓋各種情況：矛盾問題、few shot 問題、格式問題、沒有問題，或多種問題並存。我們據此建了一個 python string check grader，驗證兩件事：每組 golden pair 有沒有偵測到問題，以及偵測到的問題是否符合預期。靠這個訊號，我們調整 agent 的 instructions 和使用的模型，讓這個評測的準確率最大化。最後我們選了 4.1 模型，在準確率、成本和速度之間取得平衡。我們用的 prompt 也遵循 4.1 prompting guide。如你所見，20 組 golden output 的標籤全部正確：找對問題，也沒有誤判。 
 
-![Accuracy for the golden set](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/optimizepromptfig1.png)
+![Accuracy for the golden set](../../img/openai/images/optimizepromptfig1.png)
 
-![Evaluation for the golden set](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/optimizepromptfig2.png)
+![Evaluation for the golden set](../../img/openai/images/optimizepromptfig2.png)
 
 ## 5. 執行優化 Workflow
 
@@ -538,7 +538,7 @@ async def optimize_prompt_parallel(
         }
 ```
 
-![Trace for the workflow](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/optimizepromptfig3.png)
+![Trace for the workflow](../../img/openai/images/optimizepromptfig3.png)
 
 ### 了解優化 Workflow
 

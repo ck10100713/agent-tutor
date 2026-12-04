@@ -384,7 +384,7 @@ display(df)
 
 你可以到 https://platform.openai.com/evaluations 在 evals dashboard 視覺化結果，如下圖：
 
-![evals-websearch-dashboard](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/evals_websearch_dashboard.png)
+![evals-websearch-dashboard](../../../../img/openai/images/evals_websearch_dashboard.png)
 
 
 這份 notebook 示範了用 OpenAI Evals 框架評估語言模型 web search 能力的工作流程。

@@ -328,7 +328,7 @@ print("--------")
 
 這樣的設計讓開發者完全掌控研究任務怎麼被框定，但也讓輸入 prompt 的品質責任更重。下面是一個通用的 rewriting_prompt 範例，用來更好地引導後續的 deep research 查詢。
 
-![../../images/intro_dr.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/intro_dr.png)
+![../../images/intro_dr.png](../../../img/openai/images/intro_dr.png)
 
 這是一個改寫 prompt 的範例：
 

@@ -29,7 +29,7 @@ source: examples/codex/jira-github.ipynb
 
 這份教學一步一步帶你把 Jira 和 GitHub 之間的流程自動化。你在 Jira issue 上貼標籤，就會觸發一整套流程：建立 **GitHub pull request**、同步更新兩邊的系統、讓 code review 更順，全程幾乎不用人工操作。自動化的核心是跑在 GitHub Action 裡的 [`codex-cli`](https://github.com/openai/openai-codex) agent。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/codex_action.png" alt="Full data-flow diagram" width="500"/>
+<img src="../../../img/openai/images/codex_action.png" alt="Full data-flow diagram" width="500"/>
 
 
 流程如下：
@@ -53,7 +53,7 @@ source: examples/codex/jira-github.ipynb
 
 ## 建立 Jira Automation Rule
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jira_rule.png" alt="Automation Rule" width="500"/>
+<img src="../../../img/openai/images/jira_rule.png" alt="Automation Rule" width="500"/>
 
 這條 rule 的第一步是監聽 issue 標籤的變動，這樣只有標籤被新增或修改時才會觸發，不用處理 issue 的每一次更新。
 
@@ -213,7 +213,7 @@ jobs:
 1. **建立時**：在按 *Create* 之前，先在 "Labels" 欄位加上  
 2. **已存在的 issue**：滑到標籤區 → 點鉛筆圖示 → 輸入 `aswe`
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/add_label.png" alt="Adding a label" width="500"/>
+<img src="../../../img/openai/images/add_label.png" alt="Adding a label" width="500"/>
 
 
 ## 端到端流程
@@ -225,8 +225,8 @@ jobs:
 5. Jira 移到 **In Review**，並留言貼上 PR URL
 6. Reviewer 依你原本的 branch protection 設定收到通知
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jira_comment.png" alt="Jira comment with PR link" width="300"/>
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jira_status_change.png" alt="Jira status transition to In Review" width="300"/>
+<img src="../../../img/openai/images/jira_comment.png" alt="Jira comment with PR link" width="300"/>
+<img src="../../../img/openai/images/jira_status_change.png" alt="Jira status transition to In Review" width="300"/>
 
 
 ## Review 並 Merge PR

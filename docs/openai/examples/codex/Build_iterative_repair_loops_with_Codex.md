@@ -44,7 +44,7 @@ notebook 的任務只是範例。只要 agent 的輸出可以用可信的回饋�
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/codex_iterative_repair_loop.png" alt="Codex iterative repair loop for technical documentation" width="350"/>
+  <img src="../../../img/openai/images/codex_iterative_repair_loop.png" alt="Codex iterative repair loop for technical documentation" width="350"/>
 </p>
 
 

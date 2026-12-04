@@ -133,7 +133,7 @@ source: examples/chatgpt/gpt_actions_library/gpt_action_google_calendar.md
 - 點 **Save**
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-calendar-action-config.png" alt="Google Calendar OAuth" width="400"/>
+<img src="../../../../img/openai/images/google-calendar-action-config.png" alt="Google Calendar OAuth" width="400"/>
 
 接著輸入這個 action 的 OpenAPI schema。下面的設定可以讀取和建立活動，貼到 OpenAPI schema 欄位。
 
@@ -349,7 +349,7 @@ paths:
 
 成功的話，設定畫面底部會出現兩個 endpoint。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-calendar-action-endpoints.png" alt="Google Calendar Action Endpoints" width="600"/>
+<img src="../../../../img/openai/images/google-calendar-action-endpoints.png" alt="Google Calendar Action Endpoints" width="600"/>
 
 # 設定 callback URL
 
@@ -359,22 +359,22 @@ OAuth 設定和 OpenAPI schema 都弄好後，ChatGPT 會產生一個 callback U
 
 **注意：** 如果你改了 OAuth 設定，會產生新的 callback URL，也要再加到 Google Cloud Console 的 **Authorized redirect URIs**。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-calendar-callback.png" alt="Google Calendar Callback URL" width="600"/>
+<img src="../../../../img/openai/images/google-calendar-callback.png" alt="Google Calendar Callback URL" width="600"/>
 
 複製這個 URL，加到 Google Cloud Console 的 **Authorized redirect URIs**，然後點 **Save**。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-calendar-callback-settings.png" alt="Google Calendar Callback URL" width="600"/>
+<img src="../../../../img/openai/images/google-calendar-callback-settings.png" alt="Google Calendar Callback URL" width="600"/>
 
 
 # 測試這個 Action
 
 Action 設定好後，就可以在 ChatGPT 測試。先問你的 GPT 一個測試問題，例如：`What events do I have today?` 第一次用這個 action 會要求授權，點 **Sign in with googleapis.com** 並照畫面完成授權。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-signin.png" alt="Google Calendar Sign In" width="600"/>
+<img src="../../../../img/openai/images/google-signin.png" alt="Google Calendar Sign In" width="600"/>
 
 授權完成後，就會看到你行事曆的結果。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/google-calendar-results.png" alt="Google Calendar results" width="600"/>
+<img src="../../../../img/openai/images/google-calendar-results.png" alt="Google Calendar results" width="600"/>
 
 ## 重點整理
 

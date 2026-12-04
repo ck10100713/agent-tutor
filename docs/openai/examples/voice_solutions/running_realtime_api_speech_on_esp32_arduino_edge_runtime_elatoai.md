@@ -28,7 +28,7 @@ source: examples/voice_solutions/running_realtime_api_speech_on_esp32_arduino_ed
 - 需要 ESP32-S3 開發板、I2S 麥克風和 I2S 喇叭放大器（或直接買組好的裝置）
 - 本機、ESP32 要在同一個 Wifi 網路
 
-![Elato Logo](https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/voice_solutions/arduino_ai_speech_assets/elato-alien.png)
+![Elato Logo](../../../img/openai/examples/voice_solutions/arduino_ai_speech_assets/elato-alien.png)
 
 ## 👾 ElatoAI：用 Deno Edge Function 在 Arduino 的 ESP32 上跑 OpenAI Realtime 語音
 
@@ -46,7 +46,7 @@ source: examples/voice_solutions/running_realtime_api_speech_on_esp32_arduino_ed
 
 參考實作用 ESP32-S3 微控制器，只搭配少量零件：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/voice_solutions/arduino_ai_speech_assets/pcb-design.png" alt="Hardware Setup" width="100%">
+<img src="../../../img/openai/examples/voice_solutions/arduino_ai_speech_assets/pcb-design.png" alt="Hardware Setup" width="100%">
 
 **需要的零件：**
 - ESP32-S3 開發板
@@ -63,7 +63,7 @@ source: examples/voice_solutions/running_realtime_api_speech_on_esp32_arduino_ed
 
 用你自己的 webapp，從手機控制 ESP32 AI 裝置。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/voice_solutions/arduino_ai_speech_assets/mockups.png" alt="App Screenshots" width="100%">
+<img src="../../../img/openai/examples/voice_solutions/arduino_ai_speech_assets/mockups.png" alt="App Screenshots" width="100%">
 
 | 從清單選 AI 角色 | 跟 AI 即時對話 | 建立個人化的 AI 角色 |
 |:--:|:--:|:--:|
@@ -215,11 +215,11 @@ ElatoAI 有三個主要元件：
 
 ## 🗺️ 整體流程
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/voice_solutions/arduino_ai_speech_assets/flowchart.png" alt="App Screenshots" width="100%">
+<img src="../../../img/openai/examples/voice_solutions/arduino_ai_speech_assets/flowchart.png" alt="App Screenshots" width="100%">
 
 ## 專案結構
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/voice_solutions/arduino_ai_speech_assets/structure.png" alt="App Screenshots" width="100%">
+<img src="../../../img/openai/examples/voice_solutions/arduino_ai_speech_assets/structure.png" alt="App Screenshots" width="100%">
 
 ## ⚙️ PlatformIO 設定
 

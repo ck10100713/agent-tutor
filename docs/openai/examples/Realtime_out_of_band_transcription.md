@@ -111,7 +111,7 @@ Realtime API 有內建的使用者輸入轉錄，但它靠的是**另一個 ASR 
 
 **注意**：用 Realtime 模型做 out-of-band 回應，也能用在使用者 turn 轉錄以外的情境，例如產生結構化摘要、觸發背景動作、或在不影響主對話下做驗證。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/oob_transcription.png" alt="drawing" width="2000"/>
+<img src="../../img/openai/images/oob_transcription.png" alt="drawing" width="2000"/>
 
 
 # 2. 需求與設定

@@ -53,7 +53,7 @@ Agentic commerce 指的是這樣的 workflow：agent 可以請求付費資源，
 
 應用程式是模型和付款基礎設施之間的邊界。模型只拿得到資源 URL 和研究用途，核准紀錄、花費上限、付款憑證和稽核狀態都不在它的控制範圍內。
 
-![An agent requests a paid supplier report through application controls and AgentCore Payments](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partners/AWS/controlled-agentic-commerce-overview.png)
+![An agent requests a paid supplier report through application controls and AgentCore Payments](../../../../../img/openai/images/partners/AWS/controlled-agentic-commerce-overview.png)
 
 *核准和花費由應用程式控制，接上 AWS 後，AgentCore Payments 提供有額度限制的付款 session。*
 
@@ -205,7 +205,7 @@ x402 用 HTTP `402 Payment Required` 回應來傳達付費請求的條件。應�
 
 應用程式拿這些條件去比對已核准的政策。如果商家、價格、請求用途和人工核准都有效，在接上 AWS 的 workflow 裡，AgentCore Payments 就會建立一個有額度限制的證明。本機範例用合成證明來示範同樣的順序。應用程式帶著證明重試請求，商家就用 HTTP `200` 回傳供應商報告。
 
-![The x402 request sequence between the agent, application, merchant, and AgentCore Payments](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partners/AWS/controlled-agentic-commerce-x402-sequence.png)
+![The x402 request sequence between the agent, application, merchant, and AgentCore Payments](../../../../../img/openai/images/partners/AWS/controlled-agentic-commerce-x402-sequence.png)
 
 *商家的 402 回應提供付款條件，要先經過應用程式核准，才會去要付款證明。*
 
@@ -486,7 +486,7 @@ negative_result
 
 接上 AWS 的供應商研究 workflow 用的是 Bedrock 代管的 OpenAI 模型、AgentCore Payments，以及 Base Sepolia 上已核准的 x402 商家。應用程式沿用本機模擬裡示範過的同一套商家政策、花費核准、request 身分和收據檢查。AgentCore Payments 會建立一個短時效的 session，並有自己的最高花費上限。
 
-![Local supplier research and an AWS testnet request share the same application approval and spending controls](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/partners/AWS/controlled-agentic-commerce-local-and-testnet.png)
+![Local supplier research and an AWS testnet request share the same application approval and spending controls](../../../../../img/openai/images/partners/AWS/controlled-agentic-commerce-local-and-testnet.png)
 
 *本機模擬和 AWS testnet workflow 共用同樣的應用程式控制。在接上 AWS 的環境裡，AgentCore Payments 提供有額度限制的付款 session。*
 

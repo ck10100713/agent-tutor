@@ -301,20 +301,20 @@ paths:
 
 1. <b>App Registration</b>：第一步是在 [Azure Portal](https://portal.azure.com) 註冊一個新的 App registration，用來在我們的應用和 Azure Active Directory/Entra ID 之間整合 OAuth。給應用取一個合適的名稱，Redirect URI 先留空，之後會回來設定，然後儲存。
 
-![gptactions_outlook_registerapplication.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_registerapplication.png)
+![gptactions_outlook_registerapplication.png](../../../../img/openai/images/gptactions_outlook_registerapplication.png)
 
 2. <b>Certificate & Secrets</b>：接著要產生一個 client secret，讓 GPT 和 Azure 之間能安全通訊。在 App registration 裡，從側邊欄進到 <b>Certificate & secrets</b>
 
-![gptactions_outlook_secrets.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_secrets.png)
+![gptactions_outlook_secrets.png](../../../../img/openai/images/gptactions_outlook_secrets.png)
 
 點 New client secret，用想要的名稱和到期日建立一個新的 client secret。按儲存後會得到一個 Secret，供建立 GPT 時使用。務必把 **Value** 欄位存下來，因為它只有在建立時看得到，之後會用到！
 
-![gptactions_outlook_secretvalue.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_secretvalue.png)
+![gptactions_outlook_secretvalue.png](../../../../img/openai/images/gptactions_outlook_secretvalue.png)
 
 3. <b>API Permissions</b>：下一步是給整合所需的 scope，讓它能執行我們需要的動作。 
 在 App registration 裡，從側邊欄進到 <b>Manage > API permissions</b>。 
 
-![gptactions_outlook_permissions.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_permissions.png)
+![gptactions_outlook_permissions.png](../../../../img/openai/images/gptactions_outlook_permissions.png)
 
 點 <b>Add a permission</b>，在打開的側邊選單選 <b>Microsoft graph > Delegated Permissions</b>。用搜尋列加入下面這些權限：
 - Calendars.ReadWrite
@@ -323,7 +323,7 @@ paths:
 - User.Read
 
 
-![gptactions_outlook_permissionadd.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_permissionadd.png)
+![gptactions_outlook_permissionadd.png](../../../../img/openai/images/gptactions_outlook_permissionadd.png)
 
 ### 在 ChatGPT 裡
 
@@ -345,13 +345,13 @@ paths:
 
 - 從 GPT Action 複製 callback URL
 
-![gptactions_outlook_callback.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_callback.png)
+![gptactions_outlook_callback.png](../../../../img/openai/images/gptactions_outlook_callback.png)
 
 - 在 Azure 的 app 裡，進到 **Manage > Authentication** 分頁，點 **Add a platform**，選 **Web**，把你的 callback URL 加到 **Redirect URI**
 
 
-![gptactions_outlook_redirectconfig.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_redirectconfig.png)
-![gptactions_outlook_redirectinput.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gptactions_outlook_redirectinput.png)
+![gptactions_outlook_redirectconfig.png](../../../../img/openai/images/gptactions_outlook_redirectconfig.png)
+![gptactions_outlook_redirectinput.png](../../../../img/openai/images/gptactions_outlook_redirectinput.png)
 
 ### FAQ 與疑難排解
 

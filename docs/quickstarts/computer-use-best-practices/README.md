@@ -127,8 +127,8 @@ open "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibil
 ```
 
 <p>
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/screen-recording-permissions.jpg" alt="Screen &amp; System Audio Recording pane in System Settings" width="49%">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/accessibility-permissions.jpg" alt="Accessibility pane in System Settings" width="49%">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/screen-recording-permissions.jpg" alt="Screen &amp; System Audio Recording pane in System Settings" width="49%">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/accessibility-permissions.jpg" alt="Accessibility pane in System Settings" width="49%">
 </p>
 
 在 macOS 15 (Sequoia) 以後，agent 第一次截圖時，你還會看到另一個
@@ -169,7 +169,7 @@ CU_ENABLE_COMPUTER_USE_TOOLS=false python -m computer_use \
    任何時候按 Ctrl-C 可以中斷目前的 turn 並回到那個提示；輸入空行則離開。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/hello-world-example.jpg" alt="Terminal output of the agent running the TextEdit hello-world task" width="800">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/hello-world-example.jpg" alt="Terminal output of the agent running the TextEdit hello-world task" width="800">
 </p>
 
 agent 送出和收到的所有內容，也會寫進
@@ -192,7 +192,7 @@ assistant thinking（可收合）、assistant 文字、每個 tool 呼叫（以 
 這是事後檢查模型實際看到什麼、做了什麼決定最簡單的方式。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/trajectory-viewer.jpg" alt="Trajectory viewer rendering the hello-world run" width="700">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/trajectory-viewer.jpg" alt="Trajectory viewer rendering the hello-world run" width="700">
 </p>
 
 ## Localization demo
@@ -211,7 +211,7 @@ python -m uvicorn dev_ui.localization_demo.server:app --reload --port 8001
 整個流程在 `dev_ui/localization_demo/server.py` 裡大約 100 行。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/localization-demo.jpg" alt="Localization demo locating the Chrome icon in an uploaded screenshot" width="700">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/localization-demo.jpg" alt="Localization demo locating the Chrome icon in an uploaded screenshot" width="700">
 </p>
 
 ## Tool 面板
@@ -229,7 +229,7 @@ python -m uvicorn dev_ui.tool_panel.server:app --reload
 缺少 Screen Recording 或 Accessibility 權限時會出現紅色橫幅。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/computer-use-best-practices/docs/images/tool-panel.jpg" alt="Tool panel with per-tool forms on the left and a screenshot result on the right" width="700">
+  <img src="../../img/quickstarts/computer-use-best-practices/docs/images/tool-panel.jpg" alt="Tool panel with per-tool forms on the left and a screenshot result on the right" width="700">
 </p>
 
 ## 設定

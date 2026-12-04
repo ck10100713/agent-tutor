@@ -193,7 +193,7 @@ SchemaFlow 把這些做成分階段的 agent 流程。每個階段產出型別�
 
 大方向上，SchemaFlow 照這個順序跑：
 
-![schemaflow_seq_diagram.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/schemaflow_seq_diagram.png)
+![schemaflow_seq_diagram.png](../../../../img/openai/images/schemaflow_seq_diagram.png)
 
 這份 notebook 的安排是讓你先跑核心流程，再決定要不要跑選配的 Promptfoo 評測。
 
@@ -332,7 +332,7 @@ Promptfoo 在另一個 process 執行，沒辦法直接讀 notebook kernel 裡�
 
 ### 元件架構
 
-![schemaflow_system_design.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/schemaflow_system_design.png)
+![schemaflow_system_design.png](../../../../img/openai/images/schemaflow_system_design.png)
 
 ### 主要的 Runtime 物件
 
@@ -896,7 +896,7 @@ Impact Agent 讀進 `change_json`，產出 `impact_json`。
 下面的預覽是客戶 loyalty lineage 圖的樣子，它是 notebook 後面選配的 Neo4j 儀表板區段建出來的。跑那一節就能用範例的知識圖譜 seed 產生本機的圖形 UI，並互動式地檢視受影響的物件。
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/schemaflow_kbgraph-small.gif"
+  src="../../../../img/openai/images/schemaflow_kbgraph-small.gif"
   alt="Impact dashboard graph preview"
   style="width: 100%; max-width: 500px;"
 />
@@ -1551,7 +1551,7 @@ eval 跑完後，Promptfoo 會提供一個精簡的檢視，包含目前的變�
 - SQL 有包含必要的詞彙嗎？
 - 確定性驗證通過了嗎？
 
-![Promptfoo eval results view](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/schemaflow_promptfoo.gif)
+![Promptfoo eval results view](../../../../img/openai/images/schemaflow_promptfoo.gif)
 
 
 <a id="promptfoo-runtime-directory-setup"></a>

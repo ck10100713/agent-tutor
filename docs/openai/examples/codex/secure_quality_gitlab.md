@@ -170,11 +170,11 @@ codex_review:
 
 產出的 artifact 可以從 pipeline 頁面下載
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gitlab-pipelines-success.png" alt="GitLab Pipelines" width="700"/>
+<img src="../../../img/openai/images/gitlab-pipelines-success.png" alt="GitLab Pipelines" width="700"/>
 
 如果是從 feature branch merge 到 master，則會顯示在這裡，
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/gitlab-mr-widget.png" alt="GitLab Merge Request Widget" width="700"/>
+<img src="../../../img/openai/images/gitlab-mr-widget.png" alt="GitLab Merge Request Widget" width="700"/>
 
 把 Codex CLI 嵌進 GitLab CI/CD pipeline，你可以**讓 code quality 檢查超越靜態規則**。不再只抓語法錯誤或風格違規，而是做基於推理的分析，把潛在問題連同上下文一起指出來。
 

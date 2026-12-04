@@ -24,7 +24,7 @@ source: examples/Realtime_prompting_guide.ipynb
 這篇的範例多半是 prompt 文字，要實際聽音訊對比需要 OpenAI API key 和 Realtime API 的存取權。
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realtime_prompting_guide.png"
+  src="../../img/openai/images/realtime_prompting_guide.png"
   style="width:450px; height:450px;"
 />
 
@@ -219,7 +219,7 @@ Audio("./data/audio/pace_07.mp3")
 這是用 `gpt-realtime` 套用指令後的回應
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/lang_constraint_en.png"
+  src="../../img/openai/images/lang_constraint_en.png"
   style="width:850px; height:auto;"
 />
 
@@ -254,7 +254,7 @@ Speak in French when conducting practice, giving examples, or engaging in dialog
 
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/multi-language.png"
+  src="../../img/openai/images/multi-language.png"
   style="width:850px; height:auto;"
 />
 
@@ -292,7 +292,7 @@ Realtime 模型會緊密地跟著範例句子走，保持品牌風格，但可�
 這是用 `gpt-realtime` 套用指令**之前**的回應。模型一直重複同樣的確認用語 `Got it`。
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/repeat_before.png"
+  src="../../img/openai/images/repeat_before.png"
   style="width:850px; height:auto;"
 />
 
@@ -300,7 +300,7 @@ Realtime 模型會緊密地跟著範例句子走，保持品牌風格，但可�
 
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/repeat_after.png"
+  src="../../img/openai/images/repeat_after.png"
   style="width:850px; height:auto;"
 />
 
@@ -547,7 +547,7 @@ Audio("./data/audio/unclear_audio.mp3")
 這是用 `gpt-realtime` 套用指令後的回應
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/tool_proactive.png"
+  src="../../img/openai/images/tool_proactive.png"
   style="width:800px; height:auto;"
 />
 
@@ -604,7 +604,7 @@ Preamble sample phrases:
 這是用 `gpt-realtime` 套用指令**之後**的回應
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/tool_no_confirm.png"
+  src="../../img/openai/images/tool_no_confirm.png"
   style="width:800px; height:auto;"
 />
 
@@ -1180,14 +1180,14 @@ Examples that would require escalation:
 這是我們舊版模型 `gpt-4o-realtime-preview-2025-06-03` 使用這個指令的對話回應。
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/escalate_06.png"
+  src="../../img/openai/images/escalate_06.png"
   style="width:800px; height:auto;"
 />
 
 這是我們新的 GA 模型 `gpt-realtime` 使用這個指令的對話回應。
 
 <img
-  src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/escalate_07.png"
+  src="../../img/openai/images/escalate_07.png"
   style="width:800px; height:auto;"
 />
 

@@ -78,14 +78,14 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 
 **沒有 aesthetics prompt**
 
-![Baseline output without aesthetics guidance](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/baseline_saas.png)
+![Baseline output without aesthetics guidance](../../img/claude/images/frontend_aesthetics/baseline_saas.png)
 
 </td>
 <td width="50%" valign="top">
 
 **有 aesthetics prompt**
 
-![Enhanced output with distilled aesthetics prompt](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/distilled_saas.png)
+![Enhanced output with distilled aesthetics prompt](../../img/claude/images/frontend_aesthetics/distilled_saas.png)
 
 </td>
 </tr>
@@ -100,14 +100,14 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 
 **沒有 aesthetics prompt**
 
-![Baseline portfolio without aesthetics guidance](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/baseline_portfolio.png)
+![Baseline portfolio without aesthetics guidance](../../img/claude/images/frontend_aesthetics/baseline_portfolio.png)
 
 </td>
 <td width="50%" valign="top">
 
 **有 aesthetics prompt**
 
-![Enhanced portfolio with distilled aesthetics prompt](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/distilled_portfolio.png)
+![Enhanced portfolio with distilled aesthetics prompt](../../img/claude/images/frontend_aesthetics/distilled_portfolio.png)
 
 </td>
 </tr>
@@ -122,14 +122,14 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 
 **沒有 aesthetics prompt**
 
-![Baseline dashboard without aesthetics guidance](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/baseline_dashboard.png)
+![Baseline dashboard without aesthetics guidance](../../img/claude/images/frontend_aesthetics/baseline_dashboard.png)
 
 </td>
 <td width="50%" valign="top">
 
 **有 aesthetics prompt**
 
-![Enhanced dashboard with distilled aesthetics prompt](https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/images/frontend_aesthetics/distilled_dashboard.png)
+![Enhanced dashboard with distilled aesthetics prompt](../../img/claude/images/frontend_aesthetics/distilled_dashboard.png)
 
 </td>
 </tr>

@@ -35,7 +35,7 @@ source: examples/Question_answering_using_a_search_API.ipynb
 
 結合這兩種方法，並從 [re-ranking](https://www.sbert.net/examples/applications/retrieve_rerank/README.html) 方法得到靈感，我們找到一個介於中間的做法。**這個做法可以建在任何現有的搜尋系統之上，像是 Slack search API，或是放私有資料的內部 ElasticSearch。** 運作方式如下：
 
-![search_augmented_by_query_generation_and_embeddings_reranking.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/search_rerank_answer.png)
+![search_augmented_by_query_generation_and_embeddings_reranking.png](../../img/openai/images/search_rerank_answer.png)
 
 **步驟 1：搜尋**
 

@@ -37,7 +37,7 @@ source: examples/agents_sdk/agent_improvement_loop.ipynb
 
 ## 你會做出什麼
 
-![Agent improvement loop flywheel](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent-improvement-loop-flywheel.svg)
+![Agent improvement loop flywheel](../../../img/openai/images/agent-improvement-loop-flywheel.svg)
 
 最後你會得到：
 
@@ -2589,9 +2589,9 @@ else:
 
 現在整個工作流程都到位了，可以回頭從 notebook 開頭的最佳化飛輪看起。同一套架構支援兩種運作模式。
 
-![Agent improvement loop flywheel](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent-improvement-loop-flywheel.svg)
+![Agent improvement loop flywheel](../../../img/openai/images/agent-improvement-loop-flywheel.svg)
 
-![Human review gates in the loop](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/agent-improvement-loop-human-gates.svg)
+![Human review gates in the loop](../../../img/openai/images/agent-improvement-loop-human-gates.svg)
 
 它可以跑成封閉迴圈：新的 traces、人工與模型回饋、產生的 Promptfoo evals、HALO 診斷、Codex 實作、驗證和部署，全部餵進下一個循環。這個模式下，handoff 檔可以寫到共用儲存空間，帶 heartbeat 的 Codex 自動化可以持續檢查有沒有新的 handoff，出現時醒來，並自動觸發下一輪實作。
 

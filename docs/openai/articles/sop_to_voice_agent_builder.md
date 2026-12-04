@@ -108,7 +108,7 @@ python -m interview_app --mic --output runs/interview-01
 3. **「底座裂了。」** 後端用訂單裡的商品 ID 和顧客的描述檢查庫存。店家提供另一盞檯燈免費替換，寄到原訂單地址。GPT-Live 現在可以說明這些條件並詢問顧客是否要替換。
 4. **「好，寄替換品給我。」** Terra 請求 `create_replacement({"offer_id": "REPL-LAMP-1"})`。在開立新的替換品之前，目前的 app 會先跟 Terra 做一次獨立的同意檢查，確認顧客是否同意 GPT-Live 所描述的提案。店家檢查提案是否仍有效，並只記錄一筆替換。GPT-Live 可以唸出店家的收據。
 
-![The customer reports a broken lamp before the tracking handoff arrives. The app drops the old handoff, checks the lamp, and creates one replacement after the customer accepts.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/audio/sop_voice_workflows/diagrams/store-order-support.svg)
+![The customer reports a broken lamp before the tracking handoff arrives. The app drops the old handoff, checks the lamp, and creates one replacement after the customer accepts.](../../img/openai/examples/audio/sop_voice_workflows/diagrams/store-order-support.svg)
 
 想追蹤太晚的追蹤 handoff 和替換流程，請看[完整尺寸的 Blossom Store 圖](https://github.com/openai/openai-cookbook/blob/main/examples/audio/sop_voice_workflows/diagrams/store-order-support.svg)。
 
@@ -244,7 +244,7 @@ Python 負責檢查店家能驗證的事實。被提供的報價必須仍屬於�
 
 [計時資料](https://github.com/openai/openai-cookbook/blob/main/examples/audio/sop_voice_workflows/diagrams/blossom-backend-time.json)涵蓋後端處理每句腳本化回覆的工作，包括 tool call。Luna 多出來的 15 次 call 裡，有 12 次是訂單查詢。
 
-![Median backend time per scripted caller turn, including tool round trips. Terra, 2.88 seconds. Luna, 3.18 seconds. Each median covers 129 turns.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/audio/sop_voice_workflows/diagrams/blossom-backend-time.svg)
+![Median backend time per scripted caller turn, including tool round trips. Terra, 2.88 seconds. Luna, 3.18 seconds. Each median covers 129 turns.](../../img/openai/examples/audio/sop_voice_workflows/diagrams/blossom-backend-time.svg)
 
 **檢查同意。** 現在，店家在發放新抵用金或建立替換品之前，會另外用一次 Terra 呼叫，檢查 GPT-Live 有沒有說明店家的條款、來電者有沒有同意。
 
@@ -316,7 +316,7 @@ GPT-Live 問應徵者哪天可以開始。「Yeah, I could work any shift on Mon
 
 ATS 一旦有了日期和班別，就會把兩者當作摘要回傳。GPT-Live 把它們唸回來，說明這只是記錄可用時段，並不代表確認錄取，再請應徵者確認兩項。在完成訪談之前，app 會[檢查目前的摘要和它的播放證據](https://github.com/openai/openai-cookbook/blob/b71327cc3713b87229eab2407c07ff8b95c9a00d/examples/audio/sop_voice_workflows/interview_app/workflow.py#L188-L199)。如果 app 只能驗證口述摘要的一部分，就保留已儲存的答案，並請 GPT-Live 再唸一次。有更正的話，要用更新後的答案產生新的摘要。
 
-![In the recorded Tuesday call, Decisions starts the interview check while the app holds GPT-Live’s handoff. The ATS saves Tuesday once.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/audio/sop_voice_workflows/diagrams/interview-current.svg)
+![In the recorded Tuesday call, Decisions starts the interview check while the app holds GPT-Live’s handoff. The ATS saves Tuesday once.](../../img/openai/examples/audio/sop_voice_workflows/diagrams/interview-current.svg)
 
 ## 2. 漏掉或太晚的 delegation
 

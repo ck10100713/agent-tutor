@@ -43,7 +43,7 @@ source: examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_ag
 
 ## 架構：sandbox 當作 tool
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/sandboxed-code-migration/assets/sandbox-as-a-tool-architecture.svg" alt="Agents SDK harness running outside a swappable sandbox" width="900"/>
+<img src="../../../../img/openai/examples/agents_sdk/sandboxed-code-migration/assets/sandbox-as-a-tool-architecture.svg" alt="Agents SDK harness running outside a swappable sandbox" width="900"/>
 
 可信任的 host process 擁有 Agents SDK harness、tools、MCP server、憑證、policy 和 audit。執行環境只拿到當前任務限定範圍的 workspace，以及執行指令和編輯檔案所需、面向 sandbox 的能力。
 

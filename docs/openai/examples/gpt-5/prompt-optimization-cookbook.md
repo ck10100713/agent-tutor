@@ -28,7 +28,7 @@ GPT-5 系列是我們到目前為止發佈過最聰明的模型，各方面能�
 
 GPT-5 能受益於所有傳統的 [prompting 最佳實務](https://cookbook.openai.com/examples/gpt-5/gpt-5_prompting_guide)。為了讓優化和遷移更容易，我們在 Playground 推出 **[GPT-5 Prompt Optimizer](https://platform.openai.com/chat/edit?optimize=true)**，幫使用者開始**改進現有 prompt**，也能把 prompt **遷移**到 GPT-5 和其他 OpenAI 模型。
 
-![Prompt Optimizer demo](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/prompt-optimizer-3-22s.gif)
+![Prompt Optimizer demo](../../../img/openai/images/prompt-optimizer-3-22s.gif)
 
 這篇會示範怎麼用 Prompt Optimizer 快速上手，用 GPT-5 解決你的任務，同時展示 prompt 優化能帶來可量測的改善。 
 
@@ -181,7 +181,7 @@ evaluate_folder(
 
 然後按 **Optimize** 按鈕，會開啟優化面板。這時你可以提出想反映在 prompt 裡的特定修改，也可以直接按 **Optimize**，讓它依目標模型和任務的最佳實務來精修。我們先直接按。
 
-![optimize_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/image_optimize_1.png)
+![optimize_image](../../../img/openai/images/image_optimize_1.png)
 
 
 
@@ -193,13 +193,13 @@ evaluate_folder(
 
 用 Prompt Optimizer 的迭代流程就能輕鬆做到。
 
-![optimize_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/image_optimize_2.png)
+![optimize_image](../../../img/openai/images/image_optimize_2.png)
 
 
 
 對優化後的 prompt 滿意了，可以用優化器右上角的按鈕存成 [Prompt Object](#https://platform.openai.com/docs/guides/prompt-engineering#reusable-prompts)。我們可以在 API 呼叫裡使用這個物件，方便之後迭代、版本管理，以及在不同應用之間重複使用。  
 
-![optimize_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/image_optimize_3.png)
+![optimize_image](../../../img/openai/images/image_optimize_3.png)
 
 
 ###  看看表現：評測改進後的 prompt 
@@ -422,7 +422,7 @@ print(md)
 
 大多數正式環境的用例，都面對不完美的 query 和雜訊 context。**FailSafeQA** 是很棒的 benchmark，它刻意擾動 **query**（拼字錯誤、不完整、領域外的說法）和 **context**（缺漏、OCR 損壞或不相關的文件），並回報 **Robustness**、**Context Grounding** 和 **Compliance**，也就是模型在有訊號時能不能回答，沒訊號時能不能拒答。
 
-![FailSafeQA diagram](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/image_optimize_4.png)
+![FailSafeQA diagram](../../../img/openai/images/image_optimize_4.png)
 
 **連結**
 - Paper (arXiv): *Expect the Unexpected: FailSafe Long Context QA for Finance* — https://arxiv.org/abs/2502.06329  
@@ -443,7 +443,7 @@ baseline_prompt_fsqa = (
 再用一次 prompt optimizer，建出更適合這個用例的新 prompt。依據長 context 問答的最佳實務，我們知道要提醒回答用的模型依賴 context 段落的資訊，context 不足時拒絕回答。不帶任何參數按一次 Optimize，就得到合理的 prompt 結構，最後得到這個優化後的 prompt。
 
 
-![optimize_image](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/image_optimize_5.png)
+![optimize_image](../../../img/openai/images/image_optimize_5.png)
 
 
 

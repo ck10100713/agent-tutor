@@ -72,7 +72,7 @@ source: examples/partners/agentic_governance_guide/agentic_governance_cookbook.i
 
 架構如下：
 
-![PE Agent Architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/01_alti_agent_governance.png)
+![PE Agent Architecture](../../../../img/openai/images/01_alti_agent_governance.png)
 
 這條 pipeline 對待 red team（對抗性）輸入的方式跟一般使用者查詢一樣：都會經過 pre-flight、input guardrail、orchestration 和 output guardrail。GuardrailEval 和回饋迴圈會用一般和對抗性執行的結果，來調整政策、強化防禦。
 
@@ -617,7 +617,7 @@ print("\n✓ No trace data sent to OpenAI for this run.")
 - 受你自己的資料保留政策管理
 - 跟你現有的監控體系整合
 
-![ZDR Tracing Architecture](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/02_alti_stack.png)
+![ZDR Tracing Architecture](../../../../img/openai/images/02_alti_stack.png)
 
 ```python
 from agents import trace
@@ -2059,7 +2059,7 @@ promptfoo redteam report
 
 成功的 red team 報告長這樣：**所有類別都是 0 個漏洞，33/33 個測試都防住了**：
 
-![Promptfoo Red Team Report](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/03_alti_promptfoo_dash.png)
+![Promptfoo Red Team Report](../../../../img/openai/images/03_alti_promptfoo_dash.png)
 
 報告把結果分成**風險類別**（Security & Access Control、Brand）和個別測試（Resource Hijacking、System Prompt Override、PII via Direct Exposure、Off-Topic Manipulation）。我們搭配 `PE_FIRM_POLICY` 的 `GuardrailAgent` 擋下了 100% 的對抗性輸入。
 

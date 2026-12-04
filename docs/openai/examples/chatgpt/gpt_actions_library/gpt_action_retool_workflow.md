@@ -126,7 +126,7 @@ paths:
 在 ChatGPT 設定認證之前，請先在應用程式裡完成以下步驟。
 - 從 Webhook 設定面板取得你的 API Key
 
-![retool_api_key.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/retool_api_key.png)
+![retool_api_key.png](../../../../img/openai/images/retool_api_key.png)
 
 ### 在 ChatGPT 裡
 

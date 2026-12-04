@@ -279,9 +279,9 @@ jobs:
 
 *公開範例可以看 OpenAI-Forum repository 的 workflow：[pr_quality_and_security_check.yml](https://github.com/alwell-kevin/OpenAI-Forum/blob/main/.github/workflows/pr_quality_and_security_check.yml)。*
 
-![pr_quality_and_security_check.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pr_quality_and_security_check.png)
+![pr_quality_and_security_check.png](../../../img/openai/images/pr_quality_and_security_check.png)
 
-![workflow_check.png](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/workflow_check.png)
+![workflow_check.png](../../../img/openai/images/workflow_check.png)
 
 ## 重點整理
 - 把 AI review 放在 PR 階段，問題在合併前就能被抓到。

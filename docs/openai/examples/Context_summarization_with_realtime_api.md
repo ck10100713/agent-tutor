@@ -102,7 +102,7 @@ if not openai.api_key:
 * 每一輪 user / assistant 對話都會消耗 token，視窗**只會越來越大**。
 * **策略**：把較舊的對話摘要成一則 assistant 訊息，保留最近幾輪的原文，然後繼續。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/text-vs-audio-tokens.png" alt="drawing" width="800"/>
+<img src="../../img/openai/images/text-vs-audio-tokens.png" alt="drawing" width="800"/>
 
 ## 3. 輔助函式
 下面的輔助函式讓我們能跑完整個 script。

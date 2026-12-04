@@ -376,7 +376,7 @@ if RUN_LIVE:
 
 有案例失敗的執行會以非零狀態結束，下面的 Codex 執行就是故意這樣，所以判定要看後面的評分，不是看結束狀態。
 
-![Standalone loop Promptfoo web report](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/harness-aware-level-2-web.png)
+![Standalone loop Promptfoo web report](../../../../img/openai/images/harness-aware-level-2-web.png)
 
 *Standalone loop 錄好的五案例執行的 promptfoo 報告。每一列是一個案例，Outputs 欄裡是模型的最終答案，以及 grader 讀取的已記錄 tool call。*
 
@@ -435,7 +435,7 @@ defaultTest:
     prefix: "[@BLS](plugin://BLS@cookbook-plugins) "
 ```
 
-![ChatGPT desktop app prefix](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/harness-aware-desktop-prefix.png)
+![ChatGPT desktop app prefix](../../../../img/openai/images/harness-aware-desktop-prefix.png)
 
 `enable_streaming: true` 讓 promptfoo 在 provider response 裡保留 Codex 的 item stream。
 Assertion 從那個 trace 讀 `mcp_tool_call` item，其中任何一個失敗就讓案例失敗，並把它們正規化成和 standalone loop 記錄的相同 `{"name", "arguments", "result"}` 格式，讓兩種做法進入 `eval_grading.py` 裡同一個 grader。
@@ -478,7 +478,7 @@ if RUN_LIVE:
 
 安裝失敗就會讓這個 cell 停下來。不然 Codex 會碰不到任何 tool，每個案例都會因為錯的原因失敗。評分會把五個案例都報告成缺少預期的 tool。
 
-![Codex Promptfoo web report](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/harness-aware-level-3-web.png)
+![Codex Promptfoo web report](../../../../img/openai/images/harness-aware-level-3-web.png)
 
 *同樣的五個案例透過 Codex harness 執行，在 server 發布任何指引之前。`consumer-price-index` 失敗，是因為它 fetch 了 resolver 從未回傳的 ID；`employment-ambiguous` 失敗，是因為它 fetch 了 resolver 有回傳的候選，而不是問使用者想要哪一個。*
 
@@ -541,7 +541,7 @@ stop_server()
 
 這篇所有 product harness 的數字都來自 OpenAI Codex SDK provider，不是 ChatGPT desktop app 本身。對這個範例做的檢查顯示，它的 tool call 和 Codex eval 相同，包括推測出來的 `CUUR0000SA0` ID。在真正的專案裡，完整的檢查應該涵蓋更多的範例。
 
-![ChatGPT desktop CPI](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/harness-aware-desktop-cpi.png)
+![ChatGPT desktop CPI](../../../../img/openai/images/harness-aware-desktop-cpi.png)
 
 *在 ChatGPT desktop app 手動執行 consumer price index 案例。*
 

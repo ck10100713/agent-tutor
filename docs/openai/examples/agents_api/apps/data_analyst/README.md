@@ -37,7 +37,7 @@ context 和存下來的修正。
 分析要建立在真實的 schema 上，提供商業 context，公開 SQL，
 並重用團隊明確存下來的修正。
 
-![Data analyst workflow: inspect warehouse schemas, verify read-only SQL, explain findings, and save analyst corrections for future questions.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/apps/data_analyst/assets/workflow.svg)
+![Data analyst workflow: inspect warehouse schemas, verify read-only SQL, explain findings, and save analyst corrections for future questions.](../../../../../img/openai/examples/agents_api/apps/data_analyst/assets/workflow.svg)
 
 ## 你需要什麼
 

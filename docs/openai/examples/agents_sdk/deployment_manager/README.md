@@ -46,15 +46,15 @@ Vite 會把 `frontend/` 裡的 React UI 建置到 `dist/`，Flask 後端則提�
 
 ### Deployments
 
-![Deployments](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/deployment_manager/docs/screenshots/deployments.png)
+![Deployments](../../../../img/openai/examples/agents_sdk/deployment_manager/docs/screenshots/deployments.png)
 
 ### App details
 
-![App details](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/deployment_manager/docs/screenshots/app-details.png)
+![App details](../../../../img/openai/examples/agents_sdk/deployment_manager/docs/screenshots/app-details.png)
 
 ### Traces
 
-![Traces](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/deployment_manager/docs/screenshots/traces.png)
+![Traces](../../../../img/openai/examples/agents_sdk/deployment_manager/docs/screenshots/traces.png)
 
 ## 範圍
 

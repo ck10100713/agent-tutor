@@ -361,12 +361,12 @@ display(HTML(table_html))
 你可以到 Evals Dashboard 查看資料的視覺化。
 
 
-![evals_tool_dashboard](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/evals_tool_dashboard.png)
+![evals_tool_dashboard](../../../../img/openai/images/evals_tool_dashboard.png)
 
 
 run 完成後，也可以在 Evals Dashboard 看失敗案例的說明，如下圖。
 
-![evals_tool_failed](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/eval_tools_fail.png)
+![evals_tool_failed](../../../../img/openai/images/eval_tools_fail.png)
 
 
 

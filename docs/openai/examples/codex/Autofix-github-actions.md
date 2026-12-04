@@ -37,7 +37,7 @@ source: examples/codex/Autofix-github-actions.ipynb
 下面是我們要實作的 pipeline 流程：
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/ci-codex-workflow.png"  width="700"/>
+<img src="../../../img/openai/images/ci-codex-workflow.png"  width="700"/>
 
 ## 前置條件
 
@@ -50,7 +50,7 @@ source: examples/codex/Autofix-github-actions.ipynb
 - 你需要確認設定已啟用 Actions 在你的 repo 建立 PR，organization 也要設定：
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/github-pr-settings.png" width="700"/>
+<img src="../../../img/openai/images/github-pr-settings.png" width="700"/>
 
 
 
@@ -135,20 +135,20 @@ jobs:
 
 你可以到 Repo 下的 Actions 分頁，查看 Actions workflow 中失敗的 job。 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/failing-workflow.png" width="700"/>
+<img src="../../../img/openai/images/failing-workflow.png" width="700"/>
 
 
 失敗的 workflow 完成後，Codex workflow 就會被觸發。 
 
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/codex-workflow.png" width="700"/>
+<img src="../../../img/openai/images/codex-workflow.png" width="700"/>
 
 
 
 ## 步驟 3：確認 Codex 建立了供 review 的 PR
 Codex workflow 執行完成後，它應該會從 feature 分支 codex/auto-fix 開一個 pull request。檢查一切是否正常，然後合併。
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/codex-pr.png" width="700"/>
+<img src="../../../img/openai/images/codex-pr.png" width="700"/>
 
 
 

@@ -31,7 +31,7 @@ API 把調查保存在 persistent session 裡，串接營運工具，並在需�
 
 這個範例只記錄 rollback 的核准，從不真的執行部署。
 
-![Incident response workflow: receive an alert, investigate evidence, request rollback approval in Slack, save incident memory, and clean up.](https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_api/apps/sev_bot/assets/workflow.svg)
+![Incident response workflow: receive an alert, investigate evidence, request rollback approval in Slack, save incident memory, and clean up.](../../../../../img/openai/examples/agents_api/apps/sev_bot/assets/workflow.svg)
 
 ## 你需要什麼
 

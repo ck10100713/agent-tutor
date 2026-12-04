@@ -541,7 +541,7 @@ print(f"\n\nPR #{pr['number']} merged: {prs[0]['merged']}")
 
 因為調查是以 Managed Agents session 執行，上面的每一步，包括檔案讀取、`bash` diff、manifest 修改、三次 custom tool 呼叫、你送出的核准，都會存成 session 上的 event。在 [Console](https://platform.claude.com/) 的 **Managed Agents → Sessions** 打開，就能看到完整稽核軌跡，不用額外埋點：
 
-<img src="https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/managed_agents/example_data/sre/console_session.png" alt="Console session view for the incident-response run" width="700" />
+<img src="../../img/claude/managed_agents/example_data/sre/console_session.png" alt="Console session view for the incident-response run" width="700" />
 
 ### 清理
 

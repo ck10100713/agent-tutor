@@ -110,7 +110,7 @@ result = client.images.generate(
 save_image(result, "infographic_coffee_machine.png")
 ```
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/infographic_coffee_machine.png)
+![](../../../img/openai/images/infographic_coffee_machine.png)
 
 ## 4.2 圖片內文字翻譯
 
@@ -135,7 +135,7 @@ save_image(result, "infographic_coffee_machine_sp.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/infographic_coffee_machine_sp.png)
+![](../../../img/openai/images/infographic_coffee_machine_sp.png)
 
 ## 4.3 看起來「自然」的寫實照片
 
@@ -161,7 +161,7 @@ save_image(result, "photorealism.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/photorealism.png)
+![](../../../img/openai/images/photorealism.png)
 
 ## 4.4 世界知識
 
@@ -183,7 +183,7 @@ save_image(result, "world_knowledge.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/world_knowledge.png)
+![](../../../img/openai/images/world_knowledge.png)
 
 ## 4.5 Logo 生成
 
@@ -217,7 +217,7 @@ for i, item in enumerate(result.data, start=1):
 
 | Option 1 | Option 2 | Option 3 | Option 4 |
 |:--------:|:--------:|:--------:|:--------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/logo_generation_1.png) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/logo_generation_2.png) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/logo_generation_3.png) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/logo_generation_4.png)|
+| ![](../../../img/openai/images/logo_generation_1.png) | ![](../../../img/openai/images/logo_generation_2.png) | ![](../../../img/openai/images/logo_generation_3.png) | ![](../../../img/openai/images/logo_generation_4.png)|
 
 ## 4.6 故事轉漫畫
 
@@ -242,7 +242,7 @@ save_image(result, "comic_reel.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/comic-reel.png)
+![](../../../img/openai/images/comic-reel.png)
 
 ## 4.7 UI Mockup
 
@@ -267,7 +267,7 @@ save_image(result, "ui_farmers_market.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/ui_farmers_market.png)
+![](../../../img/openai/images/ui_farmers_market.png)
 
 ## 5. 使用情境：編輯（文字 + 圖片 → 圖片）
 
@@ -293,11 +293,11 @@ save_image(result, "motorcycle.png")
 
 輸入圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/pixels.png)
+![](../../../img/openai/images/pixels.png)
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/motorcycle.png)
+![](../../../img/openai/images/motorcycle.png)
 
 ## 5.2 虛擬試穿
 
@@ -327,13 +327,13 @@ save_image(result, "outfit.png")
 
 | Full Body | Item 1 |
 |:------------:|:--------------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/woman_in_museum.png)  | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/jacket.png) |
+| ![](../../../img/openai/images/woman_in_museum.png)  | ![](../../../img/openai/images/jacket.png) |
 | Item 2 | Item 3 |
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/tank_top.png) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/boots.png) |
+| ![](../../../img/openai/images/tank_top.png) | ![](../../../img/openai/images/boots.png) |
 
 輸出圖片：
 
-<img src="https://raw.githubusercontent.com/openai/openai-cookbook/main/images/outfit.png" width="400"/> 
+<img src="../../../img/openai/images/outfit.png" width="400"/> 
 
 ## 5.3 手繪稿 → 寫實圖（Rendering）
 
@@ -360,11 +360,11 @@ save_image(result, "realistic_valley.png")
 
 輸入圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/drawings.png)
+![](../../../img/openai/images/drawings.png)
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/realistic_valley.png)
+![](../../../img/openai/images/realistic_valley.png)
 
 ## 5.4 商品 Mockup（透明背景 + 標籤完整）
 
@@ -392,11 +392,11 @@ save_image(result, "extract_product.png")
 
 輸入圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/shampoo.png)
+![](../../../img/openai/images/shampoo.png)
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/extract_product.png)
+![](../../../img/openai/images/extract_product.png)
 
 ## 5.5 圖內有真實文字的行銷素材
 
@@ -425,11 +425,11 @@ save_image(result, "billboard.png")
 
 輸入圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/shampoo.png)
+![](../../../img/openai/images/shampoo.png)
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/billboard.png)
+![](../../../img/openai/images/billboard.png)
 
 ## 5.6 光線與天氣轉換
 
@@ -455,7 +455,7 @@ save_image(result, "billboard_winter.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/billboard_winter.png)
+![](../../../img/openai/images/billboard_winter.png)
 
 ## 5.7 物件移除
 
@@ -490,7 +490,7 @@ save_image(result, "man_with_no_flower.png")
 
 | Original Input | Remove Red Stripes | Change Hat Color |
 |:------------:|:--------------:|:--------------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/man_with_flower.png)  | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/man_with_flower_no_stripes.png) |  ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/man_with_blue_hat.png) |
+| ![](../../../img/openai/images/man_with_flower.png)  | ![](../../../img/openai/images/man_with_flower_no_stripes.png) |  ![](../../../img/openai/images/man_with_blue_hat.png) |
 
 ## 5.8 把人物放進場景
 
@@ -518,7 +518,7 @@ save_image(result, "scene.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/scene.png)
+![](../../../img/openai/images/scene.png)
 
 ## 5.9 多圖參照與合成
 
@@ -546,7 +546,7 @@ save_image(result, "test_woman_with_dog.png")
 
 | Image Input 1 | Image Input 2 | Output |
 |:------------:|:--------------:|:--------------:|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/test_woman.png)  | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/test_woman_2.png) |  ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/test_woman_with_dog.png) |
+| ![](../../../img/openai/images/test_woman.png)  | ![](../../../img/openai/images/test_woman_2.png) |  ![](../../../img/openai/images/test_woman_with_dog.png) |
 
 ## 6. 其他高價值情境
 
@@ -575,7 +575,7 @@ save_image(result, "kitchen-chairs.png")
 
 | Input Image | Output Image |
 |------------|--------------|
-| ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/kitchen.jpeg) | ![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/kitchen-chairs.png) |
+| ![](../../../img/openai/images/kitchen.jpeg) | ![](../../../img/openai/images/kitchen-chairs.png) |
 
 ## 6.2 3D 立體節慶卡片（產品風 mock）
 
@@ -624,7 +624,7 @@ save_image(result, "christmas_holiday_card_teddy.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/christmas_holiday_card_teddy.png)
+![](../../../img/openai/images/christmas_holiday_card_teddy.png)
 
 ## 6.3 收藏公仔 / 毛絨鑰匙圈（周邊概念）
 
@@ -674,7 +674,7 @@ save_image(result, "christmas_collectible_toy_airplane.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/christmas_collectible_toy_airplane.png)
+![](../../../img/openai/images/christmas_collectible_toy_airplane.png)
 
 ## 6.4 角色一致的兒童繪本（多圖流程）
 
@@ -721,7 +721,7 @@ save_image(result, "childrens_book_illustration_1.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/childrens_book_illustration_1.png)
+![](../../../img/openai/images/childrens_book_illustration_1.png)
 
 2️⃣ 故事延續：重用角色，推進劇情
 
@@ -767,7 +767,7 @@ save_image(result, "childrens_book_illustration_2.png")
 
 輸出圖片：
 
-![](https://raw.githubusercontent.com/openai/openai-cookbook/main/images/childrens_book_illustration_2.png)
+![](../../../img/openai/images/childrens_book_illustration_2.png)
 
 ## 結論
 
